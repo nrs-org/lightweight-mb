@@ -135,7 +135,7 @@ failure if running it as a daemon. It does not perform arbitrary backward undo.
   `limit`/`offset` and accurate de-duplicated counts.
 - The `inc=` combinations currently used by musiclib-rs: artist aliases;
   credits; relevant URL, artist, recording, and work relationships; release
-  tracks; release-group releases; recording releases/media.
+  tracks; release-group releases; recording releases/media and ISRCs.
 - Canonical MBIDs and redirects, partial dates, release status/country,
   release-group primary/secondary types, video flags, per-track credits and
   durations, relationship directions and attributes.

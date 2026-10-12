@@ -92,6 +92,11 @@ func TestMusiclibRoutes(t *testing.T) {
 				t.Fatal(o)
 			}
 		}},
+		{"/ws/2/recording/00000000-0000-4000-8000-000000000010?inc=isrcs", 200, func(t *testing.T, o map[string]any) {
+			if v := o["isrcs"].([]any); len(v) != 1 || v[0] != "JPB602202407" {
+				t.Fatal(o)
+			}
+		}},
 		{"/ws/2/isrc/JPB602202407?fmt=json", 200, func(t *testing.T, o map[string]any) {
 			if len(o["recordings"].([]any)) != 2 {
 				t.Fatal(o)

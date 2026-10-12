@@ -25,7 +25,7 @@ type session struct {
 var entityTables = map[string]string{"artist": "artist", "recording": "recording", "release": "release", "release-group": "release_group", "work": "work", "url": "url"}
 var includes = map[string]string{
 	"artist":        "aliases recording-rels url-rels",
-	"recording":     "artist-credits artist-rels url-rels recording-rels work-rels releases media",
+	"recording":     "artist-credits artist-rels url-rels recording-rels work-rels releases media isrcs",
 	"release":       "recordings artist-credits url-rels",
 	"release-group": "artists artist-credits releases url-rels",
 	"work":          "recording-rels work-rels",
@@ -408,6 +408,17 @@ func (s session) entity(kind string, row Object, inc map[string]bool) (Object, e
 			aliases = append(aliases, Object{"name": r["name"], "primary": integer(r, "primary_for_locale") != 0})
 		}
 		out["aliases"] = aliases
+	}
+	if kind == "recording" && inc["isrcs"] {
+		rows, e := s.all("SELECT DISTINCT isrc FROM isrc WHERE recording=? ORDER BY isrc", id)
+		if e != nil {
+			return nil, e
+		}
+		isrcs := []any{}
+		for _, r := range rows {
+			isrcs = append(isrcs, r["isrc"])
+		}
+		out["isrcs"] = isrcs
 	}
 	if kind == "release" && inc["recordings"] {
 		out["media"], e = s.media(id, true, inc["artist-credits"])
