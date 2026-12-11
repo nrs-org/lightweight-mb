@@ -82,6 +82,17 @@ func (t Table) Values(r RawRow, cols []string) ([]any, error) {
 // Mutation uses the source key and only the changed projected columns. In
 // particular it must not replace a row with NULLs when new_json is sparse.
 func Mutation(ctx context.Context, tx *sql.Tx, t Table, op string, old, new RawRow) error {
+	w, e := NewRowWriter(ctx, tx)
+	if e != nil {
+		return e
+	}
+	if e = w.Mutation(t, op, old, new); e != nil {
+		return e
+	}
+	return w.Flush()
+}
+
+func mutationPlain(ctx context.Context, tx *sql.Tx, t Table, op string, old, new RawRow) error {
 	switch op {
 	case "i":
 		vs, e := t.Values(new, t.Columns)

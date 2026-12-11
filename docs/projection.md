@@ -14,9 +14,11 @@ Retained:
 - Recordings: MBID, numeric ID, title, artist credit, aggregate duration,
   disambiguation, video flag. No recording aliases, ratings, or tags.
 - Releases/groups: identity, title, credits, disambiguation, status/types,
-  group membership, release-country/unknown-country dates. Group first-release
-  date is derived from current release events. No barcode, packaging, language,
-  script, cover-art metadata, or unused aliases.
+  group membership, release-country/unknown-country dates, and Cover Art
+  Archive presence/front/back/count metadata (`musicbrainz.release_meta`,
+  `cover_art_archive.cover_art`, `cover_art_archive.cover_art_type`). Group
+  first-release date is derived from current release events. No barcode,
+  packaging, language, script, or unused aliases.
 - Credits: ordered artist/name/join-phrase rows. The redundant credit entity's
   MBID, display-name concatenation, reference counters, and timestamps are
   omitted.
@@ -26,14 +28,20 @@ Retained:
   remain identifiable so they do not silently become ordinary track children.
 - URLs/ISRCs: mappings and identifiers; URLs of all domains remain usable,
   including unrecognized domains returned as unknown_url by musiclib-rs.
-- Works: identity/title and relationships required for originals, covers,
-  remixes, arrangements, and orchestrations.
-- Artist-recording and selected entity-URL relationship tables; recording-work,
-  recording-recording and work-work tables; their link/type/attribute names.
+- Works: identity/title, work languages (`work_language`, `language`), artist
+  writing-credit relationships (`l_artist_work`), and work-work / recording-work
+  relationships required for originals, covers, remixes, arrangements,
+  orchestrations, and song grouping.
+- Artist-recording, artist-work, and selected entity-URL relationship tables;
+  recording-work, recording-recording and work-work tables; their
+  `entity0_credit`/`entity1_credit`, link dates/`ended`, link/attribute type
+  MBIDs (`type-id`, `attribute-ids`), text attribute values, and attribute
+  credits.
 - Redirects for all six lookup entity kinds.
 
 Discarded entirely: editing/user/session infrastructure, search indexes,
-statistics, annotations, tags/ratings/genres, cover-art databases, unrelated
+statistics, annotations, tags/ratings/genres, unrelated cover-art metadata
+(comments, filesizes, upload timestamps, release-group cover art), unrelated
 entity tables, derived artist-release/release-group lookup tables,
 recording_meta, recording_first_release_date, and unused metadata columns.
 
@@ -52,3 +60,7 @@ source key; mismatches stop the worker rather than silently corrupt state.
 Future app fields can be added by extending the allowlist and re-exporting.
 Dropping data is an intentional product constraint, not a promise to support
 every future musiclib-rs feature with the original projection.
+
+An opt-in format-2 layout compresses the non-indexed fields of recording, track,
+and URL rows. It preserves the same logical projection and original source
+keys; it does not discard further catalogue rows. See [packed-storage.md](packed-storage.md).

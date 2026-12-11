@@ -1,0 +1,19 @@
+--- a/src/SQLiteNestedVFS.h
++++ b/src/SQLiteNestedVFS.h
+@@ -1267,6 +1267,16 @@
+                         txn.commit();
+                     }
+ 
++                    // lightweight-mb: cap actual compressed storage, rather
++                    // than the logical size of the inner SQLite database.
++                    auto outer_max_bytes = sqlite3_uri_int64(zName, "outer_max_bytes", 0);
++                    if (outer_max_bytes > 0) {
++                        auto sz = outer_db->execAndGet("PRAGMA page_size").getInt64();
++                        auto pages = outer_max_bytes / sz;
++                        if (pages < 1) throw SQLite::Exception("compressed byte cap too small", SQLITE_FULL);
++                        auto actual = outer_db->execAndGet("PRAGMA max_page_count=" + std::to_string(pages)).getInt64();
++                        if (actual > pages) throw SQLite::Exception("compressed database exceeds byte cap", SQLITE_FULL);
++                    }
+                     auto outer_cache_size = sqlite3_uri_int64(zName, "outer_cache_size", 0);
+                     if (outer_cache_size) {
+                         outer_db->exec("PRAGMA cache_size=" + std::to_string(outer_cache_size));

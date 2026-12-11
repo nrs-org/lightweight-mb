@@ -1,0 +1,1280 @@
+[
+  {
+    "kind": "artist",
+    "path": "artist/201500bb-d0b7-49bf-9869-50e6496350b8",
+    "query": {
+      "inc": "aliases+recording-rels+url-rels",
+      "fmt": "json"
+    },
+    "label": "artist/201500bb-d0b7-49bf-9869-50e6496350b8"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/d70b0d40-1dac-4703-a025-39073ead3e08",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/d70b0d40-1dac-4703-a025-39073ead3e08"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/1c75e623-32dc-4e2d-82d2-72d966cbe82b",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/1c75e623-32dc-4e2d-82d2-72d966cbe82b"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/cfe0e8fb-2e0d-4a8c-81bb-5448cbc3d391",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/cfe0e8fb-2e0d-4a8c-81bb-5448cbc3d391"
+  },
+  {
+    "kind": "release",
+    "path": "release/c9496f63-4978-4008-b069-953e8fb1f8a6",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/c9496f63-4978-4008-b069-953e8fb1f8a6"
+  },
+  {
+    "kind": "release",
+    "path": "release/87865438-2b9b-4462-bb9e-73ea1873108e",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/87865438-2b9b-4462-bb9e-73ea1873108e"
+  },
+  {
+    "kind": "release-group",
+    "path": "release-group/7cd8d693-ec09-4b33-ad93-f1137ff77e81",
+    "query": {
+      "inc": "artists+releases+url-rels",
+      "fmt": "json"
+    },
+    "label": "release-group/7cd8d693-ec09-4b33-ad93-f1137ff77e81"
+  },
+  {
+    "kind": "work",
+    "path": "work/7b11aea3-c733-42a5-a8cb-de0becb5f6ba",
+    "query": {
+      "inc": "recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "work/7b11aea3-c733-42a5-a8cb-de0becb5f6ba"
+  },
+  {
+    "kind": "url",
+    "path": "url",
+    "query": {
+      "resource": "https://www.youtube.com/channel/UCqm3BQLlJfvkTsX_hvm0UmA",
+      "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+      "fmt": "json"
+    },
+    "label": "url"
+  },
+  {
+    "kind": "isrc",
+    "path": "isrc/JPB602202407",
+    "query": {
+      "fmt": "json"
+    },
+    "label": "isrc/JPB602202407"
+  },
+  {
+    "kind": "isrc",
+    "path": "isrc/JPV752307972",
+    "query": {
+      "fmt": "json"
+    },
+    "label": "isrc/JPV752307972"
+  },
+  {
+    "kind": "browse-recording",
+    "path": "recording",
+    "query": {
+      "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "recording offset 0"
+  },
+  {
+    "kind": "browse-recording",
+    "path": "recording",
+    "query": {
+      "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 100,
+      "fmt": "json"
+    },
+    "label": "recording offset 100"
+  },
+  {
+    "kind": "browse-release",
+    "path": "release",
+    "query": {
+      "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release offset 0"
+  },
+  {
+    "kind": "browse-release-group",
+    "path": "release-group",
+    "query": {
+      "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release-group offset 0"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/94908729-fd6c-477b-adb1-f56602483dcf",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/94908729-fd6c-477b-adb1-f56602483dcf"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/94908729-fd6c-477b-adb1-f56602483dcf",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/94908729-fd6c-477b-adb1-f56602483dcf"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/04188d36-fbac-4643-845d-f80ca7421b00",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/04188d36-fbac-4643-845d-f80ca7421b00"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/04188d36-fbac-4643-845d-f80ca7421b00",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/04188d36-fbac-4643-845d-f80ca7421b00"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/1267cccc-3954-46ba-be42-b54202b6ecec",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/1267cccc-3954-46ba-be42-b54202b6ecec"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/1267cccc-3954-46ba-be42-b54202b6ecec",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/1267cccc-3954-46ba-be42-b54202b6ecec"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/b88bb50e-08cf-416a-8552-110131681d5b",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/b88bb50e-08cf-416a-8552-110131681d5b"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/b88bb50e-08cf-416a-8552-110131681d5b",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/b88bb50e-08cf-416a-8552-110131681d5b"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/760f144c-4c32-43e7-a57f-4d848e496e66",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/760f144c-4c32-43e7-a57f-4d848e496e66"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/760f144c-4c32-43e7-a57f-4d848e496e66",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/760f144c-4c32-43e7-a57f-4d848e496e66"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/c5e61597-3d03-44da-b2b0-19220da24492",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/c5e61597-3d03-44da-b2b0-19220da24492"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/c5e61597-3d03-44da-b2b0-19220da24492",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/c5e61597-3d03-44da-b2b0-19220da24492"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/6b30c087-58c8-4890-b736-73f79324ee10",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/6b30c087-58c8-4890-b736-73f79324ee10"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/6b30c087-58c8-4890-b736-73f79324ee10",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/6b30c087-58c8-4890-b736-73f79324ee10"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5"
+  },
+  {
+    "kind": "recording",
+    "path": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6"
+  },
+  {
+    "kind": "recording-media",
+    "path": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6",
+    "query": {
+      "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+      "fmt": "json"
+    },
+    "label": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6"
+  },
+  {
+    "kind": "release",
+    "path": "release/50749a8a-5cc3-4cef-93b5-21b10e4a24c8",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/50749a8a-5cc3-4cef-93b5-21b10e4a24c8"
+  },
+  {
+    "kind": "release",
+    "path": "release/8bb101fd-f894-4d33-8a2a-15c26dadaed0",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/8bb101fd-f894-4d33-8a2a-15c26dadaed0"
+  },
+  {
+    "kind": "release",
+    "path": "release/01fd6efd-b869-47fc-b739-20206beecf53",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/01fd6efd-b869-47fc-b739-20206beecf53"
+  },
+  {
+    "kind": "release",
+    "path": "release/eb805af1-19fa-4fec-8334-b8940bb95ca8",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/eb805af1-19fa-4fec-8334-b8940bb95ca8"
+  },
+  {
+    "kind": "release",
+    "path": "release/8551cd49-7da6-3139-809d-e48f6f3453e8",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/8551cd49-7da6-3139-809d-e48f6f3453e8"
+  },
+  {
+    "kind": "release",
+    "path": "release/b7ee1656-c116-452e-a2d2-419073990f78",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/b7ee1656-c116-452e-a2d2-419073990f78"
+  },
+  {
+    "kind": "release",
+    "path": "release/9532aa07-ff6b-4293-ab8f-fd36ebb71e36",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/9532aa07-ff6b-4293-ab8f-fd36ebb71e36"
+  },
+  {
+    "kind": "release",
+    "path": "release/6180708a-4cbc-4e54-8cec-178768feab8e",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/6180708a-4cbc-4e54-8cec-178768feab8e"
+  },
+  {
+    "kind": "release",
+    "path": "release/38723a6f-2178-4acc-a88f-cb0e86895453",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/38723a6f-2178-4acc-a88f-cb0e86895453"
+  },
+  {
+    "kind": "release",
+    "path": "release/930105c9-db2c-472b-8b21-45bb22346852",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/930105c9-db2c-472b-8b21-45bb22346852"
+  },
+  {
+    "kind": "release",
+    "path": "release/10ac6630-f65f-4875-8494-750f850eccdc",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/10ac6630-f65f-4875-8494-750f850eccdc"
+  },
+  {
+    "kind": "release",
+    "path": "release/104d9f0b-2a48-422f-a5ed-a51c2d194260",
+    "query": {
+      "inc": "recordings+artist-credits+url-rels",
+      "fmt": "json"
+    },
+    "label": "release/104d9f0b-2a48-422f-a5ed-a51c2d194260"
+  },
+  {
+    "kind": "release-group",
+    "path": "release-group/7532a980-175f-4927-a4ae-f982512ffbcb",
+    "query": {
+      "inc": "artists+releases+url-rels",
+      "fmt": "json"
+    },
+    "label": "release-group/7532a980-175f-4927-a4ae-f982512ffbcb"
+  },
+  {
+    "kind": "release-group",
+    "path": "release-group/b482e220-263f-428b-8e03-0b0acd91ecce",
+    "query": {
+      "inc": "artists+releases+url-rels",
+      "fmt": "json"
+    },
+    "label": "release-group/b482e220-263f-428b-8e03-0b0acd91ecce"
+  },
+  {
+    "kind": "release-group",
+    "path": "release-group/83df5342-a125-41a1-9d9f-2b43e75383fb",
+    "query": {
+      "inc": "artists+releases+url-rels",
+      "fmt": "json"
+    },
+    "label": "release-group/83df5342-a125-41a1-9d9f-2b43e75383fb"
+  },
+  {
+    "kind": "release-group",
+    "path": "release-group/3eeb5e53-dfd9-4d80-90d8-0bc1954b092d",
+    "query": {
+      "inc": "artists+releases+url-rels",
+      "fmt": "json"
+    },
+    "label": "release-group/3eeb5e53-dfd9-4d80-90d8-0bc1954b092d"
+  },
+  {
+    "kind": "release-group",
+    "path": "release-group/5f6385c4-86a6-4405-a35e-6fd23f2397cf",
+    "query": {
+      "inc": "artists+releases+url-rels",
+      "fmt": "json"
+    },
+    "label": "release-group/5f6385c4-86a6-4405-a35e-6fd23f2397cf"
+  },
+  {
+    "kind": "release-group",
+    "path": "release-group/c4e6857b-a490-4747-979d-ade2e8dac90e",
+    "query": {
+      "inc": "artists+releases+url-rels",
+      "fmt": "json"
+    },
+    "label": "release-group/c4e6857b-a490-4747-979d-ade2e8dac90e"
+  },
+  {
+    "kind": "release-group",
+    "path": "release-group/849b8429-b64f-47a5-9a06-c91d8d7a5902",
+    "query": {
+      "inc": "artists+releases+url-rels",
+      "fmt": "json"
+    },
+    "label": "release-group/849b8429-b64f-47a5-9a06-c91d8d7a5902"
+  },
+  {
+    "kind": "release-group",
+    "path": "release-group/e1e36384-4907-4fe5-9081-bb233b7661cc",
+    "query": {
+      "inc": "artists+releases+url-rels",
+      "fmt": "json"
+    },
+    "label": "release-group/e1e36384-4907-4fe5-9081-bb233b7661cc"
+  },
+  {
+    "kind": "work",
+    "path": "work/b181e200-9037-3ccd-b993-ac144d4b373b",
+    "query": {
+      "inc": "recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "work/b181e200-9037-3ccd-b993-ac144d4b373b"
+  },
+  {
+    "kind": "work",
+    "path": "work/adc31a67-9a10-33e0-8723-b342215b977b",
+    "query": {
+      "inc": "recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "work/adc31a67-9a10-33e0-8723-b342215b977b"
+  },
+  {
+    "kind": "work",
+    "path": "work/8638ccf3-28b9-341a-8b28-823f58dc1841",
+    "query": {
+      "inc": "recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "work/8638ccf3-28b9-341a-8b28-823f58dc1841"
+  },
+  {
+    "kind": "work",
+    "path": "work/a4484b26-6265-3e22-b31e-410bb75af26a",
+    "query": {
+      "inc": "recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "work/a4484b26-6265-3e22-b31e-410bb75af26a"
+  },
+  {
+    "kind": "work",
+    "path": "work/5b698c3c-8bdc-31fd-8a37-42c0386950cb",
+    "query": {
+      "inc": "recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "work/5b698c3c-8bdc-31fd-8a37-42c0386950cb"
+  },
+  {
+    "kind": "work",
+    "path": "work/7bce833d-b97f-371d-bfda-139a0ded681a",
+    "query": {
+      "inc": "recording-rels+work-rels",
+      "fmt": "json"
+    },
+    "label": "work/7bce833d-b97f-371d-bfda-139a0ded681a"
+  },
+  {
+    "kind": "url",
+    "path": "url",
+    "query": {
+      "resource": "https://vgmdb.net/artist/9506",
+      "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+      "fmt": "json"
+    },
+    "label": "url 8411514"
+  },
+  {
+    "kind": "url",
+    "path": "url",
+    "query": {
+      "resource": "https://tidal.com/artist/3932228",
+      "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+      "fmt": "json"
+    },
+    "label": "url 18149917"
+  },
+  {
+    "kind": "url",
+    "path": "url",
+    "query": {
+      "resource": "https://www.discogs.com/label/35015",
+      "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+      "fmt": "json"
+    },
+    "label": "url 486443"
+  },
+  {
+    "kind": "url",
+    "path": "url",
+    "query": {
+      "resource": "https://www.discogs.com/artist/6388150",
+      "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+      "fmt": "json"
+    },
+    "label": "url 19449763"
+  },
+  {
+    "kind": "url",
+    "path": "url",
+    "query": {
+      "resource": "https://www.deezer.com/album/945984431",
+      "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+      "fmt": "json"
+    },
+    "label": "url 19889212"
+  },
+  {
+    "kind": "url",
+    "path": "url",
+    "query": {
+      "resource": "https://tidal.com/album/452222064",
+      "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+      "fmt": "json"
+    },
+    "label": "url 18719309"
+  },
+  {
+    "kind": "isrc",
+    "path": "isrc/ATN262214501",
+    "query": {
+      "fmt": "json"
+    },
+    "label": "isrc/ATN262214501"
+  },
+  {
+    "kind": "isrc",
+    "path": "isrc/JPPO01410805",
+    "query": {
+      "fmt": "json"
+    },
+    "label": "isrc/JPPO01410805"
+  },
+  {
+    "kind": "isrc",
+    "path": "isrc/DEU241502416",
+    "query": {
+      "fmt": "json"
+    },
+    "label": "isrc/DEU241502416"
+  },
+  {
+    "kind": "isrc",
+    "path": "isrc/QZYD92404495",
+    "query": {
+      "fmt": "json"
+    },
+    "label": "isrc/QZYD92404495"
+  },
+  {
+    "kind": "isrc",
+    "path": "isrc/FRX930100120",
+    "query": {
+      "fmt": "json"
+    },
+    "label": "isrc/FRX930100120"
+  },
+  {
+    "kind": "isrc",
+    "path": "isrc/GB8KE2156813",
+    "query": {
+      "fmt": "json"
+    },
+    "label": "isrc/GB8KE2156813"
+  },
+  {
+    "kind": "isrc",
+    "path": "isrc/NODBI1301030",
+    "query": {
+      "fmt": "json"
+    },
+    "label": "isrc/NODBI1301030"
+  },
+  {
+    "kind": "isrc",
+    "path": "isrc/USSM13300637",
+    "query": {
+      "fmt": "json"
+    },
+    "label": "isrc/USSM13300637"
+  },
+  {
+    "kind": "artist",
+    "path": "artist/f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+    "query": {
+      "inc": "aliases+recording-rels+url-rels",
+      "fmt": "json"
+    },
+    "label": "Chester W."
+  },
+  {
+    "kind": "browse-recording",
+    "path": "recording",
+    "query": {
+      "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "recording browse Chester W."
+  },
+  {
+    "kind": "browse-release",
+    "path": "release",
+    "query": {
+      "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release browse Chester W."
+  },
+  {
+    "kind": "browse-release-group",
+    "path": "release-group",
+    "query": {
+      "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release-group browse Chester W."
+  },
+  {
+    "kind": "artist",
+    "path": "artist/331cb223-f951-48ef-9329-e08f6bdc7f3e",
+    "query": {
+      "inc": "aliases+recording-rels+url-rels",
+      "fmt": "json"
+    },
+    "label": "Out of Grace"
+  },
+  {
+    "kind": "browse-recording",
+    "path": "recording",
+    "query": {
+      "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "recording browse Out of Grace"
+  },
+  {
+    "kind": "browse-release",
+    "path": "release",
+    "query": {
+      "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release browse Out of Grace"
+  },
+  {
+    "kind": "browse-release-group",
+    "path": "release-group",
+    "query": {
+      "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release-group browse Out of Grace"
+  },
+  {
+    "kind": "artist",
+    "path": "artist/074006d0-035e-476f-a4aa-f864b0aaa126",
+    "query": {
+      "inc": "aliases+recording-rels+url-rels",
+      "fmt": "json"
+    },
+    "label": "Robert Reich"
+  },
+  {
+    "kind": "browse-recording",
+    "path": "recording",
+    "query": {
+      "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "recording browse Robert Reich"
+  },
+  {
+    "kind": "browse-release",
+    "path": "release",
+    "query": {
+      "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release browse Robert Reich"
+  },
+  {
+    "kind": "browse-release-group",
+    "path": "release-group",
+    "query": {
+      "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release-group browse Robert Reich"
+  },
+  {
+    "kind": "artist",
+    "path": "artist/19585101-8735-4df6-bc77-c3435862f303",
+    "query": {
+      "inc": "aliases+recording-rels+url-rels",
+      "fmt": "json"
+    },
+    "label": "Terry Devine-King"
+  },
+  {
+    "kind": "browse-recording",
+    "path": "recording",
+    "query": {
+      "artist": "19585101-8735-4df6-bc77-c3435862f303",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "recording browse Terry Devine-King"
+  },
+  {
+    "kind": "browse-release",
+    "path": "release",
+    "query": {
+      "artist": "19585101-8735-4df6-bc77-c3435862f303",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release browse Terry Devine-King"
+  },
+  {
+    "kind": "browse-release-group",
+    "path": "release-group",
+    "query": {
+      "artist": "19585101-8735-4df6-bc77-c3435862f303",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release-group browse Terry Devine-King"
+  },
+  {
+    "kind": "artist",
+    "path": "artist/4901c29c-ed83-4b0b-9465-f5b89784b81b",
+    "query": {
+      "inc": "aliases+recording-rels+url-rels",
+      "fmt": "json"
+    },
+    "label": "The Cowboy"
+  },
+  {
+    "kind": "browse-recording",
+    "path": "recording",
+    "query": {
+      "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "recording browse The Cowboy"
+  },
+  {
+    "kind": "browse-release",
+    "path": "release",
+    "query": {
+      "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release browse The Cowboy"
+  },
+  {
+    "kind": "browse-release-group",
+    "path": "release-group",
+    "query": {
+      "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release-group browse The Cowboy"
+  },
+  {
+    "kind": "artist",
+    "path": "artist/d2f33594-8a7e-4654-bf84-f37487087384",
+    "query": {
+      "inc": "aliases+recording-rels+url-rels",
+      "fmt": "json"
+    },
+    "label": "Dedé Cunha"
+  },
+  {
+    "kind": "browse-recording",
+    "path": "recording",
+    "query": {
+      "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "recording browse Dedé Cunha"
+  },
+  {
+    "kind": "browse-release",
+    "path": "release",
+    "query": {
+      "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release browse Dedé Cunha"
+  },
+  {
+    "kind": "browse-release-group",
+    "path": "release-group",
+    "query": {
+      "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+      "inc": "artist-credits",
+      "limit": 100,
+      "offset": 0,
+      "fmt": "json"
+    },
+    "label": "release-group browse Dedé Cunha"
+  }
+]

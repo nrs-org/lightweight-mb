@@ -278,6 +278,10 @@ func ApplyPacket(ctx context.Context, db *sql.DB, p *Packet) error {
 		return e
 	}
 	defer rows.Close()
+	writer, e := NewRowWriter(ctx, tx)
+	if e != nil {
+		return e
+	}
 	n := 0
 	for rows.Next() {
 		var name, op string
@@ -299,12 +303,15 @@ func ApplyPacket(ctx context.Context, db *sql.DB, p *Packet) error {
 				return e
 			}
 		}
-		if e = Mutation(ctx, tx, t, op, old, new); e != nil {
+		if e = writer.Mutation(t, op, old, new); e != nil {
 			return fmt.Errorf("packet %d %s %s: %w", p.Sequence, t.Name, op, e)
 		}
 		n++
 	}
 	if e = rows.Err(); e != nil {
+		return e
+	}
+	if e = writer.Flush(); e != nil {
 		return e
 	}
 	if _, e = tx.ExecContext(ctx, "UPDATE mirror_state SET replication_sequence=?,timestamp=? WHERE id=1", p.Sequence, p.Timestamp); e != nil {
@@ -336,6 +343,15 @@ func ApplyFile(ctx context.Context, db *sql.DB, path string) error {
 }
 
 func Sync(ctx context.Context, db *sql.DB, base, token string, client *http.Client) error {
+	return syncPackets(ctx, func(ctx context.Context) (MirrorState, error) {
+		return State(ctx, db)
+	}, func(ctx context.Context, p *Packet) error {
+		return ApplyPacket(ctx, db, p)
+	}, base, token, client)
+}
+
+// Download and stage packets while serving reads. Only apply requires a writer.
+func syncPackets(ctx context.Context, stateOf func(context.Context) (MirrorState, error), apply func(context.Context, *Packet) error, base, token string, client *http.Client) error {
 	if token == "" {
 		return errors.New("METABRAINZ_ACCESS_TOKEN is not set")
 	}
@@ -344,7 +360,7 @@ func Sync(ctx context.Context, db *sql.DB, base, token string, client *http.Clie
 		return errors.New("invalid replication base URL")
 	}
 	for {
-		state, e := State(ctx, db)
+		state, e := stateOf(ctx)
 		if e != nil {
 			return e
 		}
@@ -401,7 +417,7 @@ func Sync(ctx context.Context, db *sql.DB, base, token string, client *http.Clie
 			p.Close()
 			return fmt.Errorf("downloaded packet sequence %d, expected %d", p.Sequence, next)
 		}
-		e = ApplyPacket(ctx, db, p)
+		e = apply(ctx, p)
 		p.Close()
 		if e != nil {
 			return e

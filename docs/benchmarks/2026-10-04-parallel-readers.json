@@ -1,0 +1,5543 @@
+{
+  "runs": [
+    {
+      "started_at": "2026-10-04T23:43:43+0900",
+      "database": "/run/media/ayaneso/0c4b0053-b013-4d85-ab0e-49097c7c9c0e/tempig/lightweight-mb/musicbrainz-zstd.db",
+      "requests": [
+        {
+          "kind": "artist",
+          "path": "artist/201500bb-d0b7-49bf-9869-50e6496350b8",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "artist/201500bb-d0b7-49bf-9869-50e6496350b8"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/d70b0d40-1dac-4703-a025-39073ead3e08",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/d70b0d40-1dac-4703-a025-39073ead3e08"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/1c75e623-32dc-4e2d-82d2-72d966cbe82b",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/1c75e623-32dc-4e2d-82d2-72d966cbe82b"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/cfe0e8fb-2e0d-4a8c-81bb-5448cbc3d391",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/cfe0e8fb-2e0d-4a8c-81bb-5448cbc3d391"
+        },
+        {
+          "kind": "release",
+          "path": "release/c9496f63-4978-4008-b069-953e8fb1f8a6",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/c9496f63-4978-4008-b069-953e8fb1f8a6"
+        },
+        {
+          "kind": "release",
+          "path": "release/87865438-2b9b-4462-bb9e-73ea1873108e",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/87865438-2b9b-4462-bb9e-73ea1873108e"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/7cd8d693-ec09-4b33-ad93-f1137ff77e81",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/7cd8d693-ec09-4b33-ad93-f1137ff77e81"
+        },
+        {
+          "kind": "work",
+          "path": "work/7b11aea3-c733-42a5-a8cb-de0becb5f6ba",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/7b11aea3-c733-42a5-a8cb-de0becb5f6ba"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://www.youtube.com/channel/UCqm3BQLlJfvkTsX_hvm0UmA",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/JPB602202407",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/JPB602202407"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/JPV752307972",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/JPV752307972"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording offset 0"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 100,
+            "fmt": "json"
+          },
+          "label": "recording offset 100"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release offset 0"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group offset 0"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/94908729-fd6c-477b-adb1-f56602483dcf",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/94908729-fd6c-477b-adb1-f56602483dcf"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/94908729-fd6c-477b-adb1-f56602483dcf",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/94908729-fd6c-477b-adb1-f56602483dcf"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/04188d36-fbac-4643-845d-f80ca7421b00",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/04188d36-fbac-4643-845d-f80ca7421b00"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/04188d36-fbac-4643-845d-f80ca7421b00",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/04188d36-fbac-4643-845d-f80ca7421b00"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/1267cccc-3954-46ba-be42-b54202b6ecec",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/1267cccc-3954-46ba-be42-b54202b6ecec"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/1267cccc-3954-46ba-be42-b54202b6ecec",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/1267cccc-3954-46ba-be42-b54202b6ecec"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/b88bb50e-08cf-416a-8552-110131681d5b",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/b88bb50e-08cf-416a-8552-110131681d5b"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/b88bb50e-08cf-416a-8552-110131681d5b",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/b88bb50e-08cf-416a-8552-110131681d5b"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/760f144c-4c32-43e7-a57f-4d848e496e66",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/760f144c-4c32-43e7-a57f-4d848e496e66"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/760f144c-4c32-43e7-a57f-4d848e496e66",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/760f144c-4c32-43e7-a57f-4d848e496e66"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/c5e61597-3d03-44da-b2b0-19220da24492",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/c5e61597-3d03-44da-b2b0-19220da24492"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/c5e61597-3d03-44da-b2b0-19220da24492",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/c5e61597-3d03-44da-b2b0-19220da24492"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/6b30c087-58c8-4890-b736-73f79324ee10",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/6b30c087-58c8-4890-b736-73f79324ee10"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/6b30c087-58c8-4890-b736-73f79324ee10",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/6b30c087-58c8-4890-b736-73f79324ee10"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6"
+        },
+        {
+          "kind": "release",
+          "path": "release/50749a8a-5cc3-4cef-93b5-21b10e4a24c8",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/50749a8a-5cc3-4cef-93b5-21b10e4a24c8"
+        },
+        {
+          "kind": "release",
+          "path": "release/8bb101fd-f894-4d33-8a2a-15c26dadaed0",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/8bb101fd-f894-4d33-8a2a-15c26dadaed0"
+        },
+        {
+          "kind": "release",
+          "path": "release/01fd6efd-b869-47fc-b739-20206beecf53",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/01fd6efd-b869-47fc-b739-20206beecf53"
+        },
+        {
+          "kind": "release",
+          "path": "release/eb805af1-19fa-4fec-8334-b8940bb95ca8",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/eb805af1-19fa-4fec-8334-b8940bb95ca8"
+        },
+        {
+          "kind": "release",
+          "path": "release/8551cd49-7da6-3139-809d-e48f6f3453e8",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/8551cd49-7da6-3139-809d-e48f6f3453e8"
+        },
+        {
+          "kind": "release",
+          "path": "release/b7ee1656-c116-452e-a2d2-419073990f78",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/b7ee1656-c116-452e-a2d2-419073990f78"
+        },
+        {
+          "kind": "release",
+          "path": "release/9532aa07-ff6b-4293-ab8f-fd36ebb71e36",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/9532aa07-ff6b-4293-ab8f-fd36ebb71e36"
+        },
+        {
+          "kind": "release",
+          "path": "release/6180708a-4cbc-4e54-8cec-178768feab8e",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/6180708a-4cbc-4e54-8cec-178768feab8e"
+        },
+        {
+          "kind": "release",
+          "path": "release/38723a6f-2178-4acc-a88f-cb0e86895453",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/38723a6f-2178-4acc-a88f-cb0e86895453"
+        },
+        {
+          "kind": "release",
+          "path": "release/930105c9-db2c-472b-8b21-45bb22346852",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/930105c9-db2c-472b-8b21-45bb22346852"
+        },
+        {
+          "kind": "release",
+          "path": "release/10ac6630-f65f-4875-8494-750f850eccdc",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/10ac6630-f65f-4875-8494-750f850eccdc"
+        },
+        {
+          "kind": "release",
+          "path": "release/104d9f0b-2a48-422f-a5ed-a51c2d194260",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/104d9f0b-2a48-422f-a5ed-a51c2d194260"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/7532a980-175f-4927-a4ae-f982512ffbcb",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/7532a980-175f-4927-a4ae-f982512ffbcb"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/b482e220-263f-428b-8e03-0b0acd91ecce",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/b482e220-263f-428b-8e03-0b0acd91ecce"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/83df5342-a125-41a1-9d9f-2b43e75383fb",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/83df5342-a125-41a1-9d9f-2b43e75383fb"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/3eeb5e53-dfd9-4d80-90d8-0bc1954b092d",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/3eeb5e53-dfd9-4d80-90d8-0bc1954b092d"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/5f6385c4-86a6-4405-a35e-6fd23f2397cf",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/5f6385c4-86a6-4405-a35e-6fd23f2397cf"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/c4e6857b-a490-4747-979d-ade2e8dac90e",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/c4e6857b-a490-4747-979d-ade2e8dac90e"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/849b8429-b64f-47a5-9a06-c91d8d7a5902",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/849b8429-b64f-47a5-9a06-c91d8d7a5902"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/e1e36384-4907-4fe5-9081-bb233b7661cc",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/e1e36384-4907-4fe5-9081-bb233b7661cc"
+        },
+        {
+          "kind": "work",
+          "path": "work/b181e200-9037-3ccd-b993-ac144d4b373b",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/b181e200-9037-3ccd-b993-ac144d4b373b"
+        },
+        {
+          "kind": "work",
+          "path": "work/adc31a67-9a10-33e0-8723-b342215b977b",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/adc31a67-9a10-33e0-8723-b342215b977b"
+        },
+        {
+          "kind": "work",
+          "path": "work/8638ccf3-28b9-341a-8b28-823f58dc1841",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/8638ccf3-28b9-341a-8b28-823f58dc1841"
+        },
+        {
+          "kind": "work",
+          "path": "work/a4484b26-6265-3e22-b31e-410bb75af26a",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/a4484b26-6265-3e22-b31e-410bb75af26a"
+        },
+        {
+          "kind": "work",
+          "path": "work/5b698c3c-8bdc-31fd-8a37-42c0386950cb",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/5b698c3c-8bdc-31fd-8a37-42c0386950cb"
+        },
+        {
+          "kind": "work",
+          "path": "work/7bce833d-b97f-371d-bfda-139a0ded681a",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/7bce833d-b97f-371d-bfda-139a0ded681a"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://vgmdb.net/artist/9506",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 8411514"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://tidal.com/artist/3932228",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 18149917"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://www.discogs.com/label/35015",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 486443"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://www.discogs.com/artist/6388150",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 19449763"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://www.deezer.com/album/945984431",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 19889212"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://tidal.com/album/452222064",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 18719309"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/ATN262214501",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/ATN262214501"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/JPPO01410805",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/JPPO01410805"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/DEU241502416",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/DEU241502416"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/QZYD92404495",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/QZYD92404495"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/FRX930100120",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/FRX930100120"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/GB8KE2156813",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/GB8KE2156813"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/NODBI1301030",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/NODBI1301030"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/USSM13300637",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/USSM13300637"
+        },
+        {
+          "kind": "artist",
+          "path": "artist/f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "Chester W."
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse Chester W."
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse Chester W."
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse Chester W."
+        },
+        {
+          "kind": "artist",
+          "path": "artist/331cb223-f951-48ef-9329-e08f6bdc7f3e",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "Out of Grace"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse Out of Grace"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse Out of Grace"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse Out of Grace"
+        },
+        {
+          "kind": "artist",
+          "path": "artist/074006d0-035e-476f-a4aa-f864b0aaa126",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "Robert Reich"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse Robert Reich"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse Robert Reich"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse Robert Reich"
+        },
+        {
+          "kind": "artist",
+          "path": "artist/19585101-8735-4df6-bc77-c3435862f303",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "Terry Devine-King"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "19585101-8735-4df6-bc77-c3435862f303",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse Terry Devine-King"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "19585101-8735-4df6-bc77-c3435862f303",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse Terry Devine-King"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "19585101-8735-4df6-bc77-c3435862f303",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse Terry Devine-King"
+        },
+        {
+          "kind": "artist",
+          "path": "artist/4901c29c-ed83-4b0b-9465-f5b89784b81b",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "The Cowboy"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse The Cowboy"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse The Cowboy"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse The Cowboy"
+        },
+        {
+          "kind": "artist",
+          "path": "artist/d2f33594-8a7e-4654-bf84-f37487087384",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "Dedé Cunha"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse Dedé Cunha"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse Dedé Cunha"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse Dedé Cunha"
+        }
+      ],
+      "results": [
+        {
+          "server": "lightweight",
+          "phase": "warmup",
+          "concurrency": 1,
+          "requests": 135,
+          "successes": 134,
+          "statuses": {
+            "200": 134,
+            "404": 1
+          },
+          "errors": [
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.6848660015966743,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            }
+          ],
+          "seconds": 3.668549702008022,
+          "requests_per_second": 36.799283358790596,
+          "latency_ms": {
+            "mean": 27.25643843261233,
+            "median": 13.819670508382842,
+            "p95": 116.27240900998004,
+            "p99": 233.46255198703147,
+            "max": 498.0716959980782
+          },
+          "cpu_seconds": 1.375042,
+          "cpu_ms_per_request": 10.185496296296296,
+          "idle_adjusted_cpu_ms_per_request": 10.185496296296296,
+          "average_cpu_cores": 0.37481896435731954,
+          "peak_working_set_bytes": 46587904,
+          "peak_memory_bytes": 677826560,
+          "peak_swap_bytes": 0,
+          "peak_working_set_plus_swap_bytes": 46587904,
+          "memory_before": {
+            "lightweight-mb": {
+              "cpu_seconds": 0.013261,
+              "memory_bytes": 6111232,
+              "working_set_bytes": 4509696,
+              "swap_bytes": 0,
+              "anonymous_bytes": 2576384,
+              "shmem_bytes": 0
+            }
+          },
+          "memory_after": {
+            "lightweight-mb": {
+              "cpu_seconds": 1.388303,
+              "memory_bytes": 677826560,
+              "working_set_bytes": 45498368,
+              "swap_bytes": 0,
+              "anonymous_bytes": 39280640,
+              "shmem_bytes": 0
+            }
+          },
+          "latency_by_kind_ms": {
+            "artist": {
+              "mean": 24.42928042728454,
+              "median": 15.389123000204563,
+              "p95": 79.39456900930963,
+              "p99": 79.39456900930963,
+              "max": 79.39456900930963
+            },
+            "browse-recording": {
+              "mean": 143.38017113186652,
+              "median": 105.73974800354335,
+              "p95": 498.0716959980782,
+              "p99": 498.0716959980782,
+              "max": 498.0716959980782
+            },
+            "browse-release": {
+              "mean": 35.19919656433298,
+              "median": 20.95417698728852,
+              "p95": 117.98673798330128,
+              "p99": 117.98673798330128,
+              "max": 117.98673798330128
+            },
+            "browse-release-group": {
+              "mean": 62.69442242670006,
+              "median": 26.913374022115022,
+              "p95": 233.46255198703147,
+              "p99": 233.46255198703147,
+              "max": 233.46255198703147
+            },
+            "isrc": {
+              "mean": 3.477038780046213,
+              "median": 3.34296197979711,
+              "p95": 5.462553002871573,
+              "p99": 5.462553002871573,
+              "max": 5.462553002871573
+            },
+            "recording": {
+              "mean": 11.429929160400324,
+              "median": 5.798669997602701,
+              "p95": 37.012829998275265,
+              "p99": 50.5191269912757,
+              "max": 50.5191269912757
+            },
+            "recording-media": {
+              "mean": 14.998959249559059,
+              "median": 10.96468250034377,
+              "p95": 40.87184899253771,
+              "p99": 46.01392400218174,
+              "max": 46.01392400218174
+            },
+            "release": {
+              "mean": 24.33239107319553,
+              "median": 20.214774514897726,
+              "p95": 57.71428000298329,
+              "p99": 57.71428000298329,
+              "max": 57.71428000298329
+            },
+            "release-group": {
+              "mean": 11.828522550381926,
+              "median": 9.9889489938505,
+              "p95": 24.349649000214413,
+              "p99": 24.349649000214413,
+              "max": 24.349649000214413
+            },
+            "url": {
+              "mean": 21.670767571777105,
+              "median": 12.761265999870375,
+              "p95": 80.29363700188696,
+              "p99": 80.29363700188696,
+              "max": 80.29363700188696
+            },
+            "work": {
+              "mean": 34.951931717971874,
+              "median": 20.17231099307537,
+              "p95": 113.22384001687169,
+              "p99": 113.22384001687169,
+              "max": 113.22384001687169
+            }
+          }
+        },
+        {
+          "server": "lightweight",
+          "phase": "sustained-concurrency8",
+          "concurrency": 8,
+          "requests": 5795,
+          "successes": 5753,
+          "statuses": {
+            "200": 5753,
+            "404": 42
+          },
+          "errors": [
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.6933109727688134,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 34.84151599695906,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 10.202622012002394,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 28.97142100846395,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 45.02172497450374,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 6.779124989407137,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 3.4474990097805858,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 11.101100011728704,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 24.07011899049394,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 46.494559006532654,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 11.626311985310167,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 73.8967009820044,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 2.325019013369456,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 19.451030995696783,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 46.660316991619766,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 2.1455430251080543,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 46.78361999685876,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 15.748249017633498,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 11.270854010945186,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 10.043183021480218,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 18.09891199809499,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 2.0306270162109286,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 33.37060700869188,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 63.16437100758776,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 66.31528201978654,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 209.93712299969047,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 146.17429199279286,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 112.39536898210645,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 46.22512302012183,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 45.73070499463938,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 10.12934700702317,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 63.849722006125376,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 21.334874007152393,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 50.61948500224389,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 3.9469969924539328,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 11.34697801899165,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 86.8536930065602,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 13.89702400774695,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 11.980389012023807,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 2.745081001194194,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 54.19805500423536,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 5.605625978205353,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            }
+          ],
+          "seconds": 30.057823151000775,
+          "requests_per_second": 192.7950660594347,
+          "latency_ms": {
+            "mean": 41.45828520302496,
+            "median": 26.15629800129682,
+            "p95": 126.01647598785348,
+            "p99": 196.97355999960564,
+            "max": 389.2847519891802
+          },
+          "cpu_seconds": 34.066937,
+          "cpu_ms_per_request": 5.878677653149268,
+          "idle_adjusted_cpu_ms_per_request": 5.878677653149268,
+          "average_cpu_cores": 1.1333800464810355,
+          "peak_working_set_bytes": 51924992,
+          "peak_memory_bytes": 686399488,
+          "peak_swap_bytes": 0,
+          "peak_working_set_plus_swap_bytes": 51924992,
+          "memory_before": {
+            "lightweight-mb": {
+              "cpu_seconds": 1.388303,
+              "memory_bytes": 677826560,
+              "working_set_bytes": 45498368,
+              "swap_bytes": 0,
+              "anonymous_bytes": 39280640,
+              "shmem_bytes": 0
+            }
+          },
+          "memory_after": {
+            "lightweight-mb": {
+              "cpu_seconds": 35.45524,
+              "memory_bytes": 685953024,
+              "working_set_bytes": 51478528,
+              "swap_bytes": 0,
+              "anonymous_bytes": 45260800,
+              "shmem_bytes": 0
+            }
+          },
+          "latency_by_kind_ms": {
+            "artist": {
+              "mean": 41.193130367609164,
+              "median": 26.3245870009996,
+              "p95": 128.6637309822254,
+              "p99": 178.63656100234948,
+              "max": 205.7314650155604
+            },
+            "browse-recording": {
+              "mean": 64.49112195934494,
+              "median": 52.83044298994355,
+              "p95": 157.77346200775355,
+              "p99": 196.37981400592253,
+              "max": 389.2847519891802
+            },
+            "browse-release": {
+              "mean": 43.3445427332966,
+              "median": 34.45440450741444,
+              "p95": 114.73721600486897,
+              "p99": 159.00458800024353,
+              "max": 229.63126399554312
+            },
+            "browse-release-group": {
+              "mean": 47.94954776230346,
+              "median": 33.98229350568727,
+              "p95": 132.63700300012715,
+              "p99": 199.961581005482,
+              "max": 249.97937399894
+            },
+            "isrc": {
+              "mean": 37.7544139811237,
+              "median": 19.334958982653916,
+              "p95": 130.39122699410655,
+              "p99": 203.40571497217752,
+              "max": 272.36364502459764
+            },
+            "recording": {
+              "mean": 39.0632147880206,
+              "median": 23.23124502436258,
+              "p95": 125.04142100806348,
+              "p99": 208.9275250036735,
+              "max": 321.99585100170225
+            },
+            "recording-media": {
+              "mean": 38.737909245474846,
+              "median": 22.453237004810944,
+              "p95": 122.80385597841814,
+              "p99": 192.7642869995907,
+              "max": 271.3585500023328
+            },
+            "release": {
+              "mean": 40.157108622885126,
+              "median": 25.697252989630215,
+              "p95": 120.9485669969581,
+              "p99": 178.43672400340438,
+              "max": 211.76670599379577
+            },
+            "release-group": {
+              "mean": 39.5301554222812,
+              "median": 22.025973987183534,
+              "p95": 120.04427300416864,
+              "p99": 242.78281300212257,
+              "max": 300.5694519961253
+            },
+            "url": {
+              "mean": 40.60292415084136,
+              "median": 22.01853100268636,
+              "p95": 125.57313800789416,
+              "p99": 208.80971199949272,
+              "max": 240.22383900592104
+            },
+            "work": {
+              "mean": 39.36183967753701,
+              "median": 25.834554500761442,
+              "p95": 118.99602098856121,
+              "p99": 188.69537700084038,
+              "max": 229.8816589755006
+            }
+          }
+        }
+      ],
+      "notes": [
+        "Same app-style requests with fmt=json and identical includes; HTTP keep-alive and identity encoding.",
+        "CPU is cgroup usage_usec, excluding the benchmark client. Memory working set = memory.current - inactive_file; swap is reported separately.",
+        "Existing caches retained; no host cache flush, swap manipulation, or original service restart. First pass is not a controlled cold-cache benchmark.",
+        "Docker catalogue sequence supplied by operator: None. Lightweight sequence is recorded in lightweight_health.",
+        "Compare database placement and catalogue dates before interpreting results.",
+        "Read/API serving only; no lightweight replication or compaction during benchmark."
+      ],
+      "connections": 1,
+      "host": {
+        "logical_cpus": 16,
+        "memory_total_kib": 32591252,
+        "cpu_model": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz"
+      },
+      "lightweight_health": {
+        "schema_sequence": 31,
+        "replication_sequence": 189491,
+        "timestamp": "2026-10-04 13:00:49.700034+00"
+      },
+      "groups": {
+        "lightweight-mb": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/lightweight-mb-bench-3301a96350.service"
+      },
+      "idle": {
+        "lightweight-mb": {
+          "cpu_cores": 0.0,
+          "memory_bytes": 6111232,
+          "working_set_bytes": 4509696,
+          "swap_bytes": 0,
+          "anonymous_bytes": 2576384,
+          "shmem_bytes": 0
+        }
+      },
+      "finished_at": "2026-10-04T23:44:28+0900",
+      "status": "complete"
+    },
+    {
+      "started_at": "2026-10-04T23:44:56+0900",
+      "database": "/run/media/ayaneso/0c4b0053-b013-4d85-ab0e-49097c7c9c0e/tempig/lightweight-mb/musicbrainz-zstd.db",
+      "requests": [
+        {
+          "kind": "artist",
+          "path": "artist/201500bb-d0b7-49bf-9869-50e6496350b8",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "artist/201500bb-d0b7-49bf-9869-50e6496350b8"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/d70b0d40-1dac-4703-a025-39073ead3e08",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/d70b0d40-1dac-4703-a025-39073ead3e08"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/1c75e623-32dc-4e2d-82d2-72d966cbe82b",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/1c75e623-32dc-4e2d-82d2-72d966cbe82b"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/cfe0e8fb-2e0d-4a8c-81bb-5448cbc3d391",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/cfe0e8fb-2e0d-4a8c-81bb-5448cbc3d391"
+        },
+        {
+          "kind": "release",
+          "path": "release/c9496f63-4978-4008-b069-953e8fb1f8a6",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/c9496f63-4978-4008-b069-953e8fb1f8a6"
+        },
+        {
+          "kind": "release",
+          "path": "release/87865438-2b9b-4462-bb9e-73ea1873108e",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/87865438-2b9b-4462-bb9e-73ea1873108e"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/7cd8d693-ec09-4b33-ad93-f1137ff77e81",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/7cd8d693-ec09-4b33-ad93-f1137ff77e81"
+        },
+        {
+          "kind": "work",
+          "path": "work/7b11aea3-c733-42a5-a8cb-de0becb5f6ba",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/7b11aea3-c733-42a5-a8cb-de0becb5f6ba"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://www.youtube.com/channel/UCqm3BQLlJfvkTsX_hvm0UmA",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/JPB602202407",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/JPB602202407"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/JPV752307972",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/JPV752307972"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording offset 0"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 100,
+            "fmt": "json"
+          },
+          "label": "recording offset 100"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release offset 0"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group offset 0"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/94908729-fd6c-477b-adb1-f56602483dcf",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/94908729-fd6c-477b-adb1-f56602483dcf"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/94908729-fd6c-477b-adb1-f56602483dcf",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/94908729-fd6c-477b-adb1-f56602483dcf"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/04188d36-fbac-4643-845d-f80ca7421b00",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/04188d36-fbac-4643-845d-f80ca7421b00"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/04188d36-fbac-4643-845d-f80ca7421b00",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/04188d36-fbac-4643-845d-f80ca7421b00"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/1267cccc-3954-46ba-be42-b54202b6ecec",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/1267cccc-3954-46ba-be42-b54202b6ecec"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/1267cccc-3954-46ba-be42-b54202b6ecec",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/1267cccc-3954-46ba-be42-b54202b6ecec"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/b88bb50e-08cf-416a-8552-110131681d5b",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/b88bb50e-08cf-416a-8552-110131681d5b"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/b88bb50e-08cf-416a-8552-110131681d5b",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/b88bb50e-08cf-416a-8552-110131681d5b"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/760f144c-4c32-43e7-a57f-4d848e496e66",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/760f144c-4c32-43e7-a57f-4d848e496e66"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/760f144c-4c32-43e7-a57f-4d848e496e66",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/760f144c-4c32-43e7-a57f-4d848e496e66"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/c5e61597-3d03-44da-b2b0-19220da24492",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/c5e61597-3d03-44da-b2b0-19220da24492"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/c5e61597-3d03-44da-b2b0-19220da24492",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/c5e61597-3d03-44da-b2b0-19220da24492"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/6b30c087-58c8-4890-b736-73f79324ee10",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/6b30c087-58c8-4890-b736-73f79324ee10"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/6b30c087-58c8-4890-b736-73f79324ee10",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/6b30c087-58c8-4890-b736-73f79324ee10"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5"
+        },
+        {
+          "kind": "recording",
+          "path": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6"
+        },
+        {
+          "kind": "recording-media",
+          "path": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6",
+          "query": {
+            "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+            "fmt": "json"
+          },
+          "label": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6"
+        },
+        {
+          "kind": "release",
+          "path": "release/50749a8a-5cc3-4cef-93b5-21b10e4a24c8",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/50749a8a-5cc3-4cef-93b5-21b10e4a24c8"
+        },
+        {
+          "kind": "release",
+          "path": "release/8bb101fd-f894-4d33-8a2a-15c26dadaed0",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/8bb101fd-f894-4d33-8a2a-15c26dadaed0"
+        },
+        {
+          "kind": "release",
+          "path": "release/01fd6efd-b869-47fc-b739-20206beecf53",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/01fd6efd-b869-47fc-b739-20206beecf53"
+        },
+        {
+          "kind": "release",
+          "path": "release/eb805af1-19fa-4fec-8334-b8940bb95ca8",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/eb805af1-19fa-4fec-8334-b8940bb95ca8"
+        },
+        {
+          "kind": "release",
+          "path": "release/8551cd49-7da6-3139-809d-e48f6f3453e8",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/8551cd49-7da6-3139-809d-e48f6f3453e8"
+        },
+        {
+          "kind": "release",
+          "path": "release/b7ee1656-c116-452e-a2d2-419073990f78",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/b7ee1656-c116-452e-a2d2-419073990f78"
+        },
+        {
+          "kind": "release",
+          "path": "release/9532aa07-ff6b-4293-ab8f-fd36ebb71e36",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/9532aa07-ff6b-4293-ab8f-fd36ebb71e36"
+        },
+        {
+          "kind": "release",
+          "path": "release/6180708a-4cbc-4e54-8cec-178768feab8e",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/6180708a-4cbc-4e54-8cec-178768feab8e"
+        },
+        {
+          "kind": "release",
+          "path": "release/38723a6f-2178-4acc-a88f-cb0e86895453",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/38723a6f-2178-4acc-a88f-cb0e86895453"
+        },
+        {
+          "kind": "release",
+          "path": "release/930105c9-db2c-472b-8b21-45bb22346852",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/930105c9-db2c-472b-8b21-45bb22346852"
+        },
+        {
+          "kind": "release",
+          "path": "release/10ac6630-f65f-4875-8494-750f850eccdc",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/10ac6630-f65f-4875-8494-750f850eccdc"
+        },
+        {
+          "kind": "release",
+          "path": "release/104d9f0b-2a48-422f-a5ed-a51c2d194260",
+          "query": {
+            "inc": "recordings+artist-credits+url-rels",
+            "fmt": "json"
+          },
+          "label": "release/104d9f0b-2a48-422f-a5ed-a51c2d194260"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/7532a980-175f-4927-a4ae-f982512ffbcb",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/7532a980-175f-4927-a4ae-f982512ffbcb"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/b482e220-263f-428b-8e03-0b0acd91ecce",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/b482e220-263f-428b-8e03-0b0acd91ecce"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/83df5342-a125-41a1-9d9f-2b43e75383fb",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/83df5342-a125-41a1-9d9f-2b43e75383fb"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/3eeb5e53-dfd9-4d80-90d8-0bc1954b092d",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/3eeb5e53-dfd9-4d80-90d8-0bc1954b092d"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/5f6385c4-86a6-4405-a35e-6fd23f2397cf",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/5f6385c4-86a6-4405-a35e-6fd23f2397cf"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/c4e6857b-a490-4747-979d-ade2e8dac90e",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/c4e6857b-a490-4747-979d-ade2e8dac90e"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/849b8429-b64f-47a5-9a06-c91d8d7a5902",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/849b8429-b64f-47a5-9a06-c91d8d7a5902"
+        },
+        {
+          "kind": "release-group",
+          "path": "release-group/e1e36384-4907-4fe5-9081-bb233b7661cc",
+          "query": {
+            "inc": "artists+releases+url-rels",
+            "fmt": "json"
+          },
+          "label": "release-group/e1e36384-4907-4fe5-9081-bb233b7661cc"
+        },
+        {
+          "kind": "work",
+          "path": "work/b181e200-9037-3ccd-b993-ac144d4b373b",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/b181e200-9037-3ccd-b993-ac144d4b373b"
+        },
+        {
+          "kind": "work",
+          "path": "work/adc31a67-9a10-33e0-8723-b342215b977b",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/adc31a67-9a10-33e0-8723-b342215b977b"
+        },
+        {
+          "kind": "work",
+          "path": "work/8638ccf3-28b9-341a-8b28-823f58dc1841",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/8638ccf3-28b9-341a-8b28-823f58dc1841"
+        },
+        {
+          "kind": "work",
+          "path": "work/a4484b26-6265-3e22-b31e-410bb75af26a",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/a4484b26-6265-3e22-b31e-410bb75af26a"
+        },
+        {
+          "kind": "work",
+          "path": "work/5b698c3c-8bdc-31fd-8a37-42c0386950cb",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/5b698c3c-8bdc-31fd-8a37-42c0386950cb"
+        },
+        {
+          "kind": "work",
+          "path": "work/7bce833d-b97f-371d-bfda-139a0ded681a",
+          "query": {
+            "inc": "recording-rels+work-rels",
+            "fmt": "json"
+          },
+          "label": "work/7bce833d-b97f-371d-bfda-139a0ded681a"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://vgmdb.net/artist/9506",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 8411514"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://tidal.com/artist/3932228",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 18149917"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://www.discogs.com/label/35015",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 486443"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://www.discogs.com/artist/6388150",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 19449763"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://www.deezer.com/album/945984431",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 19889212"
+        },
+        {
+          "kind": "url",
+          "path": "url",
+          "query": {
+            "resource": "https://tidal.com/album/452222064",
+            "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+            "fmt": "json"
+          },
+          "label": "url 18719309"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/ATN262214501",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/ATN262214501"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/JPPO01410805",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/JPPO01410805"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/DEU241502416",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/DEU241502416"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/QZYD92404495",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/QZYD92404495"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/FRX930100120",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/FRX930100120"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/GB8KE2156813",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/GB8KE2156813"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/NODBI1301030",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/NODBI1301030"
+        },
+        {
+          "kind": "isrc",
+          "path": "isrc/USSM13300637",
+          "query": {
+            "fmt": "json"
+          },
+          "label": "isrc/USSM13300637"
+        },
+        {
+          "kind": "artist",
+          "path": "artist/f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "Chester W."
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse Chester W."
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse Chester W."
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse Chester W."
+        },
+        {
+          "kind": "artist",
+          "path": "artist/331cb223-f951-48ef-9329-e08f6bdc7f3e",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "Out of Grace"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse Out of Grace"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse Out of Grace"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse Out of Grace"
+        },
+        {
+          "kind": "artist",
+          "path": "artist/074006d0-035e-476f-a4aa-f864b0aaa126",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "Robert Reich"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse Robert Reich"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse Robert Reich"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse Robert Reich"
+        },
+        {
+          "kind": "artist",
+          "path": "artist/19585101-8735-4df6-bc77-c3435862f303",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "Terry Devine-King"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "19585101-8735-4df6-bc77-c3435862f303",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse Terry Devine-King"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "19585101-8735-4df6-bc77-c3435862f303",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse Terry Devine-King"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "19585101-8735-4df6-bc77-c3435862f303",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse Terry Devine-King"
+        },
+        {
+          "kind": "artist",
+          "path": "artist/4901c29c-ed83-4b0b-9465-f5b89784b81b",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "The Cowboy"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse The Cowboy"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse The Cowboy"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse The Cowboy"
+        },
+        {
+          "kind": "artist",
+          "path": "artist/d2f33594-8a7e-4654-bf84-f37487087384",
+          "query": {
+            "inc": "aliases+recording-rels+url-rels",
+            "fmt": "json"
+          },
+          "label": "Dedé Cunha"
+        },
+        {
+          "kind": "browse-recording",
+          "path": "recording",
+          "query": {
+            "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "recording browse Dedé Cunha"
+        },
+        {
+          "kind": "browse-release",
+          "path": "release",
+          "query": {
+            "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release browse Dedé Cunha"
+        },
+        {
+          "kind": "browse-release-group",
+          "path": "release-group",
+          "query": {
+            "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+            "inc": "artist-credits",
+            "limit": 100,
+            "offset": 0,
+            "fmt": "json"
+          },
+          "label": "release-group browse Dedé Cunha"
+        }
+      ],
+      "results": [
+        {
+          "server": "lightweight",
+          "phase": "warmup",
+          "concurrency": 1,
+          "requests": 135,
+          "successes": 134,
+          "statuses": {
+            "200": 134,
+            "404": 1
+          },
+          "errors": [
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.34784499439410865,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            }
+          ],
+          "seconds": 0.7899293549999129,
+          "requests_per_second": 170.9013586411343,
+          "latency_ms": {
+            "mean": 5.819862477790648,
+            "median": 3.248984503443353,
+            "p95": 21.516028995392844,
+            "p99": 56.60592200001702,
+            "max": 82.7348580060061
+          },
+          "cpu_seconds": 0.822649,
+          "cpu_ms_per_request": 6.093696296296296,
+          "idle_adjusted_cpu_ms_per_request": 6.093696296296296,
+          "average_cpu_cores": 1.041420976183485,
+          "peak_working_set_bytes": 42254336,
+          "peak_memory_bytes": 42254336,
+          "peak_swap_bytes": 0,
+          "peak_working_set_plus_swap_bytes": 42254336,
+          "memory_before": {
+            "lightweight-mb": {
+              "cpu_seconds": 0.014217,
+              "memory_bytes": 3174400,
+              "working_set_bytes": 3174400,
+              "swap_bytes": 0,
+              "anonymous_bytes": 2764800,
+              "shmem_bytes": 0
+            }
+          },
+          "memory_after": {
+            "lightweight-mb": {
+              "cpu_seconds": 0.836866,
+              "memory_bytes": 42254336,
+              "working_set_bytes": 42254336,
+              "swap_bytes": 0,
+              "anonymous_bytes": 38973440,
+              "shmem_bytes": 0
+            }
+          },
+          "latency_by_kind_ms": {
+            "artist": {
+              "mean": 5.533505572072629,
+              "median": 2.715409005759284,
+              "p95": 21.516028995392844,
+              "p99": 21.516028995392844,
+              "max": 21.516028995392844
+            },
+            "browse-recording": {
+              "mean": 29.99865987658268,
+              "median": 21.715021997806616,
+              "p95": 82.7348580060061,
+              "p99": 82.7348580060061,
+              "max": 82.7348580060061
+            },
+            "browse-release": {
+              "mean": 10.212440280676153,
+              "median": 6.279901979723945,
+              "p95": 32.15515098418109,
+              "p99": 32.15515098418109,
+              "max": 32.15515098418109
+            },
+            "browse-release-group": {
+              "mean": 12.605444727731603,
+              "median": 5.30995600274764,
+              "p95": 42.77553400606848,
+              "p99": 42.77553400606848,
+              "max": 42.77553400606848
+            },
+            "isrc": {
+              "mean": 0.7664284429564658,
+              "median": 0.7754660036880523,
+              "p95": 1.179703016532585,
+              "p99": 1.179703016532585,
+              "max": 1.179703016532585
+            },
+            "recording": {
+              "mean": 2.820358579722984,
+              "median": 2.4363739939872175,
+              "p95": 4.959509999025613,
+              "p99": 9.691852988908067,
+              "max": 9.691852988908067
+            },
+            "recording-media": {
+              "mean": 3.629031959072953,
+              "median": 3.6375405034050345,
+              "p95": 5.792438983917236,
+              "p99": 6.150881992653012,
+              "max": 6.150881992653012
+            },
+            "release": {
+              "mean": 4.810137360306856,
+              "median": 4.4186080049257725,
+              "p95": 11.974096007179469,
+              "p99": 11.974096007179469,
+              "max": 11.974096007179469
+            },
+            "release-group": {
+              "mean": 2.518407670625796,
+              "median": 2.139235002687201,
+              "p95": 4.430504981428385,
+              "p99": 4.430504981428385,
+              "max": 4.430504981428385
+            },
+            "url": {
+              "mean": 2.4854210080645447,
+              "median": 2.0554939983412623,
+              "p95": 4.57600801018998,
+              "p99": 4.57600801018998,
+              "max": 4.57600801018998
+            },
+            "work": {
+              "mean": 5.437878999925617,
+              "median": 3.0835459765512496,
+              "p95": 16.732304997276515,
+              "p99": 16.732304997276515,
+              "max": 16.732304997276515
+            }
+          }
+        },
+        {
+          "server": "lightweight",
+          "phase": "sustained-concurrency8",
+          "concurrency": 8,
+          "requests": 28971,
+          "successes": 28760,
+          "statuses": {
+            "200": 28760,
+            "404": 211
+          },
+          "errors": [
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6790169863961637,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.9953679982572794,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6227569829206914,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.4613249911926687,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5302490026224405,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7167050207499415,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8141460129991174,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.9713720064610243,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7279980054590851,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.172257005237043,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6034509860910475,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5455290083773434,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.554394006030634,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8941560226958245,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.051158003974706,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.27678199694491923,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6941780156921595,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6739880191162229,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6331829936243594,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7102619856595993,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7081649964675307,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.550692988326773,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6532509869430214,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.629154994385317,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7019560143817216,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6729000015184283,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6978989986237139,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7175100035965443,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6519590097013861,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7316269911825657,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6626480026170611,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.3160909875296056,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6483060133177787,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.620380993699655,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8019669912755489,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7485050009563565,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 2.849076990969479,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5170399963390082,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8069069881457835,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5395540210884064,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.1149989732075483,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6267520075198263,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5556169780902565,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.3651290026027709,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.638205005088821,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5339669878594577,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7164400012698025,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.35680801374837756,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6139909964986145,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6682479870505631,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6661289953626692,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7479450141545385,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7304379832930863,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6611819844692945,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7200609834399074,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.4903240187559277,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.48040199908427894,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8018650114536285,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.0227849998045713,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6488820072263479,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6709199806209654,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.47795899445191026,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.703142024576664,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.2988280213903636,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6977369775995612,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7129050209186971,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8101279963739216,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.9564740175846964,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8802230004221201,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6577149906661361,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.21881397697143257,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6302380061242729,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.42347199632786214,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.3625670215114951,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.44048597919754684,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6010649958625436,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.575761980144307,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5882940022274852,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8906889997888356,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.3562020030803978,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7112500024959445,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5807880079373717,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7003250066190958,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6890519871376455,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6581830093637109,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5861230019945651,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.602810992859304,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6317159859463573,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7026169914752245,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.78691600356251,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6449279899243265,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6693479954265058,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7930809806566685,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5400309746619314,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.1915960058104247,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6992759881541133,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7272000075317919,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.213111012475565,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.0592890030238777,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.5010189963504672,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.2444669953547418,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6322520202957094,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6585079827345908,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.9715990163385868,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.4926109977532178,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.4447579849511385,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.47930199070833623,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7233349897433072,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7055210007820278,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6807679892517626,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.44506200356408954,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.4867280076723546,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5316459864843637,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7514609897043556,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.639972993871197,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7954419997986406,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5163419991731644,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.31721999403089285,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.0531270236242563,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8094029908534139,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.318996015470475,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.326276000123471,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.566943985177204,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.3763220156542957,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6197460170369595,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.0946510010398924,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8450750028714538,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.46643000678159297,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.590858020586893,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8810040017124265,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.1610930087044835,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7185529975686222,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.46444498002529144,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6497169961221516,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5814399919472635,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7507919799536467,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 2.0461439853534102,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.1556769895832986,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.948781002080068,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.2975909921806306,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.739982002414763,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.4684089983347803,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.4546529962681234,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5318949988577515,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6506910140160471,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.44713899842463434,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7466779788956046,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.47293701209127903,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.9199459746014327,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.2150289947167039,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.8258139898534864,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.379714987706393,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.48557098489254713,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7158759981393814,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8168380009010434,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7387360092252493,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.30745501862838864,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5138679989613593,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.1023789993487298,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5142790032550693,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.0889169934671372,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.4448269794229418,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6180709751788527,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5450059834402055,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7968809804879129,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5018419760745019,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.376842992613092,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.32814600854180753,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.1395140027161688,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.684120983351022,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7737450068816543,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6091519899200648,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5709819961339235,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6942199834156781,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.693087000399828,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7795180135872215,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6458509888034314,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6165069935377687,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.0187099978793412,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5878910014871508,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.23191500804387033,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.4799339803867042,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.3565960214473307,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7432989950757474,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 2.122190984664485,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8736950112506747,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5360509967431426,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.9871969814412296,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6942350009921938,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7975049957167357,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.36989900399930775,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.312459004111588,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.4041849751956761,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.4336340061854571,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.9097059955820441,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6911939999554306,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6191169959492981,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7824549975339323,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.747120997402817,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.23924998822622,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.4616689877584577,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.180035003926605,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.5702679918613285,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.844642985612154,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.6605319795198739,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7639100076630712,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.8573259983677417,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 1.3235480000730604,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.3650659928098321,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.9077319991774857,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            },
+            {
+              "kind": "isrc",
+              "path": "isrc/JPB602202407",
+              "label": "isrc/JPB602202407",
+              "milliseconds": 0.7145889976527542,
+              "status": 404,
+              "error": "HTTP 404",
+              "response_bytes": 22
+            }
+          ],
+          "seconds": 30.028356191003695,
+          "requests_per_second": 964.7880761678033,
+          "latency_ms": {
+            "mean": 8.314220419148148,
+            "median": 4.310080490540713,
+            "p95": 30.966766003984958,
+            "p99": 92.03616497688927,
+            "max": 141.66845701402053
+          },
+          "cpu_seconds": 225.158396,
+          "cpu_ms_per_request": 7.771854475164821,
+          "idle_adjusted_cpu_ms_per_request": 7.771854475164821,
+          "average_cpu_cores": 7.498192527350399,
+          "peak_working_set_bytes": 253112320,
+          "peak_memory_bytes": 253116416,
+          "peak_swap_bytes": 0,
+          "peak_working_set_plus_swap_bytes": 253112320,
+          "memory_before": {
+            "lightweight-mb": {
+              "cpu_seconds": 0.836866,
+              "memory_bytes": 42209280,
+              "working_set_bytes": 42209280,
+              "swap_bytes": 0,
+              "anonymous_bytes": 38973440,
+              "shmem_bytes": 0
+            }
+          },
+          "memory_after": {
+            "lightweight-mb": {
+              "cpu_seconds": 225.995262,
+              "memory_bytes": 251355136,
+              "working_set_bytes": 251351040,
+              "swap_bytes": 0,
+              "anonymous_bytes": 246870016,
+              "shmem_bytes": 0
+            }
+          },
+          "latency_by_kind_ms": {
+            "artist": {
+              "mean": 7.6966614372819455,
+              "median": 3.8842310023028404,
+              "p95": 31.083176989341155,
+              "p99": 36.93286099587567,
+              "max": 42.36764000961557
+            },
+            "browse-recording": {
+              "mean": 45.030074979927775,
+              "median": 36.87211000942625,
+              "p95": 114.69874699832872,
+              "p99": 124.08887801575474,
+              "max": 141.66845701402053
+            },
+            "browse-release": {
+              "mean": 14.789703992643467,
+              "median": 6.768645020201802,
+              "p95": 49.39728800673038,
+              "p99": 54.01177899329923,
+              "max": 93.97806599736214
+            },
+            "browse-release-group": {
+              "mean": 17.952208886088666,
+              "median": 7.82847851223778,
+              "p95": 60.93972397502512,
+              "p99": 66.92634100909345,
+              "max": 77.37447900581174
+            },
+            "isrc": {
+              "mean": 1.1447945893162168,
+              "median": 1.0665909794624895,
+              "p95": 1.9860920147038996,
+              "p99": 3.3724199747666717,
+              "max": 7.97489398973994
+            },
+            "recording": {
+              "mean": 4.152314412640933,
+              "median": 3.825010993750766,
+              "p95": 7.6931210060138255,
+              "p99": 14.110455987975001,
+              "max": 19.829416007269174
+            },
+            "recording-media": {
+              "mean": 4.8035000996897,
+              "median": 4.77604400657583,
+              "p95": 7.619042007718235,
+              "p99": 9.67303101788275,
+              "max": 14.295238011982292
+            },
+            "release": {
+              "mean": 6.840508831311033,
+              "median": 5.8501085004536435,
+              "p95": 19.073403003858402,
+              "p99": 23.995216004550457,
+              "max": 29.222645011032
+            },
+            "release-group": {
+              "mean": 3.1001473040874097,
+              "median": 3.0697750044055283,
+              "p95": 4.837063024751842,
+              "p99": 6.263820978347212,
+              "max": 8.912449004128575
+            },
+            "url": {
+              "mean": 2.5461266722293576,
+              "median": 2.5482734927209094,
+              "p95": 4.041044012410566,
+              "p99": 5.729388009058312,
+              "max": 7.202881999546662
+            },
+            "work": {
+              "mean": 7.9721018104281764,
+              "median": 4.029485018691048,
+              "p95": 27.319015003740788,
+              "p99": 30.42254300089553,
+              "max": 36.438505980186164
+            }
+          }
+        }
+      ],
+      "notes": [
+        "Same app-style requests with fmt=json and identical includes; HTTP keep-alive and identity encoding.",
+        "CPU is cgroup usage_usec, excluding the benchmark client. Memory working set = memory.current - inactive_file; swap is reported separately.",
+        "Existing caches retained; no host cache flush, swap manipulation, or original service restart. First pass is not a controlled cold-cache benchmark.",
+        "Docker catalogue sequence supplied by operator: None. Lightweight sequence is recorded in lightweight_health.",
+        "Compare database placement and catalogue dates before interpreting results.",
+        "Read/API serving only; no lightweight replication or compaction during benchmark."
+      ],
+      "connections": 8,
+      "host": {
+        "logical_cpus": 16,
+        "memory_total_kib": 32591252,
+        "cpu_model": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz"
+      },
+      "lightweight_health": {
+        "schema_sequence": 31,
+        "replication_sequence": 189491,
+        "timestamp": "2026-10-04 13:00:49.700034+00"
+      },
+      "groups": {
+        "lightweight-mb": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/lightweight-mb-bench-a799be3620.service"
+      },
+      "idle": {
+        "lightweight-mb": {
+          "cpu_cores": 0.0,
+          "memory_bytes": 3174400,
+          "working_set_bytes": 3174400,
+          "swap_bytes": 0,
+          "anonymous_bytes": 2764800,
+          "shmem_bytes": 0
+        }
+      },
+      "finished_at": "2026-10-04T23:45:37+0900",
+      "status": "complete"
+    }
+  ],
+  "app_field_parity": [
+    {
+      "kind": "artist",
+      "path": "artist/201500bb-d0b7-49bf-9869-50e6496350b8",
+      "seconds": 0.03701777898822911,
+      "differences": []
+    },
+    {
+      "kind": "recording",
+      "path": "recording/d70b0d40-1dac-4703-a025-39073ead3e08",
+      "seconds": 0.009815044002607465,
+      "differences": []
+    },
+    {
+      "kind": "recording",
+      "path": "recording/1c75e623-32dc-4e2d-82d2-72d966cbe82b",
+      "seconds": 0.0036514509993139654,
+      "differences": []
+    },
+    {
+      "kind": "recording",
+      "path": "recording/cfe0e8fb-2e0d-4a8c-81bb-5448cbc3d391",
+      "seconds": 0.0023420059878844768,
+      "differences": []
+    },
+    {
+      "kind": "release",
+      "path": "release/c9496f63-4978-4008-b069-953e8fb1f8a6",
+      "seconds": 0.002929790993221104,
+      "differences": []
+    },
+    {
+      "kind": "release",
+      "path": "release/87865438-2b9b-4462-bb9e-73ea1873108e",
+      "seconds": 0.0011191340163350105,
+      "differences": []
+    },
+    {
+      "kind": "release-group",
+      "path": "release-group/7cd8d693-ec09-4b33-ad93-f1137ff77e81",
+      "seconds": 0.0023945709981489927,
+      "differences": []
+    },
+    {
+      "kind": "work",
+      "path": "work/7b11aea3-c733-42a5-a8cb-de0becb5f6ba",
+      "seconds": 0.016254471003776416,
+      "differences": []
+    },
+    {
+      "kind": "url",
+      "path": "url",
+      "seconds": 0.0019927420071326196,
+      "differences": []
+    },
+    {
+      "kind": "isrc",
+      "path": "isrc/JPB602202407",
+      "seconds": 0.000695783004630357,
+      "differences": []
+    },
+    {
+      "kind": "isrc",
+      "path": "isrc/JPV752307972",
+      "seconds": 0.0006031399825587869,
+      "differences": []
+    },
+    {
+      "kind": "browse-recording",
+      "path": "recording",
+      "seconds": 0.07784763700328767,
+      "differences": []
+    },
+    {
+      "kind": "browse-release",
+      "path": "release",
+      "seconds": 0.029967076989123598,
+      "differences": []
+    },
+    {
+      "kind": "browse-release-group",
+      "path": "release-group",
+      "seconds": 0.030832621996523812,
+      "differences": []
+    }
+  ],
+  "verification": "Full Go tests, go vet, race checks for reader transitions and integrated serving; cached real packet 189491 applied to reconstructed temporary compressed mirror and checked against its feed after-images. Production catalogue served read-only.",
+  "omitted": "Per-request samples remain in /tmp/lmb-parallel-benchmark-{1,8}.json on the benchmark host."
+}

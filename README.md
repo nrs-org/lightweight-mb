@@ -5,10 +5,15 @@ with SQLite. It retains global catalogue coverage while discarding columns and
 tables the current app does not use. Standard MusicBrainz dbmirror v2 packets
 keep it current without retaining PostgreSQL after bootstrap.
 
-This is a first implementation, validated against a small export from a live
-schema-31 mirror and one real replication packet. Full-catalogue size and
-performance have not yet been measured. Keep the original mirror until the full
-export and application comparison succeed.
+Bootstrap accepts either an existing PostgreSQL mirror (`export`) or an
+official core MusicBrainz dump (`import-dump`). Direct archive import does not
+require PostgreSQL or Docker.
+
+The global compressed catalogue, real replication packets, and the current
+application's retained fields have been validated against the schema-31 mirror.
+See [compressed storage](docs/compressed-storage.md) for measured sizes and
+[server benchmarks](docs/server-benchmark.md) for response time, CPU, and memory
+comparisons against the original Docker stack.
 
 ## Build
 
@@ -24,6 +29,22 @@ make check
 
 The stripped initial Linux executable is about 8.4 MiB. There are no Rust build
 artifacts. Go's build/module caches are outside the repository by default.
+
+## Bootstrap from a dump
+
+```sh
+mkdir -p data
+bin/lightweight-mb import-dump --db data/musicbrainz-from-dump.db /path/to/mbdump.tar.bz2
+bin/lightweight-mb inspect --db data/musicbrainz-from-dump.db
+```
+
+This streams the core archive directly into the retained projection, including
+its replication state. It also accepts extracted dump directories, uncompressed
+tar, and gzip tar; supports `--storage plain|packed|zstd`; and uses the export's
+disk safeguards and atomic publication. No full archive extraction is needed.
+Only schema-31 dumps with valid replication metadata and all retained table
+files are accepted. See [docs/dump-import.md](docs/dump-import.md) for compressed
+imports, disk budgeting, and replication commands.
 
 ## Bootstrap from the existing mirror
 
@@ -44,7 +65,7 @@ The output directory must already exist. A long source snapshot can retain
 PostgreSQL's old row versions while replication writes continue; bootstrap
 during a quiet period or pause the source replication job for its duration.
 
-Budget approximately **20–30 GB for the database**, **30–40 GB for normal
+For the default plain layout, budget approximately **20–30 GB for the database**, **30–40 GB for normal
 operation**, and extra space for index construction, another snapshot, or full
 compaction. These are estimates, not measurements of a complete export. The
 existing mirror remains on disk during bootstrap. An external disk is useful
@@ -65,6 +86,33 @@ bin/lightweight-mb export --limit 200 --db data/diagnostic.db
 bin/lightweight-mb export-sql
 ```
 
+## Experimental compressed storage
+
+`export --storage zstd` compresses table and index pages through an optional
+Zstandard SQLite extension. The server can query it directly and apply normal
+MusicBrainz replication packets. Build with `make compression`, then run
+`serve --sync-interval 1h` to use parallel readers and coordinated replication. The source mirror is read-only during export.
+
+The completed global export contains **231,717,321 projected rows across 36
+tables in 8.47 GB** (7.89 GiB), including indexes. Applying eight subsequent
+live packets grew it to **8.71 GB**; a verified level-19 compaction reduced it
+to **8.44 GB**. A 2 GiB filesystem reserve is enabled by
+default for exports, and `--max-bytes` can cap the compressed main file. Extra space is
+needed for sorting, journals, and replication staging. See
+[docs/compressed-storage.md](docs/compressed-storage.md) for build/use commands,
+measurements, and the exclusive-locking constraint.
+
+Compressed writes default to level 19 and clear obsolete bytes on pages being
+updated. In a two-packet full-catalogue comparison, this reduced physical growth
+from 161 MB to 24 MB without rebuilding, with more compression CPU time.
+`LMB_ZSTD_LEVEL=6` opts into faster writes. See the measurements and limits below.
+
+The earlier `--storage packed` payload-only prototype remains available. It
+leaves large lookup indexes uncompressed and extrapolates to 9.5 GB for just
+three tables; see [docs/packed-storage.md](docs/packed-storage.md). Both optional
+layouts auto-detect in `serve`, `sync`, `apply`, and `inspect`. Plain remains the
+default.
+
 ## Serve musiclib-rs
 
 ```sh
@@ -79,10 +127,19 @@ MUSICBRAINZ_BASE_URL=http://127.0.0.1:5001/ws/2
 
 `GET /healthz` returns schema and replication sequence. No application code
 changes are needed. Default serving uses eight read connections with a 16 MiB
-SQLite page cache each; `--connections` changes that budget. OS file caching is
-additional and does not require loading the whole catalogue into RAM.
+SQLite page cache each. Compressed readers also have an 8 MiB outer SQLite cache;
+packed readers have a 2 MiB decoded-block cache per connection. `--connections`
+changes the pool size and memory budget. OS file caching is additional and does
+not require loading the whole catalogue into RAM.
 
 ## Replication
+
+For compressed Zstandard storage, use `serve --sync-interval 1h` and set the
+token below before starting the server. Standalone `sync`/`apply` require the
+compressed server to be stopped. Integrated sync downloads packets while serving
+reads, then drains and closes readers for each apply before reopening the pool.
+The separate-worker examples here apply to
+plain and packed storage.
 
 Use the same MetaBrainz Live Data Feed token as the existing mirror. Put it in
 the environment, rather than passing it as a command-line argument:
@@ -116,7 +173,7 @@ uses a read transaction, so it sees one complete mirror state.
 
 Release dates and artist browsing are queried from replicated source rows;
 there are no independently refreshed discography or date caches to drift.
-WAL mode lets the API read while the worker writes. Run one replication worker
+For plain/packed storage, WAL mode lets the API read while the worker writes. Run one replication worker
 per database, on the same host/local filesystem as the API. Do not place the
 SQLite file on a network filesystem. Long-lived readers or very large catch-up
 packets can increase WAL disk use. Run catch-up regularly.
@@ -131,14 +188,19 @@ failure if running it as a daemon. It does not perform arbitrary backward undo.
 
 - Lookup: artist, recording, release, release-group, work, URL (MBID or exact
   `resource=`), and ISRC.
-- Browse: recordings, releases, and release-groups credited to an artist, with
-  `limit`/`offset` and accurate de-duplicated counts.
+- Browse: recordings, releases, and release-groups credited to an artist, and
+  recordings linked to a work (`recording?work=`), with `limit`/`offset` and
+  accurate de-duplicated counts.
 - The `inc=` combinations currently used by musiclib-rs: artist aliases;
-  credits; relevant URL, artist, recording, and work relationships; release
-  tracks; release-group releases; recording releases/media and ISRCs.
-- Canonical MBIDs and redirects, partial dates, release status/country,
-  release-group primary/secondary types, video flags, per-track credits and
-  durations, relationship directions and attributes.
+  credits; relevant URL, artist, recording, and work relationships (including
+  work `artist-rels`); release tracks; release-group releases; recording
+  releases/media and ISRCs.
+- Canonical MBIDs and redirects, partial dates, release status/country and
+  `cover-art-archive` summary (`artwork`, `front`, `back`, `darkened`, `count`),
+  release-group primary/secondary types, work `language`/`languages`, video
+  flags, per-track credits and durations, relationship directions, dates,
+  `type-id`, `source-credit`/`target-credit`, and attributes (`attribute-ids`,
+  `attribute-values`, `attribute-credits`).
 
 Only JSON is implemented. Search, editing, unrelated entities, and unrequested
 metadata are outside scope. Unsupported parameters fail explicitly. This is

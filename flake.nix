@@ -7,7 +7,7 @@
   in {
     devShells = forAllSystems (system: let pkgs = import nixpkgs { inherit system; }; in {
       default = pkgs.mkShell {
-        packages = [ pkgs.go pkgs.gcc pkgs.gnumake pkgs.sqlite pkgs.postgresql ];
+        packages = [ pkgs.go pkgs.gcc pkgs.gnumake pkgs.sqlite pkgs.postgresql pkgs.zstd pkgs.pkg-config pkgs.curl pkgs.patch ];
       };
     });
   };

@@ -1,0 +1,5617 @@
+{
+  "burst": {
+    "started_at": "2026-10-04T22:52:39+0900",
+    "database": "/run/media/ayaneso/0c4b0053-b013-4d85-ab0e-49097c7c9c0e/tempig/lightweight-mb/musicbrainz-zstd.db",
+    "requests": [
+      {
+        "kind": "artist",
+        "path": "artist/201500bb-d0b7-49bf-9869-50e6496350b8",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "artist/201500bb-d0b7-49bf-9869-50e6496350b8"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/d70b0d40-1dac-4703-a025-39073ead3e08",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/d70b0d40-1dac-4703-a025-39073ead3e08"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/1c75e623-32dc-4e2d-82d2-72d966cbe82b",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/1c75e623-32dc-4e2d-82d2-72d966cbe82b"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/cfe0e8fb-2e0d-4a8c-81bb-5448cbc3d391",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/cfe0e8fb-2e0d-4a8c-81bb-5448cbc3d391"
+      },
+      {
+        "kind": "release",
+        "path": "release/c9496f63-4978-4008-b069-953e8fb1f8a6",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/c9496f63-4978-4008-b069-953e8fb1f8a6"
+      },
+      {
+        "kind": "release",
+        "path": "release/87865438-2b9b-4462-bb9e-73ea1873108e",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/87865438-2b9b-4462-bb9e-73ea1873108e"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/7cd8d693-ec09-4b33-ad93-f1137ff77e81",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/7cd8d693-ec09-4b33-ad93-f1137ff77e81"
+      },
+      {
+        "kind": "work",
+        "path": "work/7b11aea3-c733-42a5-a8cb-de0becb5f6ba",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/7b11aea3-c733-42a5-a8cb-de0becb5f6ba"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://www.youtube.com/channel/UCqm3BQLlJfvkTsX_hvm0UmA",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/JPB602202407",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/JPB602202407"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/JPV752307972",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/JPV752307972"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording offset 0"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 100,
+          "fmt": "json"
+        },
+        "label": "recording offset 100"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release offset 0"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group offset 0"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/94908729-fd6c-477b-adb1-f56602483dcf",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/94908729-fd6c-477b-adb1-f56602483dcf"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/94908729-fd6c-477b-adb1-f56602483dcf",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/94908729-fd6c-477b-adb1-f56602483dcf"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/04188d36-fbac-4643-845d-f80ca7421b00",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/04188d36-fbac-4643-845d-f80ca7421b00"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/04188d36-fbac-4643-845d-f80ca7421b00",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/04188d36-fbac-4643-845d-f80ca7421b00"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/1267cccc-3954-46ba-be42-b54202b6ecec",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/1267cccc-3954-46ba-be42-b54202b6ecec"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/1267cccc-3954-46ba-be42-b54202b6ecec",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/1267cccc-3954-46ba-be42-b54202b6ecec"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/b88bb50e-08cf-416a-8552-110131681d5b",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/b88bb50e-08cf-416a-8552-110131681d5b"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/b88bb50e-08cf-416a-8552-110131681d5b",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/b88bb50e-08cf-416a-8552-110131681d5b"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/760f144c-4c32-43e7-a57f-4d848e496e66",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/760f144c-4c32-43e7-a57f-4d848e496e66"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/760f144c-4c32-43e7-a57f-4d848e496e66",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/760f144c-4c32-43e7-a57f-4d848e496e66"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/c5e61597-3d03-44da-b2b0-19220da24492",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/c5e61597-3d03-44da-b2b0-19220da24492"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/c5e61597-3d03-44da-b2b0-19220da24492",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/c5e61597-3d03-44da-b2b0-19220da24492"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/6b30c087-58c8-4890-b736-73f79324ee10",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/6b30c087-58c8-4890-b736-73f79324ee10"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/6b30c087-58c8-4890-b736-73f79324ee10",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/6b30c087-58c8-4890-b736-73f79324ee10"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6"
+      },
+      {
+        "kind": "release",
+        "path": "release/50749a8a-5cc3-4cef-93b5-21b10e4a24c8",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/50749a8a-5cc3-4cef-93b5-21b10e4a24c8"
+      },
+      {
+        "kind": "release",
+        "path": "release/8bb101fd-f894-4d33-8a2a-15c26dadaed0",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/8bb101fd-f894-4d33-8a2a-15c26dadaed0"
+      },
+      {
+        "kind": "release",
+        "path": "release/01fd6efd-b869-47fc-b739-20206beecf53",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/01fd6efd-b869-47fc-b739-20206beecf53"
+      },
+      {
+        "kind": "release",
+        "path": "release/eb805af1-19fa-4fec-8334-b8940bb95ca8",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/eb805af1-19fa-4fec-8334-b8940bb95ca8"
+      },
+      {
+        "kind": "release",
+        "path": "release/8551cd49-7da6-3139-809d-e48f6f3453e8",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/8551cd49-7da6-3139-809d-e48f6f3453e8"
+      },
+      {
+        "kind": "release",
+        "path": "release/b7ee1656-c116-452e-a2d2-419073990f78",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/b7ee1656-c116-452e-a2d2-419073990f78"
+      },
+      {
+        "kind": "release",
+        "path": "release/9532aa07-ff6b-4293-ab8f-fd36ebb71e36",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/9532aa07-ff6b-4293-ab8f-fd36ebb71e36"
+      },
+      {
+        "kind": "release",
+        "path": "release/6180708a-4cbc-4e54-8cec-178768feab8e",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/6180708a-4cbc-4e54-8cec-178768feab8e"
+      },
+      {
+        "kind": "release",
+        "path": "release/38723a6f-2178-4acc-a88f-cb0e86895453",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/38723a6f-2178-4acc-a88f-cb0e86895453"
+      },
+      {
+        "kind": "release",
+        "path": "release/930105c9-db2c-472b-8b21-45bb22346852",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/930105c9-db2c-472b-8b21-45bb22346852"
+      },
+      {
+        "kind": "release",
+        "path": "release/10ac6630-f65f-4875-8494-750f850eccdc",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/10ac6630-f65f-4875-8494-750f850eccdc"
+      },
+      {
+        "kind": "release",
+        "path": "release/104d9f0b-2a48-422f-a5ed-a51c2d194260",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/104d9f0b-2a48-422f-a5ed-a51c2d194260"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/7532a980-175f-4927-a4ae-f982512ffbcb",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/7532a980-175f-4927-a4ae-f982512ffbcb"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/b482e220-263f-428b-8e03-0b0acd91ecce",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/b482e220-263f-428b-8e03-0b0acd91ecce"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/83df5342-a125-41a1-9d9f-2b43e75383fb",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/83df5342-a125-41a1-9d9f-2b43e75383fb"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/3eeb5e53-dfd9-4d80-90d8-0bc1954b092d",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/3eeb5e53-dfd9-4d80-90d8-0bc1954b092d"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/5f6385c4-86a6-4405-a35e-6fd23f2397cf",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/5f6385c4-86a6-4405-a35e-6fd23f2397cf"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/c4e6857b-a490-4747-979d-ade2e8dac90e",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/c4e6857b-a490-4747-979d-ade2e8dac90e"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/849b8429-b64f-47a5-9a06-c91d8d7a5902",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/849b8429-b64f-47a5-9a06-c91d8d7a5902"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/e1e36384-4907-4fe5-9081-bb233b7661cc",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/e1e36384-4907-4fe5-9081-bb233b7661cc"
+      },
+      {
+        "kind": "work",
+        "path": "work/b181e200-9037-3ccd-b993-ac144d4b373b",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/b181e200-9037-3ccd-b993-ac144d4b373b"
+      },
+      {
+        "kind": "work",
+        "path": "work/adc31a67-9a10-33e0-8723-b342215b977b",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/adc31a67-9a10-33e0-8723-b342215b977b"
+      },
+      {
+        "kind": "work",
+        "path": "work/8638ccf3-28b9-341a-8b28-823f58dc1841",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/8638ccf3-28b9-341a-8b28-823f58dc1841"
+      },
+      {
+        "kind": "work",
+        "path": "work/a4484b26-6265-3e22-b31e-410bb75af26a",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/a4484b26-6265-3e22-b31e-410bb75af26a"
+      },
+      {
+        "kind": "work",
+        "path": "work/5b698c3c-8bdc-31fd-8a37-42c0386950cb",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/5b698c3c-8bdc-31fd-8a37-42c0386950cb"
+      },
+      {
+        "kind": "work",
+        "path": "work/7bce833d-b97f-371d-bfda-139a0ded681a",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/7bce833d-b97f-371d-bfda-139a0ded681a"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://vgmdb.net/artist/9506",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 8411514"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://tidal.com/artist/3932228",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 18149917"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://www.discogs.com/label/35015",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 486443"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://www.discogs.com/artist/6388150",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 19449763"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://www.deezer.com/album/945984431",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 19889212"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://tidal.com/album/452222064",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 18719309"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/ATN262214501",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/ATN262214501"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/JPPO01410805",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/JPPO01410805"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/DEU241502416",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/DEU241502416"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/QZYD92404495",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/QZYD92404495"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/FRX930100120",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/FRX930100120"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/GB8KE2156813",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/GB8KE2156813"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/NODBI1301030",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/NODBI1301030"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/USSM13300637",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/USSM13300637"
+      },
+      {
+        "kind": "artist",
+        "path": "artist/f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "Chester W."
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse Chester W."
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse Chester W."
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse Chester W."
+      },
+      {
+        "kind": "artist",
+        "path": "artist/331cb223-f951-48ef-9329-e08f6bdc7f3e",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "Out of Grace"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse Out of Grace"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse Out of Grace"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse Out of Grace"
+      },
+      {
+        "kind": "artist",
+        "path": "artist/074006d0-035e-476f-a4aa-f864b0aaa126",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "Robert Reich"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse Robert Reich"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse Robert Reich"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse Robert Reich"
+      },
+      {
+        "kind": "artist",
+        "path": "artist/19585101-8735-4df6-bc77-c3435862f303",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "Terry Devine-King"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "19585101-8735-4df6-bc77-c3435862f303",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse Terry Devine-King"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "19585101-8735-4df6-bc77-c3435862f303",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse Terry Devine-King"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "19585101-8735-4df6-bc77-c3435862f303",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse Terry Devine-King"
+      },
+      {
+        "kind": "artist",
+        "path": "artist/4901c29c-ed83-4b0b-9465-f5b89784b81b",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "The Cowboy"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse The Cowboy"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse The Cowboy"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse The Cowboy"
+      },
+      {
+        "kind": "artist",
+        "path": "artist/d2f33594-8a7e-4654-bf84-f37487087384",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "Dedé Cunha"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse Dedé Cunha"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse Dedé Cunha"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse Dedé Cunha"
+      }
+    ],
+    "results": [
+      {
+        "server": "docker",
+        "phase": "first-pass",
+        "concurrency": 1,
+        "requests": 135,
+        "successes": 134,
+        "statuses": {
+          "200": 134,
+          "404": 1
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 28.63254299154505,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          }
+        ],
+        "seconds": 20.236663259012857,
+        "requests_per_second": 6.671060256926235,
+        "latency_ms": {
+          "mean": 147.38028384975345,
+          "median": 75.09293851035181,
+          "p95": 498.23160498635843,
+          "p99": 1105.029411992291,
+          "max": 1425.9176019986626
+        },
+        "cpu_seconds": 11.539953999999426,
+        "cpu_ms_per_request": 85.48114074073649,
+        "idle_adjusted_cpu_ms_per_request": 84.52865346655992,
+        "average_cpu_cores": 0.5702498407122452,
+        "peak_working_set_bytes": 1509613568,
+        "peak_memory_bytes": 1634615296,
+        "peak_swap_bytes": 12482711552,
+        "peak_working_set_plus_swap_bytes": 13731323904,
+        "memory_before": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 2912.456394,
+            "memory_bytes": 327532544,
+            "working_set_bytes": 309469184,
+            "swap_bytes": 744345600,
+            "anonymous_bytes": 255291392,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5116.507757,
+            "memory_bytes": 177491968,
+            "working_set_bytes": 175443968,
+            "swap_bytes": 8771653632,
+            "anonymous_bytes": 1081344,
+            "shmem_bytes": 32886784
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 510.789095,
+            "memory_bytes": 301854720,
+            "working_set_bytes": 299659264,
+            "swap_bytes": 299085824,
+            "anonymous_bytes": 3350528,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1019.597855,
+            "memory_bytes": 51380224,
+            "working_set_bytes": 49893376,
+            "swap_bytes": 2660532224,
+            "anonymous_bytes": 36536320,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.852032,
+            "memory_bytes": 14217216,
+            "working_set_bytes": 6832128,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 2917.866854,
+            "memory_bytes": 845217792,
+            "working_set_bytes": 826613760,
+            "swap_bytes": 515588096,
+            "anonymous_bytes": 552861696,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5120.727593,
+            "memory_bytes": 416731136,
+            "working_set_bytes": 320671744,
+            "swap_bytes": 8649830400,
+            "anonymous_bytes": 1769472,
+            "shmem_bytes": 154648576
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 512.605098,
+            "memory_bytes": 305999872,
+            "working_set_bytes": 303616000,
+            "swap_bytes": 277815296,
+            "anonymous_bytes": 25182208,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1019.691319,
+            "memory_bytes": 51101696,
+            "working_set_bytes": 49614848,
+            "swap_bytes": 2660335616,
+            "anonymous_bytes": 36749312,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.852223,
+            "memory_bytes": 14217216,
+            "working_set_bytes": 6832128,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 298.88715414563194,
+            "median": 165.35783300059848,
+            "p95": 1105.029411992291,
+            "p99": 1105.029411992291,
+            "max": 1105.029411992291
+          },
+          "browse-recording": {
+            "mean": 174.08792861897382,
+            "median": 148.50983099313453,
+            "p95": 454.92230699164793,
+            "p99": 454.92230699164793,
+            "max": 454.92230699164793
+          },
+          "browse-release": {
+            "mean": 210.15665942520303,
+            "median": 164.11584499292076,
+            "p95": 649.1121839790139,
+            "p99": 649.1121839790139,
+            "max": 649.1121839790139
+          },
+          "browse-release-group": {
+            "mean": 139.10112200288236,
+            "median": 129.01621201308444,
+            "p95": 320.4489820054732,
+            "p99": 320.4489820054732,
+            "max": 320.4489820054732
+          },
+          "isrc": {
+            "mean": 35.2570051068647,
+            "median": 33.96711000823416,
+            "p95": 58.29389701830223,
+            "p99": 58.29389701830223,
+            "max": 58.29389701830223
+          },
+          "recording": {
+            "mean": 93.36546680330478,
+            "median": 56.361902999924496,
+            "p95": 258.5657839954365,
+            "p99": 890.9353060007561,
+            "max": 890.9353060007561
+          },
+          "recording-media": {
+            "mean": 142.36484310926502,
+            "median": 79.1767129994696,
+            "p95": 919.0595629916061,
+            "p99": 966.5474310168065,
+            "max": 966.5474310168065
+          },
+          "release": {
+            "mean": 187.89787236060616,
+            "median": 128.79590201191604,
+            "p95": 439.41053899470717,
+            "p99": 439.41053899470717,
+            "max": 439.41053899470717
+          },
+          "release-group": {
+            "mean": 83.47015388426371,
+            "median": 65.23444497724995,
+            "p95": 170.30663997866213,
+            "p99": 170.30663997866213,
+            "max": 170.30663997866213
+          },
+          "url": {
+            "mean": 286.9578069990634,
+            "median": 71.56376799684949,
+            "p95": 1425.9176019986626,
+            "p99": 1425.9176019986626,
+            "max": 1425.9176019986626
+          },
+          "work": {
+            "mean": 175.83938385359943,
+            "median": 112.20293800579384,
+            "p95": 498.23160498635843,
+            "p99": 498.23160498635843,
+            "max": 498.23160498635843
+          }
+        }
+      },
+      {
+        "server": "lightweight",
+        "phase": "first-pass",
+        "concurrency": 1,
+        "requests": 135,
+        "successes": 134,
+        "statuses": {
+          "200": 134,
+          "404": 1
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 1.0601920075714588,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          }
+        ],
+        "seconds": 3.855614232015796,
+        "requests_per_second": 35.0138763569765,
+        "latency_ms": {
+          "mean": 28.70476290122293,
+          "median": 9.763827998540364,
+          "p95": 98.4098739863839,
+          "p99": 468.22948500630446,
+          "max": 1152.2955170075875
+        },
+        "cpu_seconds": 1.1036080000000001,
+        "cpu_ms_per_request": 8.174874074074076,
+        "idle_adjusted_cpu_ms_per_request": 8.174874074074076,
+        "average_cpu_cores": 0.28623403006348247,
+        "peak_working_set_bytes": 103215104,
+        "peak_memory_bytes": 647790592,
+        "peak_swap_bytes": 0,
+        "peak_working_set_plus_swap_bytes": 103215104,
+        "memory_before": {
+          "lightweight-mb": {
+            "cpu_seconds": 0.017032,
+            "memory_bytes": 12500992,
+            "working_set_bytes": 12427264,
+            "swap_bytes": 0,
+            "anonymous_bytes": 2854912,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "lightweight-mb": {
+            "cpu_seconds": 1.12064,
+            "memory_bytes": 647790592,
+            "working_set_bytes": 102641664,
+            "swap_bytes": 0,
+            "anonymous_bytes": 90324992,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 19.618060148786753,
+            "median": 12.842260010074824,
+            "p95": 62.195456004701555,
+            "p99": 62.195456004701555,
+            "max": 62.195456004701555
+          },
+          "browse-recording": {
+            "mean": 119.8111323719786,
+            "median": 82.65564499015454,
+            "p95": 468.22948500630446,
+            "p99": 468.22948500630446,
+            "max": 468.22948500630446
+          },
+          "browse-release": {
+            "mean": 27.459855569759384,
+            "median": 15.513110003666952,
+            "p95": 88.98056799080223,
+            "p99": 88.98056799080223,
+            "max": 88.98056799080223
+          },
+          "browse-release-group": {
+            "mean": 46.44395942783116,
+            "median": 20.542467013001442,
+            "p95": 158.3085920137819,
+            "p99": 158.3085920137819,
+            "max": 158.3085920137819
+          },
+          "isrc": {
+            "mean": 2.857063550941853,
+            "median": 3.1857560097705573,
+            "p95": 3.655139997135848,
+            "p99": 3.655139997135848,
+            "max": 3.655139997135848
+          },
+          "recording": {
+            "mean": 6.938341159125669,
+            "median": 3.0571820097975433,
+            "p95": 18.929509998997673,
+            "p99": 27.076791011495516,
+            "max": 27.076791011495516
+          },
+          "recording-media": {
+            "mean": 9.644917032606568,
+            "median": 8.231962492573075,
+            "p95": 21.43517299555242,
+            "p99": 26.29043598426506,
+            "max": 26.29043598426506
+          },
+          "release": {
+            "mean": 17.39702664157708,
+            "median": 15.848548500798643,
+            "p95": 46.04062301223166,
+            "p99": 46.04062301223166,
+            "max": 46.04062301223166
+          },
+          "release-group": {
+            "mean": 8.55555977129067,
+            "median": 8.950991003075615,
+            "p95": 11.958343005971983,
+            "p99": 11.958343005971983,
+            "max": 11.958343005971983
+          },
+          "url": {
+            "mean": 171.61646542704798,
+            "median": 8.598462998634204,
+            "p95": 1152.2955170075875,
+            "p99": 1152.2955170075875,
+            "max": 1152.2955170075875
+          },
+          "work": {
+            "mean": 28.651792863716505,
+            "median": 11.629700020421296,
+            "p95": 91.77129200543277,
+            "p99": 91.77129200543277,
+            "max": 91.77129200543277
+          }
+        }
+      },
+      {
+        "server": "docker",
+        "phase": "warm-serial",
+        "concurrency": 1,
+        "requests": 270,
+        "successes": 268,
+        "statuses": {
+          "200": 268,
+          "404": 2
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 17.819282977143303,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 18.597059999592602,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          }
+        ],
+        "seconds": 13.589433876011753,
+        "requests_per_second": 19.86837733370244,
+        "latency_ms": {
+          "mean": 50.48936842095868,
+          "median": 44.627812996623106,
+          "p95": 83.9523329923395,
+          "p99": 182.01055398094468,
+          "max": 205.6889980158303
+        },
+        "cpu_seconds": 14.747671999999776,
+        "cpu_ms_per_request": 54.62100740740658,
+        "idle_adjusted_cpu_ms_per_request": 54.301197697068076,
+        "average_cpu_cores": 1.0852307855173098,
+        "peak_working_set_bytes": 1722822656,
+        "peak_memory_bytes": 1848758272,
+        "peak_swap_bytes": 12110602240,
+        "peak_working_set_plus_swap_bytes": 13795389440,
+        "memory_before": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 2917.866854,
+            "memory_bytes": 842674176,
+            "working_set_bytes": 824070144,
+            "swap_bytes": 515588096,
+            "anonymous_bytes": 552927232,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5120.729666,
+            "memory_bytes": 413310976,
+            "working_set_bytes": 317235200,
+            "swap_bytes": 8649826304,
+            "anonymous_bytes": 1150976,
+            "shmem_bytes": 154652672
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 512.612084,
+            "memory_bytes": 304402432,
+            "working_set_bytes": 302018560,
+            "swap_bytes": 277815296,
+            "anonymous_bytes": 25321472,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1019.708175,
+            "memory_bytes": 51638272,
+            "working_set_bytes": 50151424,
+            "swap_bytes": 2660278272,
+            "anonymous_bytes": 36806656,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.852265,
+            "memory_bytes": 14217216,
+            "working_set_bytes": 6832128,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 2925.78151,
+            "memory_bytes": 889729024,
+            "working_set_bytes": 871124992,
+            "swap_bytes": 459587584,
+            "anonymous_bytes": 604393472,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5127.365108,
+            "memory_bytes": 415629312,
+            "working_set_bytes": 319553536,
+            "swap_bytes": 8649785344,
+            "anonymous_bytes": 1396736,
+            "shmem_bytes": 154693632
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 512.749189,
+            "memory_bytes": 306184192,
+            "working_set_bytes": 303800320,
+            "swap_bytes": 277807104,
+            "anonymous_bytes": 25366528,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1019.768539,
+            "memory_bytes": 51036160,
+            "working_set_bytes": 49549312,
+            "swap_bytes": 2660171776,
+            "anonymous_bytes": 36896768,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.85237,
+            "memory_bytes": 14217216,
+            "working_set_bytes": 6832128,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 89.75685035277691,
+            "median": 60.95935399935115,
+            "p95": 195.8421719900798,
+            "p99": 195.8421719900798,
+            "max": 195.8421719900798
+          },
+          "browse-recording": {
+            "mean": 44.61773181355966,
+            "median": 41.63442701974418,
+            "p95": 67.4710769962985,
+            "p99": 67.4710769962985,
+            "max": 67.4710769962985
+          },
+          "browse-release": {
+            "mean": 74.66735414345749,
+            "median": 56.60317500587553,
+            "p95": 182.01055398094468,
+            "p99": 182.01055398094468,
+            "max": 182.01055398094468
+          },
+          "browse-release-group": {
+            "mean": 38.0746548533872,
+            "median": 35.71220800222363,
+            "p95": 55.256176012335345,
+            "p99": 55.256176012335345,
+            "max": 55.256176012335345
+          },
+          "isrc": {
+            "mean": 21.036184281304788,
+            "median": 20.55899050901644,
+            "p95": 28.505922993645072,
+            "p99": 28.505922993645072,
+            "max": 28.505922993645072
+          },
+          "recording": {
+            "mean": 42.025916227195864,
+            "median": 38.06951199658215,
+            "p95": 69.21429198700935,
+            "p99": 87.51908701378852,
+            "max": 87.51908701378852
+          },
+          "recording-media": {
+            "mean": 52.790406766039915,
+            "median": 47.36569798842538,
+            "p95": 76.36356999864802,
+            "p99": 150.66979598486796,
+            "max": 150.66979598486796
+          },
+          "release": {
+            "mean": 65.67210064323652,
+            "median": 58.85800300166011,
+            "p95": 84.91817399044521,
+            "p99": 205.6889980158303,
+            "max": 205.6889980158303
+          },
+          "release-group": {
+            "mean": 44.76419777104942,
+            "median": 43.924938479904085,
+            "p95": 53.30690901610069,
+            "p99": 53.30690901610069,
+            "max": 53.30690901610069
+          },
+          "url": {
+            "mean": 46.199075497237835,
+            "median": 44.291333499131724,
+            "p95": 61.209175997646526,
+            "p99": 61.209175997646526,
+            "max": 61.209175997646526
+          },
+          "work": {
+            "mean": 53.600047143325874,
+            "median": 49.73098399932496,
+            "p95": 89.72209499916062,
+            "p99": 89.72209499916062,
+            "max": 89.72209499916062
+          }
+        }
+      },
+      {
+        "server": "lightweight",
+        "phase": "warm-serial",
+        "concurrency": 1,
+        "requests": 270,
+        "successes": 268,
+        "statuses": {
+          "200": 268,
+          "404": 2
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 0.43053700937889516,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 0.32802100758999586,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          }
+        ],
+        "seconds": 1.1181478209909983,
+        "requests_per_second": 241.47075630903873,
+        "latency_ms": {
+          "mean": 4.132403097825243,
+          "median": 1.8992944969795644,
+          "p95": 15.150310995522887,
+          "p99": 67.31816800311208,
+          "max": 70.24914000066929
+        },
+        "cpu_seconds": 1.1304199999999998,
+        "cpu_ms_per_request": 4.18674074074074,
+        "idle_adjusted_cpu_ms_per_request": 4.18674074074074,
+        "average_cpu_cores": 1.0109754531365314,
+        "peak_working_set_bytes": 104714240,
+        "peak_memory_bytes": 650362880,
+        "peak_swap_bytes": 0,
+        "peak_working_set_plus_swap_bytes": 104714240,
+        "memory_before": {
+          "lightweight-mb": {
+            "cpu_seconds": 1.120646,
+            "memory_bytes": 645791744,
+            "working_set_bytes": 100409344,
+            "swap_bytes": 0,
+            "anonymous_bytes": 90324992,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "lightweight-mb": {
+            "cpu_seconds": 2.251066,
+            "memory_bytes": 650362880,
+            "working_set_bytes": 104714240,
+            "swap_bytes": 0,
+            "anonymous_bytes": 91975680,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 3.6351651485477174,
+            "median": 2.2932080028112978,
+            "p95": 16.672180005116388,
+            "p99": 16.672180005116388,
+            "max": 16.672180005116388
+          },
+          "browse-recording": {
+            "mean": 23.770293564666645,
+            "median": 12.276064502657391,
+            "p95": 70.24914000066929,
+            "p99": 70.24914000066929,
+            "max": 70.24914000066929
+          },
+          "browse-release": {
+            "mean": 6.148129217243487,
+            "median": 2.8807900089304894,
+            "p95": 27.259533992037177,
+            "p99": 27.259533992037177,
+            "max": 27.259533992037177
+          },
+          "browse-release-group": {
+            "mean": 11.759765003392074,
+            "median": 3.5232780064688995,
+            "p95": 69.74414098658599,
+            "p99": 69.74414098658599,
+            "max": 69.74414098658599
+          },
+          "isrc": {
+            "mean": 0.5419741161555672,
+            "median": 0.6040110165486112,
+            "p95": 0.8140260179061443,
+            "p99": 0.8140260179061443,
+            "max": 0.8140260179061443
+          },
+          "recording": {
+            "mean": 1.693163919093598,
+            "median": 1.8424724985379726,
+            "p95": 3.5412120050750673,
+            "p99": 6.260744004976004,
+            "max": 6.260744004976004
+          },
+          "recording-media": {
+            "mean": 2.0036130346332874,
+            "median": 2.3492174950661138,
+            "p95": 3.359603986609727,
+            "p99": 4.073072981555015,
+            "max": 4.073072981555015
+          },
+          "release": {
+            "mean": 3.39326942776097,
+            "median": 2.9708570073125884,
+            "p95": 11.559875012608245,
+            "p99": 12.161963997641578,
+            "max": 12.161963997641578
+          },
+          "release-group": {
+            "mean": 1.3123087766062882,
+            "median": 1.3958899944555014,
+            "p95": 2.5373270036652684,
+            "p99": 2.5373270036652684,
+            "max": 2.5373270036652684
+          },
+          "url": {
+            "mean": 1.3075777179827648,
+            "median": 1.353290499537252,
+            "p95": 2.2296769893728197,
+            "p99": 2.2296769893728197,
+            "max": 2.2296769893728197
+          },
+          "work": {
+            "mean": 4.405948927991891,
+            "median": 1.7608170019229874,
+            "p95": 15.457442990737036,
+            "p99": 15.457442990737036,
+            "max": 15.457442990737036
+          }
+        }
+      },
+      {
+        "server": "docker",
+        "phase": "warm-concurrency4",
+        "concurrency": 4,
+        "requests": 270,
+        "successes": 268,
+        "statuses": {
+          "200": 268,
+          "404": 2
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 21.952735987724736,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 23.144899983890355,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          }
+        ],
+        "seconds": 3.5907471039972734,
+        "requests_per_second": 75.19326540692101,
+        "latency_ms": {
+          "mean": 53.22903404570508,
+          "median": 48.296872002538294,
+          "p95": 90.65674900193699,
+          "p99": 180.53102798876353,
+          "max": 221.95115601061843
+        },
+        "cpu_seconds": 16.51578600000023,
+        "cpu_ms_per_request": 61.16957777777863,
+        "idle_adjusted_cpu_ms_per_request": 61.08507419935839,
+        "average_cpu_cores": 4.599540296673807,
+        "peak_working_set_bytes": 1884086272,
+        "peak_memory_bytes": 2010021888,
+        "peak_swap_bytes": 12054421504,
+        "peak_working_set_plus_swap_bytes": 13930233856,
+        "memory_before": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 2925.78151,
+            "memory_bytes": 888360960,
+            "working_set_bytes": 869756928,
+            "swap_bytes": 459587584,
+            "anonymous_bytes": 604573696,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5127.366063,
+            "memory_bytes": 413835264,
+            "working_set_bytes": 317759488,
+            "swap_bytes": 8649785344,
+            "anonymous_bytes": 1150976,
+            "shmem_bytes": 154693632
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 512.751321,
+            "memory_bytes": 304513024,
+            "working_set_bytes": 302129152,
+            "swap_bytes": 277807104,
+            "anonymous_bytes": 25366528,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1019.773497,
+            "memory_bytes": 51552256,
+            "working_set_bytes": 50065408,
+            "swap_bytes": 2660147200,
+            "anonymous_bytes": 36913152,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.85237,
+            "memory_bytes": 14217216,
+            "working_set_bytes": 6832128,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 2935.169844,
+            "memory_bytes": 895643648,
+            "working_set_bytes": 877039616,
+            "swap_bytes": 433229824,
+            "anonymous_bytes": 613937152,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5134.373212,
+            "memory_bytes": 418029568,
+            "working_set_bytes": 321921024,
+            "swap_bytes": 8649695232,
+            "anonymous_bytes": 1773568,
+            "shmem_bytes": 154783744
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 512.853118,
+            "memory_bytes": 306634752,
+            "working_set_bytes": 304250880,
+            "swap_bytes": 277790720,
+            "anonymous_bytes": 25427968,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1019.791976,
+            "memory_bytes": 51044352,
+            "working_set_bytes": 49557504,
+            "swap_bytes": 2660130816,
+            "anonymous_bytes": 36937728,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.852397,
+            "memory_bytes": 14217216,
+            "working_set_bytes": 6832128,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 75.0494425717209,
+            "median": 57.46379849733785,
+            "p95": 190.0217570073437,
+            "p99": 190.0217570073437,
+            "max": 190.0217570073437
+          },
+          "browse-recording": {
+            "mean": 49.60387618848472,
+            "median": 50.14073400525376,
+            "p95": 74.55554499756545,
+            "p99": 74.55554499756545,
+            "max": 74.55554499756545
+          },
+          "browse-release": {
+            "mean": 86.21235114281133,
+            "median": 54.854730507940985,
+            "p95": 221.95115601061843,
+            "p99": 221.95115601061843,
+            "max": 221.95115601061843
+          },
+          "browse-release-group": {
+            "mean": 45.07867650162162,
+            "median": 45.0770870083943,
+            "p95": 93.97341799922287,
+            "p99": 93.97341799922287,
+            "max": 93.97341799922287
+          },
+          "isrc": {
+            "mean": 31.70070533330242,
+            "median": 23.31210950796958,
+            "p95": 91.73908201046288,
+            "p99": 91.73908201046288,
+            "max": 91.73908201046288
+          },
+          "recording": {
+            "mean": 44.614802728193034,
+            "median": 41.12783051095903,
+            "p95": 71.1525549995713,
+            "p99": 102.53852800815366,
+            "max": 102.53852800815366
+          },
+          "recording-media": {
+            "mean": 54.77419033975041,
+            "median": 50.77056800655555,
+            "p95": 90.65674900193699,
+            "p99": 102.44085302110761,
+            "max": 102.44085302110761
+          },
+          "release": {
+            "mean": 65.85233900113963,
+            "median": 62.650031002704054,
+            "p95": 85.45281799160875,
+            "p99": 132.89507798617706,
+            "max": 132.89507798617706
+          },
+          "release-group": {
+            "mean": 47.88669811387081,
+            "median": 46.00283000036143,
+            "p95": 62.370163010200486,
+            "p99": 62.370163010200486,
+            "max": 62.370163010200486
+          },
+          "url": {
+            "mean": 45.99726092627471,
+            "median": 46.98419998749159,
+            "p95": 55.27466200874187,
+            "p99": 55.27466200874187,
+            "max": 55.27466200874187
+          },
+          "work": {
+            "mean": 59.219977641727645,
+            "median": 57.21023149089888,
+            "p95": 80.63043799484149,
+            "p99": 80.63043799484149,
+            "max": 80.63043799484149
+          }
+        }
+      },
+      {
+        "server": "lightweight",
+        "phase": "warm-concurrency4",
+        "concurrency": 4,
+        "requests": 270,
+        "successes": 268,
+        "statuses": {
+          "200": 268,
+          "404": 2
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 4.793989006429911,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 0.5267100059427321,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          }
+        ],
+        "seconds": 0.9786877439764794,
+        "requests_per_second": 275.8796170298101,
+        "latency_ms": {
+          "mean": 14.491669323908708,
+          "median": 8.35113700304646,
+          "p95": 47.08346200641245,
+          "p99": 78.53070800774731,
+          "max": 90.5580629769247
+        },
+        "cpu_seconds": 1.112441,
+        "cpu_ms_per_request": 4.120151851851852,
+        "idle_adjusted_cpu_ms_per_request": 4.120151851851852,
+        "average_cpu_cores": 1.1366659149935519,
+        "peak_working_set_bytes": 105824256,
+        "peak_memory_bytes": 651554816,
+        "peak_swap_bytes": 0,
+        "peak_working_set_plus_swap_bytes": 105824256,
+        "memory_before": {
+          "lightweight-mb": {
+            "cpu_seconds": 2.251077,
+            "memory_bytes": 647757824,
+            "working_set_bytes": 102109184,
+            "swap_bytes": 0,
+            "anonymous_bytes": 91975680,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "lightweight-mb": {
+            "cpu_seconds": 3.363518,
+            "memory_bytes": 651554816,
+            "working_set_bytes": 105824256,
+            "swap_bytes": 0,
+            "anonymous_bytes": 92733440,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 18.612234853208065,
+            "median": 14.608377488912083,
+            "p95": 53.658585995435715,
+            "p99": 53.658585995435715,
+            "max": 53.658585995435715
+          },
+          "browse-recording": {
+            "mean": 28.318612439761637,
+            "median": 19.774105996475555,
+            "p95": 77.23917701514438,
+            "p99": 77.23917701514438,
+            "max": 77.23917701514438
+          },
+          "browse-release": {
+            "mean": 16.09069956716017,
+            "median": 10.472420006408356,
+            "p95": 43.03881898522377,
+            "p99": 43.03881898522377,
+            "max": 43.03881898522377
+          },
+          "browse-release-group": {
+            "mean": 17.110771925737417,
+            "median": 14.129408489679918,
+            "p95": 40.667296008905396,
+            "p99": 40.667296008905396,
+            "max": 40.667296008905396
+          },
+          "isrc": {
+            "mean": 11.557701946003363,
+            "median": 8.296475003589876,
+            "p95": 64.20747900847346,
+            "p99": 64.20747900847346,
+            "max": 64.20747900847346
+          },
+          "recording": {
+            "mean": 15.132999513298273,
+            "median": 9.655895497417077,
+            "p95": 44.24852001830004,
+            "p99": 90.5580629769247,
+            "max": 90.5580629769247
+          },
+          "recording-media": {
+            "mean": 10.122878446834095,
+            "median": 5.812554503791034,
+            "p95": 42.652039002859965,
+            "p99": 78.53070800774731,
+            "max": 78.53070800774731
+          },
+          "release": {
+            "mean": 10.582339966536633,
+            "median": 6.740679498761892,
+            "p95": 36.78355200099759,
+            "p99": 37.506293010665104,
+            "max": 37.506293010665104
+          },
+          "release-group": {
+            "mean": 10.219464165857062,
+            "median": 6.241272494662553,
+            "p95": 46.42505999072455,
+            "p99": 46.42505999072455,
+            "max": 46.42505999072455
+          },
+          "url": {
+            "mean": 16.060793356570816,
+            "median": 5.731052995542996,
+            "p95": 78.3176280092448,
+            "p99": 78.3176280092448,
+            "max": 78.3176280092448
+          },
+          "work": {
+            "mean": 20.500350857868657,
+            "median": 8.104764492600225,
+            "p95": 79.1905669902917,
+            "p99": 79.1905669902917,
+            "max": 79.1905669902917
+          }
+        }
+      },
+      {
+        "server": "docker",
+        "phase": "warm-concurrency8",
+        "concurrency": 8,
+        "requests": 270,
+        "successes": 268,
+        "statuses": {
+          "200": 268,
+          "404": 2
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 21.6487169964239,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 22.79281700612046,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          }
+        ],
+        "seconds": 2.0705754730151966,
+        "requests_per_second": 130.39853099719315,
+        "latency_ms": {
+          "mean": 60.546385865713255,
+          "median": 56.93498499749694,
+          "p95": 97.20048500457779,
+          "p99": 214.1327610006556,
+          "max": 232.78166199452244
+        },
+        "cpu_seconds": 17.700923999999645,
+        "cpu_ms_per_request": 65.55897777777646,
+        "idle_adjusted_cpu_ms_per_request": 65.51024946809846,
+        "average_cpu_cores": 8.548794395899682,
+        "peak_working_set_bytes": 1786716160,
+        "peak_memory_bytes": 1912692736,
+        "peak_swap_bytes": 12027928576,
+        "peak_working_set_plus_swap_bytes": 13804740608,
+        "memory_before": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 2935.169927,
+            "memory_bytes": 894717952,
+            "working_set_bytes": 876113920,
+            "swap_bytes": 433229824,
+            "anonymous_bytes": 613937152,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5134.3747,
+            "memory_bytes": 414195712,
+            "working_set_bytes": 318087168,
+            "swap_bytes": 8649695232,
+            "anonymous_bytes": 1150976,
+            "shmem_bytes": 154783744
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 512.854977,
+            "memory_bytes": 305459200,
+            "working_set_bytes": 303075328,
+            "swap_bytes": 277790720,
+            "anonymous_bytes": 25427968,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1019.79618,
+            "memory_bytes": 51322880,
+            "working_set_bytes": 49836032,
+            "swap_bytes": 2660118528,
+            "anonymous_bytes": 36954112,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.852397,
+            "memory_bytes": 14217216,
+            "working_set_bytes": 6832128,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 2944.753341,
+            "memory_bytes": 877416448,
+            "working_set_bytes": 858812416,
+            "swap_bytes": 421310464,
+            "anonymous_bytes": 593321984,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5142.382347,
+            "memory_bytes": 418414592,
+            "working_set_bytes": 322297856,
+            "swap_bytes": 8649629696,
+            "anonymous_bytes": 1560576,
+            "shmem_bytes": 154849280
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 512.952482,
+            "memory_bytes": 306393088,
+            "working_set_bytes": 304009216,
+            "swap_bytes": 277790720,
+            "anonymous_bytes": 25505792,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1019.808538,
+            "memory_bytes": 50831360,
+            "working_set_bytes": 49344512,
+            "swap_bytes": 2660093952,
+            "anonymous_bytes": 36966400,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.852397,
+            "memory_bytes": 14217216,
+            "working_set_bytes": 6832128,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 74.74823164479209,
+            "median": 60.15800399472937,
+            "p95": 214.1327610006556,
+            "p99": 214.1327610006556,
+            "max": 214.1327610006556
+          },
+          "browse-recording": {
+            "mean": 54.765783808761626,
+            "median": 56.674758496228606,
+            "p95": 71.68752697180025,
+            "p99": 71.68752697180025,
+            "max": 71.68752697180025
+          },
+          "browse-release": {
+            "mean": 96.50281492836906,
+            "median": 67.13366899930406,
+            "p95": 232.78166199452244,
+            "p99": 232.78166199452244,
+            "max": 232.78166199452244
+          },
+          "browse-release-group": {
+            "mean": 47.25733221234155,
+            "median": 41.403230497962795,
+            "p95": 67.01384601183236,
+            "p99": 67.01384601183236,
+            "max": 67.01384601183236
+          },
+          "isrc": {
+            "mean": 26.82106655427358,
+            "median": 26.356002505053766,
+            "p95": 31.471207010326907,
+            "p99": 31.471207010326907,
+            "max": 31.471207010326907
+          },
+          "recording": {
+            "mean": 52.75297938984999,
+            "median": 49.33604098914657,
+            "p95": 79.85627499874681,
+            "p99": 95.65831601503305,
+            "max": 95.65831601503305
+          },
+          "recording-media": {
+            "mean": 63.26192050099572,
+            "median": 59.58098600967787,
+            "p95": 94.68220800044946,
+            "p99": 99.02973999851383,
+            "max": 99.02973999851383
+          },
+          "release": {
+            "mean": 75.70915431902644,
+            "median": 70.9379114996409,
+            "p95": 101.95627098437399,
+            "p99": 117.73299597552978,
+            "max": 117.73299597552978
+          },
+          "release-group": {
+            "mean": 62.634583439729695,
+            "median": 55.10419548954815,
+            "p95": 148.8950889906846,
+            "p99": 148.8950889906846,
+            "max": 148.8950889906846
+          },
+          "url": {
+            "mean": 57.310072715543875,
+            "median": 55.741893491358496,
+            "p95": 76.88159999088384,
+            "p99": 76.88159999088384,
+            "max": 76.88159999088384
+          },
+          "work": {
+            "mean": 67.52216135750392,
+            "median": 61.533628511824645,
+            "p95": 96.38619699398987,
+            "p99": 96.38619699398987,
+            "max": 96.38619699398987
+          }
+        }
+      },
+      {
+        "server": "lightweight",
+        "phase": "warm-concurrency8",
+        "concurrency": 8,
+        "requests": 270,
+        "successes": 268,
+        "statuses": {
+          "200": 268,
+          "404": 2
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 22.409634984796867,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 5.865399027243257,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          }
+        ],
+        "seconds": 0.9221844250278082,
+        "requests_per_second": 292.78308402558224,
+        "latency_ms": {
+          "mean": 26.492887231305854,
+          "median": 17.64439549879171,
+          "p95": 76.75484000355937,
+          "p99": 121.94696499500424,
+          "max": 183.90984399593435
+        },
+        "cpu_seconds": 1.0730810000000006,
+        "cpu_ms_per_request": 3.9743740740740763,
+        "idle_adjusted_cpu_ms_per_request": 3.9743740740740763,
+        "average_cpu_cores": 1.1636294984787259,
+        "peak_working_set_bytes": 107610112,
+        "peak_memory_bytes": 653340672,
+        "peak_swap_bytes": 0,
+        "peak_working_set_plus_swap_bytes": 107610112,
+        "memory_before": {
+          "lightweight-mb": {
+            "cpu_seconds": 3.363526,
+            "memory_bytes": 648630272,
+            "working_set_bytes": 102899712,
+            "swap_bytes": 0,
+            "anonymous_bytes": 92733440,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "lightweight-mb": {
+            "cpu_seconds": 4.436607,
+            "memory_bytes": 653340672,
+            "working_set_bytes": 107610112,
+            "swap_bytes": 0,
+            "anonymous_bytes": 94773248,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 16.589574927430867,
+            "median": 8.455341492663138,
+            "p95": 72.4304189789109,
+            "p99": 72.4304189789109,
+            "max": 72.4304189789109
+          },
+          "browse-recording": {
+            "mean": 43.269172942018486,
+            "median": 41.758593506528996,
+            "p95": 97.3208220093511,
+            "p99": 97.3208220093511,
+            "max": 97.3208220093511
+          },
+          "browse-release": {
+            "mean": 34.74737721678269,
+            "median": 28.878571989480406,
+            "p95": 87.16278400970623,
+            "p99": 87.16278400970623,
+            "max": 87.16278400970623
+          },
+          "browse-release-group": {
+            "mean": 21.42747692622444,
+            "median": 18.140529995434918,
+            "p95": 60.367963975295424,
+            "p99": 60.367963975295424,
+            "max": 60.367963975295424
+          },
+          "isrc": {
+            "mean": 21.8304675589833,
+            "median": 10.998110505170189,
+            "p95": 98.73617501580156,
+            "p99": 98.73617501580156,
+            "max": 98.73617501580156
+          },
+          "recording": {
+            "mean": 21.798792175456672,
+            "median": 14.210573499440216,
+            "p95": 65.19220501650125,
+            "p99": 86.60583099117503,
+            "max": 86.60583099117503
+          },
+          "recording-media": {
+            "mean": 25.779632730388716,
+            "median": 18.171375995734707,
+            "p95": 76.75484000355937,
+            "p99": 89.28039501188323,
+            "max": 89.28039501188323
+          },
+          "release": {
+            "mean": 22.76958582349055,
+            "median": 14.757729499251582,
+            "p95": 57.583315996453166,
+            "p99": 89.8870580131188,
+            "max": 89.8870580131188
+          },
+          "release-group": {
+            "mean": 24.52270299868865,
+            "median": 16.819197000586428,
+            "p95": 61.20831999578513,
+            "p99": 61.20831999578513,
+            "max": 61.20831999578513
+          },
+          "url": {
+            "mean": 37.583189286773894,
+            "median": 16.62322699849028,
+            "p95": 183.90984399593435,
+            "p99": 183.90984399593435,
+            "max": 183.90984399593435
+          },
+          "work": {
+            "mean": 42.559309502913884,
+            "median": 36.963735008612275,
+            "p95": 121.94696499500424,
+            "p99": 121.94696499500424,
+            "max": 121.94696499500424
+          }
+        }
+      }
+    ],
+    "notes": [
+      "Same app-style requests with fmt=json and identical includes; HTTP keep-alive and identity encoding.",
+      "CPU is cgroup usage_usec, excluding the benchmark client. Memory working set = memory.current - inactive_file; swap is reported separately.",
+      "Existing caches retained; no host cache flush, swap manipulation, or original service restart. First pass is not a controlled cold-cache benchmark.",
+      "Original Docker catalogue sequence is 189481; lightweight sequence is 189491.",
+      "Lightweight catalogue is on the external drive; Docker PostgreSQL volume is on the main drive.",
+      "Read/API serving only; no lightweight replication or compaction during benchmark."
+    ],
+    "host": {
+      "logical_cpus": 16,
+      "memory_total_kib": 32591252,
+      "cpu_model": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz"
+    },
+    "lightweight_health": {
+      "schema_sequence": 31,
+      "replication_sequence": 189491,
+      "timestamp": "2026-10-04 13:00:49.700034+00"
+    },
+    "groups": {
+      "musicbrainz-docker-musicbrainz-1": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-7b0f505c2427afc3c63f955c031e3b1eb361a97b56e6e9a20fde97c9182663e0.scope",
+      "musicbrainz-docker-db-1": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-99dc666cfef4e179862ad3ae32c5fb0e931bfc74c43ab23e351d9c75c8f9634d.scope",
+      "musicbrainz-docker-valkey-1": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-5fa7b49657d847d8b69ef1f73a8ac6832dd1ecb0c764660993b98ec2ac94abdc.scope",
+      "musicbrainz-docker-search-1": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-e2e317596705924c74dac3b86848e9e7dd438422fb749b555b132a2d58316265.scope",
+      "musicbrainz-docker-indexer-1": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-70eb16716ee5a44f75bc9be7fe789c7a4ed516f04b6b042e4c7a4abe08d89b18.scope",
+      "lightweight-mb": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/lightweight-mb-bench-14739158a2.service"
+    },
+    "idle": {
+      "musicbrainz-docker-musicbrainz-1": {
+        "cpu_cores": 1.239999996869301e-05,
+        "memory_bytes": 327532544,
+        "working_set_bytes": 309469184,
+        "swap_bytes": 744345600,
+        "anonymous_bytes": 255291392,
+        "shmem_bytes": 0
+      },
+      "musicbrainz-docker-db-1": {
+        "cpu_cores": 7.60000002628658e-06,
+        "memory_bytes": 177491968,
+        "working_set_bytes": 175443968,
+        "swap_bytes": 8771653632,
+        "anonymous_bytes": 1081344,
+        "shmem_bytes": 32886784
+      },
+      "musicbrainz-docker-valkey-1": {
+        "cpu_cores": 0.0016998999999998433,
+        "memory_bytes": 301854720,
+        "working_set_bytes": 299659264,
+        "swap_bytes": 299085824,
+        "anonymous_bytes": 3350528,
+        "shmem_bytes": 0
+      },
+      "musicbrainz-docker-search-1": {
+        "cpu_cores": 0.004622899999992569,
+        "memory_bytes": 51380224,
+        "working_set_bytes": 49893376,
+        "swap_bytes": 2660532224,
+        "anonymous_bytes": 36536320,
+        "shmem_bytes": 0
+      },
+      "musicbrainz-docker-indexer-1": {
+        "cpu_cores": 1.129999999998077e-05,
+        "memory_bytes": 14217216,
+        "working_set_bytes": 6832128,
+        "swap_bytes": 7094272,
+        "anonymous_bytes": 1306624,
+        "shmem_bytes": 0
+      },
+      "lightweight-mb": {
+        "cpu_cores": 0.0,
+        "memory_bytes": 12500992,
+        "working_set_bytes": 12427264,
+        "swap_bytes": 0,
+        "anonymous_bytes": 2854912,
+        "shmem_bytes": 0
+      }
+    },
+    "finished_at": "2026-10-04T22:53:36+0900",
+    "status": "complete"
+  },
+  "sustained": {
+    "started_at": "2026-10-04T22:58:25+0900",
+    "database": "/run/media/ayaneso/0c4b0053-b013-4d85-ab0e-49097c7c9c0e/tempig/lightweight-mb/musicbrainz-zstd.db",
+    "requests": [
+      {
+        "kind": "artist",
+        "path": "artist/201500bb-d0b7-49bf-9869-50e6496350b8",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "artist/201500bb-d0b7-49bf-9869-50e6496350b8"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/d70b0d40-1dac-4703-a025-39073ead3e08",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/d70b0d40-1dac-4703-a025-39073ead3e08"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/1c75e623-32dc-4e2d-82d2-72d966cbe82b",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/1c75e623-32dc-4e2d-82d2-72d966cbe82b"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/cfe0e8fb-2e0d-4a8c-81bb-5448cbc3d391",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/cfe0e8fb-2e0d-4a8c-81bb-5448cbc3d391"
+      },
+      {
+        "kind": "release",
+        "path": "release/c9496f63-4978-4008-b069-953e8fb1f8a6",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/c9496f63-4978-4008-b069-953e8fb1f8a6"
+      },
+      {
+        "kind": "release",
+        "path": "release/87865438-2b9b-4462-bb9e-73ea1873108e",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/87865438-2b9b-4462-bb9e-73ea1873108e"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/7cd8d693-ec09-4b33-ad93-f1137ff77e81",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/7cd8d693-ec09-4b33-ad93-f1137ff77e81"
+      },
+      {
+        "kind": "work",
+        "path": "work/7b11aea3-c733-42a5-a8cb-de0becb5f6ba",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/7b11aea3-c733-42a5-a8cb-de0becb5f6ba"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://www.youtube.com/channel/UCqm3BQLlJfvkTsX_hvm0UmA",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/JPB602202407",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/JPB602202407"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/JPV752307972",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/JPV752307972"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording offset 0"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 100,
+          "fmt": "json"
+        },
+        "label": "recording offset 100"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release offset 0"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "201500bb-d0b7-49bf-9869-50e6496350b8",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group offset 0"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/527601b7-7f9a-4565-8d42-2e2118ff0cfc"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/b4dcceb7-44ea-4507-bdaa-79fff95a8d50"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/8ac2c837-bbbf-49f2-a468-709e3cc4adf9"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/94908729-fd6c-477b-adb1-f56602483dcf",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/94908729-fd6c-477b-adb1-f56602483dcf"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/94908729-fd6c-477b-adb1-f56602483dcf",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/94908729-fd6c-477b-adb1-f56602483dcf"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/04188d36-fbac-4643-845d-f80ca7421b00",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/04188d36-fbac-4643-845d-f80ca7421b00"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/04188d36-fbac-4643-845d-f80ca7421b00",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/04188d36-fbac-4643-845d-f80ca7421b00"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/1267cccc-3954-46ba-be42-b54202b6ecec",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/1267cccc-3954-46ba-be42-b54202b6ecec"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/1267cccc-3954-46ba-be42-b54202b6ecec",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/1267cccc-3954-46ba-be42-b54202b6ecec"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/0d42016b-9c44-4b05-9ba1-847ec9a81b08"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/c0c6fd94-ef20-42b2-a61c-82b344468e94"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/b88bb50e-08cf-416a-8552-110131681d5b",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/b88bb50e-08cf-416a-8552-110131681d5b"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/b88bb50e-08cf-416a-8552-110131681d5b",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/b88bb50e-08cf-416a-8552-110131681d5b"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/04b0fb04-996f-454e-afe4-25aff6199d1c"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/22ba2bf2-d5ea-4cca-b8e6-832cfa543c6f"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/9c1754ad-522d-456e-83d6-7d9132c240a4"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/a17d145c-b76d-45a5-80f4-fbee216e340e"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/c6a65101-1d73-49c3-b411-7a6f06edfb2e"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/63b95642-2409-4a85-91fe-7b2ccaf33609"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/425e7df6-9a38-4458-b3ae-473db3d503b4"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/dde69dd2-a4c3-46e7-bde0-6aac281ffade"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/5a977feb-7c6b-4dfe-a5fa-1033a87ff991"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/760f144c-4c32-43e7-a57f-4d848e496e66",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/760f144c-4c32-43e7-a57f-4d848e496e66"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/760f144c-4c32-43e7-a57f-4d848e496e66",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/760f144c-4c32-43e7-a57f-4d848e496e66"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/be8c94da-8508-48ee-b9e2-ba4d774136f8"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/1d807914-3aa8-4cc5-bb5c-094382fc2500"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/dac6db94-f72e-46e6-8ed3-cb34b5557c35"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/30abdfc0-40d8-47d3-9eea-f0e04df0276d"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/58af410d-2e75-4576-8401-2bfb5a8348c9"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/c5e61597-3d03-44da-b2b0-19220da24492",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/c5e61597-3d03-44da-b2b0-19220da24492"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/c5e61597-3d03-44da-b2b0-19220da24492",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/c5e61597-3d03-44da-b2b0-19220da24492"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/6b30c087-58c8-4890-b736-73f79324ee10",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/6b30c087-58c8-4890-b736-73f79324ee10"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/6b30c087-58c8-4890-b736-73f79324ee10",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/6b30c087-58c8-4890-b736-73f79324ee10"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/2f2ae2ea-5e77-465a-983a-7fd605d014e5"
+      },
+      {
+        "kind": "recording",
+        "path": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6"
+      },
+      {
+        "kind": "recording-media",
+        "path": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6",
+        "query": {
+          "inc": "artist-credits+artist-rels+url-rels+recording-rels+work-rels+releases+media",
+          "fmt": "json"
+        },
+        "label": "recording/19ad0245-ec6a-4885-b56d-a7dd19c3fbb6"
+      },
+      {
+        "kind": "release",
+        "path": "release/50749a8a-5cc3-4cef-93b5-21b10e4a24c8",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/50749a8a-5cc3-4cef-93b5-21b10e4a24c8"
+      },
+      {
+        "kind": "release",
+        "path": "release/8bb101fd-f894-4d33-8a2a-15c26dadaed0",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/8bb101fd-f894-4d33-8a2a-15c26dadaed0"
+      },
+      {
+        "kind": "release",
+        "path": "release/01fd6efd-b869-47fc-b739-20206beecf53",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/01fd6efd-b869-47fc-b739-20206beecf53"
+      },
+      {
+        "kind": "release",
+        "path": "release/eb805af1-19fa-4fec-8334-b8940bb95ca8",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/eb805af1-19fa-4fec-8334-b8940bb95ca8"
+      },
+      {
+        "kind": "release",
+        "path": "release/8551cd49-7da6-3139-809d-e48f6f3453e8",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/8551cd49-7da6-3139-809d-e48f6f3453e8"
+      },
+      {
+        "kind": "release",
+        "path": "release/b7ee1656-c116-452e-a2d2-419073990f78",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/b7ee1656-c116-452e-a2d2-419073990f78"
+      },
+      {
+        "kind": "release",
+        "path": "release/9532aa07-ff6b-4293-ab8f-fd36ebb71e36",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/9532aa07-ff6b-4293-ab8f-fd36ebb71e36"
+      },
+      {
+        "kind": "release",
+        "path": "release/6180708a-4cbc-4e54-8cec-178768feab8e",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/6180708a-4cbc-4e54-8cec-178768feab8e"
+      },
+      {
+        "kind": "release",
+        "path": "release/38723a6f-2178-4acc-a88f-cb0e86895453",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/38723a6f-2178-4acc-a88f-cb0e86895453"
+      },
+      {
+        "kind": "release",
+        "path": "release/930105c9-db2c-472b-8b21-45bb22346852",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/930105c9-db2c-472b-8b21-45bb22346852"
+      },
+      {
+        "kind": "release",
+        "path": "release/10ac6630-f65f-4875-8494-750f850eccdc",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/10ac6630-f65f-4875-8494-750f850eccdc"
+      },
+      {
+        "kind": "release",
+        "path": "release/104d9f0b-2a48-422f-a5ed-a51c2d194260",
+        "query": {
+          "inc": "recordings+artist-credits+url-rels",
+          "fmt": "json"
+        },
+        "label": "release/104d9f0b-2a48-422f-a5ed-a51c2d194260"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/7532a980-175f-4927-a4ae-f982512ffbcb",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/7532a980-175f-4927-a4ae-f982512ffbcb"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/b482e220-263f-428b-8e03-0b0acd91ecce",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/b482e220-263f-428b-8e03-0b0acd91ecce"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/83df5342-a125-41a1-9d9f-2b43e75383fb",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/83df5342-a125-41a1-9d9f-2b43e75383fb"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/3eeb5e53-dfd9-4d80-90d8-0bc1954b092d",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/3eeb5e53-dfd9-4d80-90d8-0bc1954b092d"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/5f6385c4-86a6-4405-a35e-6fd23f2397cf",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/5f6385c4-86a6-4405-a35e-6fd23f2397cf"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/c4e6857b-a490-4747-979d-ade2e8dac90e",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/c4e6857b-a490-4747-979d-ade2e8dac90e"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/849b8429-b64f-47a5-9a06-c91d8d7a5902",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/849b8429-b64f-47a5-9a06-c91d8d7a5902"
+      },
+      {
+        "kind": "release-group",
+        "path": "release-group/e1e36384-4907-4fe5-9081-bb233b7661cc",
+        "query": {
+          "inc": "artists+releases+url-rels",
+          "fmt": "json"
+        },
+        "label": "release-group/e1e36384-4907-4fe5-9081-bb233b7661cc"
+      },
+      {
+        "kind": "work",
+        "path": "work/b181e200-9037-3ccd-b993-ac144d4b373b",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/b181e200-9037-3ccd-b993-ac144d4b373b"
+      },
+      {
+        "kind": "work",
+        "path": "work/adc31a67-9a10-33e0-8723-b342215b977b",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/adc31a67-9a10-33e0-8723-b342215b977b"
+      },
+      {
+        "kind": "work",
+        "path": "work/8638ccf3-28b9-341a-8b28-823f58dc1841",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/8638ccf3-28b9-341a-8b28-823f58dc1841"
+      },
+      {
+        "kind": "work",
+        "path": "work/a4484b26-6265-3e22-b31e-410bb75af26a",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/a4484b26-6265-3e22-b31e-410bb75af26a"
+      },
+      {
+        "kind": "work",
+        "path": "work/5b698c3c-8bdc-31fd-8a37-42c0386950cb",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/5b698c3c-8bdc-31fd-8a37-42c0386950cb"
+      },
+      {
+        "kind": "work",
+        "path": "work/7bce833d-b97f-371d-bfda-139a0ded681a",
+        "query": {
+          "inc": "recording-rels+work-rels",
+          "fmt": "json"
+        },
+        "label": "work/7bce833d-b97f-371d-bfda-139a0ded681a"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://vgmdb.net/artist/9506",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 8411514"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://tidal.com/artist/3932228",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 18149917"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://www.discogs.com/label/35015",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 486443"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://www.discogs.com/artist/6388150",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 19449763"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://www.deezer.com/album/945984431",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 19889212"
+      },
+      {
+        "kind": "url",
+        "path": "url",
+        "query": {
+          "resource": "https://tidal.com/album/452222064",
+          "inc": "artist-rels+recording-rels+release-rels+release-group-rels",
+          "fmt": "json"
+        },
+        "label": "url 18719309"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/ATN262214501",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/ATN262214501"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/JPPO01410805",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/JPPO01410805"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/DEU241502416",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/DEU241502416"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/QZYD92404495",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/QZYD92404495"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/FRX930100120",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/FRX930100120"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/GB8KE2156813",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/GB8KE2156813"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/NODBI1301030",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/NODBI1301030"
+      },
+      {
+        "kind": "isrc",
+        "path": "isrc/USSM13300637",
+        "query": {
+          "fmt": "json"
+        },
+        "label": "isrc/USSM13300637"
+      },
+      {
+        "kind": "artist",
+        "path": "artist/f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "Chester W."
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse Chester W."
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse Chester W."
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "f9a2b0e6-b913-48ba-8cf4-389ab143a7f1",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse Chester W."
+      },
+      {
+        "kind": "artist",
+        "path": "artist/331cb223-f951-48ef-9329-e08f6bdc7f3e",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "Out of Grace"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse Out of Grace"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse Out of Grace"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "331cb223-f951-48ef-9329-e08f6bdc7f3e",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse Out of Grace"
+      },
+      {
+        "kind": "artist",
+        "path": "artist/074006d0-035e-476f-a4aa-f864b0aaa126",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "Robert Reich"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse Robert Reich"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse Robert Reich"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "074006d0-035e-476f-a4aa-f864b0aaa126",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse Robert Reich"
+      },
+      {
+        "kind": "artist",
+        "path": "artist/19585101-8735-4df6-bc77-c3435862f303",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "Terry Devine-King"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "19585101-8735-4df6-bc77-c3435862f303",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse Terry Devine-King"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "19585101-8735-4df6-bc77-c3435862f303",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse Terry Devine-King"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "19585101-8735-4df6-bc77-c3435862f303",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse Terry Devine-King"
+      },
+      {
+        "kind": "artist",
+        "path": "artist/4901c29c-ed83-4b0b-9465-f5b89784b81b",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "The Cowboy"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse The Cowboy"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse The Cowboy"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "4901c29c-ed83-4b0b-9465-f5b89784b81b",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse The Cowboy"
+      },
+      {
+        "kind": "artist",
+        "path": "artist/d2f33594-8a7e-4654-bf84-f37487087384",
+        "query": {
+          "inc": "aliases+recording-rels+url-rels",
+          "fmt": "json"
+        },
+        "label": "Dedé Cunha"
+      },
+      {
+        "kind": "browse-recording",
+        "path": "recording",
+        "query": {
+          "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "recording browse Dedé Cunha"
+      },
+      {
+        "kind": "browse-release",
+        "path": "release",
+        "query": {
+          "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release browse Dedé Cunha"
+      },
+      {
+        "kind": "browse-release-group",
+        "path": "release-group",
+        "query": {
+          "artist": "d2f33594-8a7e-4654-bf84-f37487087384",
+          "inc": "artist-credits",
+          "limit": 100,
+          "offset": 0,
+          "fmt": "json"
+        },
+        "label": "release-group browse Dedé Cunha"
+      }
+    ],
+    "results": [
+      {
+        "server": "docker",
+        "phase": "warmup",
+        "concurrency": 1,
+        "requests": 135,
+        "successes": 134,
+        "statuses": {
+          "200": 134,
+          "404": 1
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 22.26774499285966,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          }
+        ],
+        "seconds": 6.712889160000486,
+        "requests_per_second": 20.110565925088242,
+        "latency_ms": {
+          "mean": 49.80455391102908,
+          "median": 46.100809500785545,
+          "p95": 81.14257000852376,
+          "p99": 151.33661398431286,
+          "max": 173.44898701412603
+        },
+        "cpu_seconds": 7.426537000000041,
+        "cpu_ms_per_request": 55.01138518518548,
+        "idle_adjusted_cpu_ms_per_request": 54.65529873656338,
+        "average_cpu_cores": 1.1063100883970953,
+        "peak_working_set_bytes": 1849655296,
+        "peak_memory_bytes": 2072256512,
+        "peak_swap_bytes": 11874631680,
+        "peak_working_set_plus_swap_bytes": 13724250112,
+        "memory_before": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 2944.759089,
+            "memory_bytes": 874020864,
+            "working_set_bytes": 855416832,
+            "swap_bytes": 421298176,
+            "anonymous_bytes": 593334272,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5143.10015,
+            "memory_bytes": 643604480,
+            "working_set_bytes": 450887680,
+            "swap_bytes": 8510156800,
+            "anonymous_bytes": 1376256,
+            "shmem_bytes": 294113280
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 515.113376,
+            "memory_bytes": 304345088,
+            "working_set_bytes": 301936640,
+            "swap_bytes": 277790720,
+            "anonymous_bytes": 25485312,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1021.202727,
+            "memory_bytes": 55832576,
+            "working_set_bytes": 54345728,
+            "swap_bytes": 2658291712,
+            "anonymous_bytes": 38793216,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.854983,
+            "memory_bytes": 14221312,
+            "working_set_bytes": 6836224,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 2948.647926,
+            "memory_bytes": 923078656,
+            "working_set_bytes": 904474624,
+            "swap_bytes": 421265408,
+            "anonymous_bytes": 639180800,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5146.535579,
+            "memory_bytes": 646639616,
+            "working_set_bytes": 453922816,
+            "swap_bytes": 8510103552,
+            "anonymous_bytes": 1990656,
+            "shmem_bytes": 294166528
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 515.184535,
+            "memory_bytes": 306348032,
+            "working_set_bytes": 303939584,
+            "swap_bytes": 277790720,
+            "anonymous_bytes": 25485312,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1021.233799,
+            "memory_bytes": 55390208,
+            "working_set_bytes": 53903360,
+            "swap_bytes": 2658238464,
+            "anonymous_bytes": 38846464,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.855023,
+            "memory_bytes": 14221312,
+            "working_set_bytes": 6836224,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 82.46650156382073,
+            "median": 64.86773199867457,
+            "p95": 151.33661398431286,
+            "p99": 151.33661398431286,
+            "max": 151.33661398431286
+          },
+          "browse-recording": {
+            "mean": 44.94436386812595,
+            "median": 41.01976998208556,
+            "p95": 63.84572500246577,
+            "p99": 63.84572500246577,
+            "max": 63.84572500246577
+          },
+          "browse-release": {
+            "mean": 72.0810390069216,
+            "median": 51.5134860179387,
+            "p95": 173.44898701412603,
+            "p99": 173.44898701412603,
+            "max": 173.44898701412603
+          },
+          "browse-release-group": {
+            "mean": 36.69083886364076,
+            "median": 33.513244008645415,
+            "p95": 46.93206801312044,
+            "p99": 46.93206801312044,
+            "max": 46.93206801312044
+          },
+          "isrc": {
+            "mean": 28.414463113424265,
+            "median": 20.935990003636107,
+            "p95": 79.49978101532906,
+            "p99": 79.49978101532906,
+            "max": 79.49978101532906
+          },
+          "recording": {
+            "mean": 43.130144259081256,
+            "median": 38.69145398493856,
+            "p95": 65.63708299654536,
+            "p99": 82.0569549978245,
+            "max": 82.0569549978245
+          },
+          "recording-media": {
+            "mean": 50.81643282132323,
+            "median": 47.98308499448467,
+            "p95": 73.37045200983994,
+            "p99": 78.30054499208927,
+            "max": 78.30054499208927
+          },
+          "release": {
+            "mean": 62.79107164092628,
+            "median": 54.141221509780735,
+            "p95": 97.23064399440773,
+            "p99": 97.23064399440773,
+            "max": 97.23064399440773
+          },
+          "release-group": {
+            "mean": 43.34860467416648,
+            "median": 42.626119015039876,
+            "p95": 49.53043701243587,
+            "p99": 49.53043701243587,
+            "max": 49.53043701243587
+          },
+          "url": {
+            "mean": 43.392160998856916,
+            "median": 44.31214099167846,
+            "p95": 52.180311002302915,
+            "p99": 52.180311002302915,
+            "max": 52.180311002302915
+          },
+          "work": {
+            "mean": 55.28633228719367,
+            "median": 50.80867200740613,
+            "p95": 79.49143700534478,
+            "p99": 79.49143700534478,
+            "max": 79.49143700534478
+          }
+        }
+      },
+      {
+        "server": "lightweight",
+        "phase": "warmup",
+        "concurrency": 1,
+        "requests": 135,
+        "successes": 134,
+        "statuses": {
+          "200": 134,
+          "404": 1
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 0.37796900141984224,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          }
+        ],
+        "seconds": 1.9465312470274512,
+        "requests_per_second": 69.35413968111664,
+        "latency_ms": {
+          "mean": 14.475518350842158,
+          "median": 2.8178485081298277,
+          "p95": 23.426662985002622,
+          "p99": 72.12251197779551,
+          "max": 1082.1367730095517
+        },
+        "cpu_seconds": 0.724229,
+        "cpu_ms_per_request": 5.36465925925926,
+        "idle_adjusted_cpu_ms_per_request": 5.36465925925926,
+        "average_cpu_cores": 0.3720613276082624,
+        "peak_working_set_bytes": 94138368,
+        "peak_memory_bytes": 152301568,
+        "peak_swap_bytes": 0,
+        "peak_working_set_plus_swap_bytes": 94138368,
+        "memory_before": {
+          "lightweight-mb": {
+            "cpu_seconds": 0.011823,
+            "memory_bytes": 3211264,
+            "working_set_bytes": 3211264,
+            "swap_bytes": 0,
+            "anonymous_bytes": 2797568,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "lightweight-mb": {
+            "cpu_seconds": 0.736052,
+            "memory_bytes": 152301568,
+            "working_set_bytes": 94138368,
+            "swap_bytes": 0,
+            "anonymous_bytes": 90226688,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 5.016821432426306,
+            "median": 3.0185079958755523,
+            "p95": 18.787117005558684,
+            "p99": 18.787117005558684,
+            "max": 18.787117005558684
+          },
+          "browse-recording": {
+            "mean": 24.646635622048052,
+            "median": 20.860498494585045,
+            "p95": 72.12251197779551,
+            "p99": 72.12251197779551,
+            "max": 72.12251197779551
+          },
+          "browse-release": {
+            "mean": 12.556917420754742,
+            "median": 8.523489988874644,
+            "p95": 29.68157597933896,
+            "p99": 29.68157597933896,
+            "max": 29.68157597933896
+          },
+          "browse-release-group": {
+            "mean": 15.39204443439043,
+            "median": 11.022107006283477,
+            "p95": 44.347998016746715,
+            "p99": 44.347998016746715,
+            "max": 44.347998016746715
+          },
+          "isrc": {
+            "mean": 0.9278987773642358,
+            "median": 0.6498519796878099,
+            "p95": 2.7872459904756397,
+            "p99": 2.7872459904756397,
+            "max": 2.7872459904756397
+          },
+          "recording": {
+            "mean": 3.2236942929411008,
+            "median": 2.191462990595028,
+            "p95": 19.474844011710957,
+            "p99": 21.209154016105458,
+            "max": 21.209154016105458
+          },
+          "recording-media": {
+            "mean": 4.626615073773012,
+            "median": 2.978314005304128,
+            "p95": 17.510286008473486,
+            "p99": 20.422506000613794,
+            "max": 20.422506000613794
+          },
+          "release": {
+            "mean": 6.814061921821641,
+            "median": 3.6422269913600758,
+            "p95": 21.080404985696077,
+            "p99": 21.080404985696077,
+            "max": 21.080404985696077
+          },
+          "release-group": {
+            "mean": 3.7536893343915128,
+            "median": 2.796259999740869,
+            "p95": 10.998365003615618,
+            "p99": 10.998365003615618,
+            "max": 10.998365003615618
+          },
+          "url": {
+            "mean": 156.18795514455996,
+            "median": 1.872308988822624,
+            "p95": 1082.1367730095517,
+            "p99": 1082.1367730095517,
+            "max": 1082.1367730095517
+          },
+          "work": {
+            "mean": 7.351328564774511,
+            "median": 5.997191008646041,
+            "p95": 21.818301000166684,
+            "p99": 21.818301000166684,
+            "max": 21.818301000166684
+          }
+        }
+      },
+      {
+        "server": "docker",
+        "phase": "sustained-concurrency8",
+        "concurrency": 8,
+        "requests": 3732,
+        "successes": 3705,
+        "statuses": {
+          "200": 3705,
+          "404": 27
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 24.08024002215825,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 24.710622994462028,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 27.56108599714935,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 23.84076701127924,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 22.956172993872315,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 29.28364701801911,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 29.131053015589714,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 25.84867100813426,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 20.54423201479949,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 31.94147499743849,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 22.731055010808632,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 22.95429099467583,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 28.025766980135813,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 20.13465599156916,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 26.254039985360578,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 23.556211992399767,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 24.46474600583315,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 27.52902900101617,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 22.10045899846591,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 21.347948990296572,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 24.12303100572899,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 24.908522987971082,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 23.78749498166144,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 23.532144987257197,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 22.71479502087459,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 22.934661014005542,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 24.800665996735916,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 93
+          }
+        ],
+        "seconds": 30.04995574700297,
+        "requests_per_second": 124.19319453980263,
+        "latency_ms": {
+          "mean": 64.60290090119662,
+          "median": 59.17409001267515,
+          "p95": 106.47683800198138,
+          "p99": 220.14622000278905,
+          "max": 378.4667079744395
+        },
+        "cpu_seconds": 262.84442699999954,
+        "cpu_ms_per_request": 70.42991077170406,
+        "idle_adjusted_cpu_ms_per_request": 70.37224980222355,
+        "average_cpu_cores": 8.746915609891184,
+        "peak_working_set_bytes": 2185064448,
+        "peak_memory_bytes": 2407723008,
+        "peak_swap_bytes": 11874471936,
+        "peak_working_set_plus_swap_bytes": 14058721280,
+        "memory_before": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 2948.647926,
+            "memory_bytes": 921333760,
+            "working_set_bytes": 902729728,
+            "swap_bytes": 421265408,
+            "anonymous_bytes": 639438848,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5146.537308,
+            "memory_bytes": 643698688,
+            "working_set_bytes": 450981888,
+            "swap_bytes": 8510103552,
+            "anonymous_bytes": 1376256,
+            "shmem_bytes": 294166528
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 515.188605,
+            "memory_bytes": 305152000,
+            "working_set_bytes": 302743552,
+            "swap_bytes": 277790720,
+            "anonymous_bytes": 25485312,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1021.242165,
+            "memory_bytes": 55656448,
+            "working_set_bytes": 54169600,
+            "swap_bytes": 2658217984,
+            "anonymous_bytes": 38866944,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.855067,
+            "memory_bytes": 14221312,
+            "working_set_bytes": 6836224,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "musicbrainz-docker-musicbrainz-1": {
+            "cpu_seconds": 3094.462912,
+            "memory_bytes": 1104138240,
+            "working_set_bytes": 1085534208,
+            "swap_bytes": 420995072,
+            "anonymous_bytes": 812036096,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-db-1": {
+            "cpu_seconds": 5261.973856,
+            "memory_bytes": 648859648,
+            "working_set_bytes": 456085504,
+            "swap_bytes": 8509804544,
+            "anonymous_bytes": 1941504,
+            "shmem_bytes": 294465536
+          },
+          "musicbrainz-docker-valkey-1": {
+            "cpu_seconds": 516.601438,
+            "memory_bytes": 306290688,
+            "working_set_bytes": 303882240,
+            "swap_bytes": 277790720,
+            "anonymous_bytes": 25493504,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-search-1": {
+            "cpu_seconds": 1021.421957,
+            "memory_bytes": 55685120,
+            "working_set_bytes": 54198272,
+            "swap_bytes": 2657918976,
+            "anonymous_bytes": 39165952,
+            "shmem_bytes": 0
+          },
+          "musicbrainz-docker-indexer-1": {
+            "cpu_seconds": 2.855335,
+            "memory_bytes": 14221312,
+            "working_set_bytes": 6836224,
+            "swap_bytes": 7094272,
+            "anonymous_bytes": 1306624,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 89.53189722972878,
+            "median": 68.31446499563754,
+            "p95": 212.54046200192533,
+            "p99": 288.6714939959347,
+            "max": 378.4667079744395
+          },
+          "browse-recording": {
+            "mean": 58.82473775178336,
+            "median": 57.05510400002822,
+            "p95": 79.93819200783037,
+            "p99": 86.88154799165204,
+            "max": 94.33910698862746
+          },
+          "browse-release": {
+            "mean": 102.06904302542218,
+            "median": 73.0556839844212,
+            "p95": 253.29798200982623,
+            "p99": 297.4478650139645,
+            "max": 300.37631301092915
+          },
+          "browse-release-group": {
+            "mean": 49.78202304149212,
+            "median": 46.967269998276606,
+            "p95": 69.31314698886126,
+            "p99": 101.613647013437,
+            "max": 117.53983399830759
+          },
+          "isrc": {
+            "mean": 27.360005902840882,
+            "median": 26.74851450137794,
+            "p95": 32.5552899739705,
+            "p99": 37.37075001117773,
+            "max": 105.1518460153602
+          },
+          "recording": {
+            "mean": 56.30129086086255,
+            "median": 51.235176011687145,
+            "p95": 90.34479799447581,
+            "p99": 110.14027000055648,
+            "max": 219.58809599163942
+          },
+          "recording-media": {
+            "mean": 68.41039386731873,
+            "median": 63.28575097722933,
+            "p95": 98.30215101828799,
+            "p99": 168.45474002184346,
+            "max": 237.7659119956661
+          },
+          "release": {
+            "mean": 80.01966565051792,
+            "median": 74.46775947755668,
+            "p95": 119.046896987129,
+            "p99": 143.38719501392916,
+            "max": 249.25311698461883
+          },
+          "release-group": {
+            "mean": 60.232454761820335,
+            "median": 55.768060992704704,
+            "p95": 77.91372897918336,
+            "p99": 172.17207499197684,
+            "max": 200.8805299992673
+          },
+          "url": {
+            "mean": 61.82760227404636,
+            "median": 58.26466900180094,
+            "p95": 76.998556003673,
+            "p99": 188.59767500543967,
+            "max": 203.15845499862917
+          },
+          "work": {
+            "mean": 70.18966443675498,
+            "median": 63.07164498139173,
+            "p95": 106.47683800198138,
+            "p99": 179.30865800008178,
+            "max": 220.14622000278905
+          }
+        }
+      },
+      {
+        "server": "lightweight",
+        "phase": "sustained-concurrency8",
+        "concurrency": 8,
+        "requests": 8554,
+        "successes": 8491,
+        "statuses": {
+          "200": 8491,
+          "404": 63
+        },
+        "errors": [
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 30.98953902372159,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 51.94529300206341,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 2.6400189963169396,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 3.0831480107735842,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 14.03740598470904,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 1.791893009794876,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 7.701790978899226,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 105.85909799556248,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 33.361611975124106,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 27.245983015745878,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 132.47468500048853,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 19.050086004426703,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 30.76957300072536,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 45.14114101766609,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 21.39997700578533,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 45.646801008842885,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 2.971512993099168,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 19.474403001368046,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 8.06623901007697,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 1.2003029987681657,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 54.005655023502186,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 30.791669007157907,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 64.9732620222494,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 4.105623986106366,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 30.852085998049006,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 3.0479230044875294,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 7.956757006468251,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 4.73429900011979,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 3.788537025684491,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 5.135960993357003,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 5.17189598758705,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 5.572622991167009,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 4.945976979797706,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 3.0479159904643893,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 10.8203669951763,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 67.6343239902053,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 9.57155498326756,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 3.520208003465086,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 16.143768007168546,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 3.4888299996964633,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 35.32314600306563,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 2.6302609767299145,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 11.01215198286809,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 41.3475270033814,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 6.307411997113377,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 18.277370982104912,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 45.62857799464837,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 6.320977001450956,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 5.18671001191251,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 3.071087005082518,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 17.57532698684372,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 1.7064920102711767,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 7.673326006624848,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 6.737880990840495,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 3.0464229930657893,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 29.395240999292582,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 67.34458901337348,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 1.6563190147280693,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 12.274004984647036,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 20.50236499053426,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 44.44451199378818,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 71.4105520164594,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          },
+          {
+            "kind": "isrc",
+            "path": "isrc/JPB602202407",
+            "label": "isrc/JPB602202407",
+            "milliseconds": 3.8451500004157424,
+            "status": 404,
+            "error": "HTTP 404",
+            "response_bytes": 22
+          }
+        ],
+        "seconds": 30.028431241982616,
+        "requests_per_second": 284.86336602362,
+        "latency_ms": {
+          "mean": 28.09241909030621,
+          "median": 16.848531988216564,
+          "p95": 89.32895498583093,
+          "p99": 138.81216698791832,
+          "max": 245.24514898075722
+        },
+        "cpu_seconds": 34.621201000000006,
+        "cpu_ms_per_request": 4.047369768529344,
+        "idle_adjusted_cpu_ms_per_request": 4.047369768529344,
+        "average_cpu_cores": 1.1529473758055087,
+        "peak_working_set_bytes": 101482496,
+        "peak_memory_bytes": 161116160,
+        "peak_swap_bytes": 0,
+        "peak_working_set_plus_swap_bytes": 101482496,
+        "memory_before": {
+          "lightweight-mb": {
+            "cpu_seconds": 0.736152,
+            "memory_bytes": 149499904,
+            "working_set_bytes": 91062272,
+            "swap_bytes": 0,
+            "anonymous_bytes": 90226688,
+            "shmem_bytes": 0
+          }
+        },
+        "memory_after": {
+          "lightweight-mb": {
+            "cpu_seconds": 35.357353,
+            "memory_bytes": 161042432,
+            "working_set_bytes": 101408768,
+            "swap_bytes": 0,
+            "anonymous_bytes": 97501184,
+            "shmem_bytes": 0
+          }
+        },
+        "latency_by_kind_ms": {
+          "artist": {
+            "mean": 28.46996133337373,
+            "median": 16.708183975424618,
+            "p95": 96.86606499599293,
+            "p99": 143.38327999575995,
+            "max": 201.06637198477983
+          },
+          "browse-recording": {
+            "mean": 44.478284938963995,
+            "median": 35.936136002419516,
+            "p95": 105.48404901055619,
+            "p99": 144.4898739864584,
+            "max": 178.00739698577672
+          },
+          "browse-release": {
+            "mean": 32.732482265251186,
+            "median": 22.470052499556914,
+            "p95": 95.15312299481593,
+            "p99": 140.68034701631404,
+            "max": 164.9176909995731
+          },
+          "browse-release-group": {
+            "mean": 31.425026659044367,
+            "median": 21.97410599910654,
+            "p95": 88.87729098205455,
+            "p99": 120.66775897983462,
+            "max": 165.83017699304037
+          },
+          "isrc": {
+            "mean": 26.763040909396583,
+            "median": 14.92531449184753,
+            "p95": 97.44209199561737,
+            "p99": 165.6128830218222,
+            "max": 210.78710502479225
+          },
+          "recording": {
+            "mean": 25.23970807076061,
+            "median": 14.154747987049632,
+            "p95": 84.45521298563108,
+            "p99": 133.45738800126128,
+            "max": 234.19328100862913
+          },
+          "recording-media": {
+            "mean": 26.198108788435412,
+            "median": 14.719859027536586,
+            "p95": 87.81939401524141,
+            "p99": 139.8435090086423,
+            "max": 245.24514898075722
+          },
+          "release": {
+            "mean": 29.02640690710742,
+            "median": 17.093622009269893,
+            "p95": 91.93777400651015,
+            "p99": 143.15929400618188,
+            "max": 228.4059770172462
+          },
+          "release-group": {
+            "mean": 25.38854794790363,
+            "median": 14.025751006556675,
+            "p95": 83.88771701720543,
+            "p99": 134.18155800900422,
+            "max": 212.86024499568157
+          },
+          "url": {
+            "mean": 24.292212111350363,
+            "median": 14.184839004883543,
+            "p95": 82.41276899934746,
+            "p99": 137.4703299952671,
+            "max": 163.93598198192194
+          },
+          "work": {
+            "mean": 28.360955198090902,
+            "median": 19.034066994208843,
+            "p95": 86.17801798391156,
+            "p99": 123.48524099797942,
+            "max": 163.68808702100068
+          }
+        }
+      }
+    ],
+    "notes": [
+      "Same app-style requests with fmt=json and identical includes; HTTP keep-alive and identity encoding.",
+      "CPU is cgroup usage_usec, excluding the benchmark client. Memory working set = memory.current - inactive_file; swap is reported separately.",
+      "Existing caches retained; no host cache flush, swap manipulation, or original service restart. First pass is not a controlled cold-cache benchmark.",
+      "Original Docker catalogue sequence is 189481; lightweight sequence is 189491.",
+      "Lightweight catalogue is on the external drive; Docker PostgreSQL volume is on the main drive.",
+      "Read/API serving only; no lightweight replication or compaction during benchmark."
+    ],
+    "host": {
+      "logical_cpus": 16,
+      "memory_total_kib": 32591252,
+      "cpu_model": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz"
+    },
+    "lightweight_health": {
+      "schema_sequence": 31,
+      "replication_sequence": 189491,
+      "timestamp": "2026-10-04 13:00:49.700034+00"
+    },
+    "groups": {
+      "musicbrainz-docker-musicbrainz-1": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-7b0f505c2427afc3c63f955c031e3b1eb361a97b56e6e9a20fde97c9182663e0.scope",
+      "musicbrainz-docker-db-1": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-99dc666cfef4e179862ad3ae32c5fb0e931bfc74c43ab23e351d9c75c8f9634d.scope",
+      "musicbrainz-docker-valkey-1": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-5fa7b49657d847d8b69ef1f73a8ac6832dd1ecb0c764660993b98ec2ac94abdc.scope",
+      "musicbrainz-docker-search-1": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-e2e317596705924c74dac3b86848e9e7dd438422fb749b555b132a2d58316265.scope",
+      "musicbrainz-docker-indexer-1": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-70eb16716ee5a44f75bc9be7fe789c7a4ed516f04b6b042e4c7a4abe08d89b18.scope",
+      "lightweight-mb": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/lightweight-mb-bench-8b59baedf4.service"
+    },
+    "idle": {
+      "musicbrainz-docker-musicbrainz-1": {
+        "cpu_cores": 1.3900000021749293e-05,
+        "memory_bytes": 874020864,
+        "working_set_bytes": 855416832,
+        "swap_bytes": 421298176,
+        "anonymous_bytes": 593334272,
+        "shmem_bytes": 0
+      },
+      "musicbrainz-docker-db-1": {
+        "cpu_cores": 0.0009417000000212283,
+        "memory_bytes": 643604480,
+        "working_set_bytes": 450887680,
+        "swap_bytes": 8510156800,
+        "anonymous_bytes": 1376256,
+        "shmem_bytes": 294113280
+      },
+      "musicbrainz-docker-valkey-1": {
+        "cpu_cores": 0.0018346000000065033,
+        "memory_bytes": 304345088,
+        "working_set_bytes": 301936640,
+        "swap_bytes": 277790720,
+        "anonymous_bytes": 25485312,
+        "shmem_bytes": 0
+      },
+      "musicbrainz-docker-search-1": {
+        "cpu_cores": 0.004360399999995934,
+        "memory_bytes": 55832576,
+        "working_set_bytes": 54345728,
+        "swap_bytes": 2658291712,
+        "anonymous_bytes": 38793216,
+        "shmem_bytes": 0
+      },
+      "musicbrainz-docker-indexer-1": {
+        "cpu_cores": 1.0500000000002175e-05,
+        "memory_bytes": 14221312,
+        "working_set_bytes": 6836224,
+        "swap_bytes": 7094272,
+        "anonymous_bytes": 1306624,
+        "shmem_bytes": 0
+      },
+      "lightweight-mb": {
+        "cpu_cores": 0.0,
+        "memory_bytes": 3211264,
+        "working_set_bytes": 3211264,
+        "swap_bytes": 0,
+        "anonymous_bytes": 2797568,
+        "shmem_bytes": 0
+      }
+    },
+    "finished_at": "2026-10-04T22:59:44+0900",
+    "status": "complete"
+  },
+  "omitted": "Per-request samples omitted to keep this repository small. Full samples remain in /tmp/lmb-server-benchmark{,-sustained}.json on the benchmark host."
+}

@@ -16,6 +16,19 @@ import (
 // packet from their first before-image, apply the packet, and compare every
 // projected final row with its last feed after-image. Never alters PostgreSQL.
 func TestRealReplicationPacket(t *testing.T) {
+	storages := []string{"plain", "packed"}
+	if os.Getenv("LMB_ZSTD_EXTENSION") != "" {
+		storages = append(storages, "zstd")
+	}
+	for _, storage := range storages {
+		t.Run(storage, func(t *testing.T) { testRealReplicationPacket(t, storage, false) })
+	}
+	if os.Getenv("LMB_ZSTD_EXTENSION") != "" {
+		t.Run("zstd-parallel-readers", func(t *testing.T) { testRealReplicationPacket(t, "zstd", true) })
+	}
+}
+
+func testRealReplicationPacket(t *testing.T, storage string, parallelReaders bool) {
 	path := os.Getenv("LMB_TEST_PACKET")
 	if path == "" {
 		t.Skip("set LMB_TEST_PACKET to a real v2 .tar.bz2 packet")
@@ -31,19 +44,33 @@ func TestRealReplicationPacket(t *testing.T) {
 		t.Fatal(e)
 	}
 	defer p.Close()
-	db, e := sql.Open("sqlite3", filepath.Join(t.TempDir(), "mirror.db")+"?_txlock=immediate")
+	mirrorPath := filepath.Join(t.TempDir(), "mirror.db")
+	db, e := NewStorageDatabase(mirrorPath, storage, 0)
 	if e != nil {
 		t.Fatal(e)
 	}
 	defer db.Close()
 	db.SetMaxOpenConns(1)
-	if e = Create(ctx, db); e != nil {
+	if e = CreateStorage(ctx, db, storage); e != nil {
 		t.Fatal(e)
 	}
 	if e = CreateIndexes(ctx, db); e != nil {
 		t.Fatal(e)
 	}
-	if _, e = db.Exec("INSERT INTO mirror_state VALUES(1,?,?,?,?,1)", FormatVersion, p.Schema, p.Sequence-1, "before"); e != nil {
+	version := FormatVersion
+	if storage == "packed" {
+		version = PackedFormatVersion
+	}
+	if _, e = db.Exec("INSERT INTO mirror_state VALUES(1,?,?,?,?,1)", version, p.Schema, p.Sequence-1, "before"); e != nil {
+		t.Fatal(e)
+	}
+	seedTx, e := db.BeginTx(ctx, nil)
+	if e != nil {
+		t.Fatal(e)
+	}
+	defer seedTx.Rollback()
+	writer, e := NewRowWriter(ctx, seedTx)
+	if e != nil {
 		t.Fatal(e)
 	}
 	type expectedRow struct {
@@ -98,7 +125,7 @@ func TestRealReplicationPacket(t *testing.T) {
 				if e != nil {
 					t.Fatalf("real packet before-image missing required column (%s): %v", name, e)
 				}
-				if _, e = db.Exec(table.InsertSQL(), vs...); e != nil {
+				if e = writer.Insert(table, vs); e != nil {
 					t.Fatal(e)
 				}
 				expected[identity] = expectedRow{table, vs}
@@ -122,7 +149,31 @@ func TestRealReplicationPacket(t *testing.T) {
 		t.Fatal(e)
 	}
 	rows.Close()
-	if e = ApplyPacket(ctx, db, p); e != nil {
+	if e = writer.Flush(); e != nil {
+		t.Fatal(e)
+	}
+	if e = seedTx.Commit(); e != nil {
+		t.Fatal(e)
+	}
+	if parallelReaders {
+		if e = db.Close(); e != nil {
+			t.Fatal(e)
+		}
+		pool, e := OpenReadPool(ctx, mirrorPath, 4)
+		if e != nil {
+			t.Fatal(e)
+		}
+		defer pool.Close()
+		if e = pool.ApplyPacket(ctx, p); e != nil {
+			t.Fatal(e)
+		}
+		var release func()
+		db, release, e = pool.Acquire(ctx)
+		if e != nil {
+			t.Fatal(e)
+		}
+		defer release()
+	} else if e = ApplyPacket(ctx, db, p); e != nil {
 		t.Fatal(e)
 	}
 	for identity, want := range expected {

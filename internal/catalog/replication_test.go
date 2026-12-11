@@ -19,6 +19,9 @@ func encoded(s string) string {
 	return strings.NewReplacer("\\", "\\\\", "\t", "\\t", "\n", "\\n", "\r", "\\r").Replace(s)
 }
 func operation(seq, xid int, name, op string, old, new any) string {
+	if !strings.Contains(name, ".") {
+		name = "musicbrainz." + name
+	}
 	field := func(v any) string {
 		if v == nil {
 			return `\N`
@@ -26,7 +29,7 @@ func operation(seq, xid int, name, op string, old, new any) string {
 		b, _ := json.Marshal(v)
 		return encoded(string(b))
 	}
-	return fmt.Sprintf("%d\tmusicbrainz.%s\t%s\t%d\t%s\t%s\n", seq, name, op, xid, field(old), field(new))
+	return fmt.Sprintf("%d\t%s\t%s\t%d\t%s\t%s\n", seq, name, op, xid, field(old), field(new))
 }
 func packet(t *testing.T, schema, seq int, data string, withMetadata bool) []byte {
 	t.Helper()
@@ -139,6 +142,40 @@ func TestPacketInsertDeleteCompositeAndDiscardedTables(t *testing.T) {
 	db.QueryRow("SELECT count(*) FROM link_attribute WHERE link=2").Scan(&n)
 	if n != 0 {
 		t.Fatal("composite delete missing")
+	}
+}
+
+func TestPacketReplicatesCAAAndWorkCredits(t *testing.T) {
+	db := testutil.Database(t, true)
+	ctx := context.Background()
+	data := operation(1, 1, "cover_art_archive.cover_art", "i", nil, map[string]any{"id": 9004, "release": 21, "comment": ""}) +
+		operation(2, 1, "cover_art_archive.cover_art_type", "i", nil, map[string]any{"id": 9004, "type_id": 1}) +
+		operation(3, 1, "musicbrainz.release_meta", "u", map[string]any{"id": 21}, map[string]any{"cover_art_presence": "present"}) +
+		operation(4, 1, "musicbrainz.l_artist_work", "i", nil, map[string]any{"id": 2, "link": 7, "entity0": 1, "entity1": 61, "entity0_credit": "Lyricist", "entity1_credit": ""}) +
+		operation(5, 1, "musicbrainz.link", "u", map[string]any{"id": 7}, map[string]any{"begin_date_year": 2023, "ended": true})
+	p, e := catalog.ReadPacket(ctx, bytes.NewReader(packet(t, 31, 101, data, true)))
+	if e != nil {
+		t.Fatal(e)
+	}
+	defer p.Close()
+	if e = catalog.ApplyPacket(ctx, db, p); e != nil {
+		t.Fatal(e)
+	}
+	var presence string
+	if e = db.QueryRow("SELECT cover_art_presence FROM release_meta WHERE id=21").Scan(&presence); e != nil || presence != "present" {
+		t.Fatalf("release_meta update failed: %q %v", presence, e)
+	}
+	var count int
+	if e = db.QueryRow("SELECT count(*) FROM cover_art c JOIN cover_art_type t ON t.id=c.id WHERE c.id=9004 AND c.release=21 AND t.type_id=1").Scan(&count); e != nil || count != 1 {
+		t.Fatalf("cover_art insert failed: %d %v", count, e)
+	}
+	var credit string
+	if e = db.QueryRow("SELECT entity0_credit FROM l_artist_work WHERE id=2").Scan(&credit); e != nil || credit != "Lyricist" {
+		t.Fatalf("l_artist_work insert failed: %q %v", credit, e)
+	}
+	var year, ended int
+	if e = db.QueryRow("SELECT begin_date_year,ended FROM link WHERE id=7").Scan(&year, &ended); e != nil || year != 2023 || ended != 1 {
+		t.Fatalf("link update failed: %d %d %v", year, ended, e)
 	}
 }
 

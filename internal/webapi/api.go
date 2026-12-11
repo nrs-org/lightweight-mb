@@ -16,7 +16,10 @@ import (
 )
 
 type Object map[string]any
-type API struct{ DB *sql.DB }
+type API struct {
+	DB   *sql.DB
+	Pool *catalog.ReadPool
+}
 type session struct {
 	ctx context.Context
 	q   catalog.Queryer
@@ -28,7 +31,7 @@ var includes = map[string]string{
 	"recording":     "artist-credits artist-rels url-rels recording-rels work-rels releases media isrcs",
 	"release":       "recordings artist-credits url-rels",
 	"release-group": "artists artist-credits releases url-rels",
-	"work":          "recording-rels work-rels",
+	"work":          "artist-rels recording-rels work-rels",
 	"url":           "artist-rels recording-rels release-rels release-group-rels",
 	"isrc":          "",
 }
@@ -44,12 +47,24 @@ func (a *API) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		fail(405, "Only GET is supported")
 		return
 	}
-	if r.URL.Path == "/healthz" {
-		s, e := catalog.State(r.Context(), a.DB)
+	db := a.DB
+	release := func() {}
+	if a.Pool != nil {
+		var e error
+		db, release, e = a.Pool.Acquire(r.Context())
 		if e != nil {
 			fail(503, "Database unavailable")
 			return
 		}
+		defer release()
+	}
+	if r.URL.Path == "/healthz" {
+		s, e := catalog.State(r.Context(), db)
+		if e != nil {
+			fail(503, "Database unavailable")
+			return
+		}
+		release()
 		_ = json.NewEncoder(w).Encode(s)
 		return
 	}
@@ -71,7 +86,7 @@ func (a *API) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 			return
 		}
 		switch key {
-		case "fmt", "inc", "artist", "limit", "offset", "resource":
+		case "fmt", "inc", "artist", "work", "limit", "offset", "resource":
 		default:
 			fail(400, "Unsupported query parameter: "+key)
 			return
@@ -95,18 +110,31 @@ func (a *API) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		id = parts[3]
 	}
 	resourceLookup := !lookup && kind == "url" && values.Has("resource")
-	browse := !lookup && !resourceLookup && (kind == "recording" || kind == "release" || kind == "release-group") && values.Get("artist") != ""
+	artistBrowse := !lookup && !resourceLookup && (kind == "recording" || kind == "release" || kind == "release-group") && values.Get("artist") != ""
+	workBrowse := !lookup && !resourceLookup && kind == "recording" && values.Get("work") != ""
+	if artistBrowse && workBrowse {
+		fail(400, "Provide only one browse key")
+		return
+	}
+	browse := artistBrowse || workBrowse
 	if !lookup && !resourceLookup && !browse {
 		fail(400, "Provide an MBID or a supported browse key")
 		return
 	}
-	for _, key := range []string{"artist", "limit", "offset", "resource"} {
-		if values.Has(key) && !((browse && key != "resource") || (resourceLookup && key == "resource")) {
+	for _, key := range []string{"artist", "work", "limit", "offset", "resource"} {
+		if !values.Has(key) {
+			continue
+		}
+		applicable := (key == "artist" && artistBrowse) ||
+			(key == "work" && workBrowse) ||
+			((key == "limit" || key == "offset") && browse) ||
+			(key == "resource" && resourceLookup)
+		if !applicable {
 			fail(400, "Query parameter does not apply: "+key)
 			return
 		}
 	}
-	tx, e := a.DB.BeginTx(r.Context(), &sql.TxOptions{ReadOnly: true})
+	tx, e := db.BeginTx(r.Context(), &sql.TxOptions{ReadOnly: true})
 	if e != nil {
 		fail(503, "Database unavailable")
 		return
@@ -124,16 +152,30 @@ func (a *API) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 			fail(400, e.Error())
 			return
 		}
-		gid, err := catalog.ParseMBID(values.Get("artist"))
-		if err != nil {
-			fail(400, err.Error())
-			return
-		}
-		artist, err := s.byGID("artist", gid)
-		if err != nil {
-			e = err
+		if workBrowse {
+			gid, err := catalog.ParseMBID(values.Get("work"))
+			if err != nil {
+				fail(400, err.Error())
+				return
+			}
+			work, err := s.byGID("work", gid)
+			if err != nil {
+				e = err
+			} else {
+				result, e = s.browseWorkRecordings(integer(work, "id"), limit, offset, inc)
+			}
 		} else {
-			result, e = s.browse(kind, integer(artist, "id"), limit, offset, inc)
+			gid, err := catalog.ParseMBID(values.Get("artist"))
+			if err != nil {
+				fail(400, err.Error())
+				return
+			}
+			artist, err := s.byGID("artist", gid)
+			if err != nil {
+				e = err
+			} else {
+				result, e = s.browse(kind, integer(artist, "id"), limit, offset, inc)
+			}
 		}
 	} else if kind == "isrc" {
 		if !validISRC(id) {
@@ -144,7 +186,15 @@ func (a *API) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	} else {
 		var row Object
 		if resourceLookup {
-			row, e = s.one("url", "url=? ORDER BY id LIMIT 1", values.Get("resource"))
+			format, err := catalog.StorageFormat(s.ctx, s.q)
+			if err != nil {
+				e = err
+			} else if format == catalog.PackedFormatVersion {
+				resource := values.Get("resource")
+				row, e = s.one("url", "id IN (SELECT id FROM packed_url WHERE url_hash=?) AND url=? ORDER BY id LIMIT 1", catalog.URLHash(resource), resource)
+			} else {
+				row, e = s.one("url", "url=? ORDER BY id LIMIT 1", values.Get("resource"))
+			}
 		} else {
 			var gid []byte
 			gid, e = catalog.ParseMBID(id)
@@ -180,6 +230,7 @@ func (a *API) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		fail(503, "Database unavailable")
 		return
 	}
+	release()
 	_ = json.NewEncoder(w).Encode(result)
 }
 
@@ -290,6 +341,69 @@ func dateString(year, month, day any) string {
 	return s + fmt.Sprintf("-%02d", day)
 }
 
+func dateOrNil(year, month, day any) any {
+	s := dateString(year, month, day)
+	if s == "" {
+		return nil
+	}
+	return s
+}
+
+func (s session) workLanguages(id int64) ([]string, any, error) {
+	rows, e := s.all(`SELECT coalesce(l.iso_code_3,l.iso_code_2t) AS code FROM work_language w JOIN language l ON l.id=w.language WHERE w.work=? ORDER BY code`, id)
+	if e != nil {
+		return nil, nil, e
+	}
+	langs := []string{}
+	for _, r := range rows {
+		code := strings.TrimSpace(text(r, "code"))
+		if code != "" {
+			langs = append(langs, code)
+		}
+	}
+	var single any
+	if len(langs) == 1 {
+		single = langs[0]
+	} else if len(langs) > 1 {
+		single = "mul"
+	}
+	return langs, single, nil
+}
+
+func (s session) coverArtArchive(id int64) (Object, error) {
+	var presence string
+	e := s.q.QueryRowContext(s.ctx, "SELECT cover_art_presence FROM release_meta WHERE id=?", id).Scan(&presence)
+	if errors.Is(e, sql.ErrNoRows) {
+		presence = "absent"
+	} else if e != nil {
+		return nil, e
+	}
+	if presence != "present" {
+		return Object{
+			"artwork":  false,
+			"back":     false,
+			"count":    0,
+			"darkened": presence == "darkened",
+			"front":    false,
+		}, nil
+	}
+	var count, front, back int64
+	e = s.q.QueryRowContext(s.ctx, `SELECT count(*),
+		coalesce(max(EXISTS(SELECT 1 FROM cover_art_type t WHERE t.id=c.id AND t.type_id=1)),0),
+		coalesce(max(EXISTS(SELECT 1 FROM cover_art_type t WHERE t.id=c.id AND t.type_id=2)),0)
+		FROM cover_art c WHERE c.release=?`, id).Scan(&count, &front, &back)
+	if e != nil {
+		return nil, e
+	}
+	return Object{
+		"artwork":  true,
+		"back":     back != 0,
+		"count":    count,
+		"darkened": false,
+		"front":    front != 0,
+	}, nil
+}
+
 const datesSQL = `SELECT release,date_year,date_month,date_day,country FROM release_country UNION ALL SELECT release,date_year,date_month,date_day,NULL AS country FROM release_unknown_country`
 
 func (s session) releaseDate(id int64) (string, any, error) {
@@ -304,7 +418,27 @@ func (s session) releaseDate(id int64) (string, any, error) {
 	return dateString(r["date_year"], r["date_month"], r["date_day"]), r["code"], nil
 }
 func (s session) groupDate(id int64) (string, error) {
-	rows, e := s.all(`SELECT d.date_year,d.date_month,d.date_day FROM release r JOIN (`+datesSQL+`) d ON d.release=r.id WHERE r.release_group=? AND d.date_year IS NOT NULL ORDER BY d.date_year,coalesce(d.date_month,99),coalesce(d.date_day,99) LIMIT 1`, id)
+	rows, e := s.all(`SELECT date_year,date_month,date_day FROM (
+SELECT d.date_year,d.date_month,d.date_day FROM release r JOIN release_country d ON d.release=r.id WHERE r.release_group=? AND d.date_year IS NOT NULL
+UNION ALL SELECT d.date_year,d.date_month,d.date_day FROM release r JOIN release_unknown_country d ON d.release=r.id WHERE r.release_group=? AND d.date_year IS NOT NULL
+) ORDER BY date_year,coalesce(date_month,99),coalesce(date_day,99) LIMIT 1`, id, id)
+	if e != nil {
+		return "", e
+	}
+	if len(rows) == 0 {
+		return "", nil
+	}
+	r := rows[0]
+	return dateString(r["date_year"], r["date_month"], r["date_day"]), nil
+}
+
+func (s session) recordingDate(id int64) (string, error) {
+	// Apply the recording filter inside each UNION branch. Joining an unfiltered
+	// dates union makes SQLite build a temporary index over every release date.
+	rows, e := s.all(`SELECT date_year,date_month,date_day FROM (
+SELECT d.date_year,d.date_month,d.date_day FROM track t JOIN medium m ON m.id=t.medium JOIN release_country d ON d.release=m.release WHERE t.recording=? AND d.date_year IS NOT NULL
+UNION ALL SELECT d.date_year,d.date_month,d.date_day FROM track t JOIN medium m ON m.id=t.medium JOIN release_unknown_country d ON d.release=m.release WHERE t.recording=? AND d.date_year IS NOT NULL
+) ORDER BY date_year,coalesce(date_month,99),coalesce(date_day,99) LIMIT 1`, id, id)
 	if e != nil {
 		return "", e
 	}
@@ -370,6 +504,13 @@ func (s session) basic(kind string, row Object) (Object, error) {
 		if date != "" {
 			out["first-release-date"] = date
 		}
+	case "work":
+		langs, single, e := s.workLanguages(integer(row, "id"))
+		if e != nil {
+			return nil, e
+		}
+		out["languages"] = langs
+		out["language"] = single
 	}
 	return out, nil
 }
@@ -392,6 +533,21 @@ func (s session) entity(kind string, row Object, inc map[string]bool) (Object, e
 		return nil, e
 	}
 	id := integer(row, "id")
+	if kind == "recording" {
+		date, e := s.recordingDate(id)
+		if e != nil {
+			return nil, e
+		}
+		if date != "" {
+			out["first-release-date"] = date
+		}
+	}
+	if kind == "release" {
+		out["cover-art-archive"], e = s.coverArtArchive(id)
+		if e != nil {
+			return nil, e
+		}
+	}
 	if inc["artist-credits"] || (kind == "release-group" && inc["artists"]) {
 		out["artist-credit"], e = s.credits(integer(row, "artist_credit"))
 		if e != nil {
@@ -421,7 +577,7 @@ func (s session) entity(kind string, row Object, inc map[string]bool) (Object, e
 		out["isrcs"] = isrcs
 	}
 	if kind == "release" && inc["recordings"] {
-		out["media"], e = s.media(id, true, inc["artist-credits"])
+		out["media"], e = s.media(id, true, inc["artist-credits"], 0)
 		if e != nil {
 			return nil, e
 		}
@@ -443,7 +599,7 @@ func (s session) entity(kind string, row Object, inc map[string]bool) (Object, e
 				return nil, e
 			}
 			if kind == "recording" && inc["media"] {
-				v["media"], e = s.media(integer(r, "id"), false, false)
+				v["media"], e = s.media(integer(r, "id"), false, inc["artist-credits"], id)
 				if e != nil {
 					return nil, e
 				}
@@ -470,14 +626,26 @@ func hasRelationships(inc map[string]bool) bool {
 	}
 	return false
 }
-func (s session) media(id int64, recordings, credits bool) ([]Object, error) {
-	rows, e := s.all("SELECT * FROM medium WHERE release=? ORDER BY position,id", id)
+func (s session) media(id int64, recordings, credits bool, onlyRecording int64) ([]Object, error) {
+	query := "SELECT * FROM medium WHERE release=?"
+	args := []any{id}
+	if onlyRecording != 0 {
+		query += " AND id IN (SELECT medium FROM track WHERE recording=?)"
+		args = append(args, onlyRecording)
+	}
+	rows, e := s.all(query+" ORDER BY position,id", args...)
 	if e != nil {
 		return nil, e
 	}
 	out := []Object{}
 	for _, m := range rows {
-		tracks, e := s.all("SELECT * FROM track WHERE medium=? ORDER BY position,id", integer(m, "id"))
+		query := "SELECT * FROM track WHERE medium=?"
+		args := []any{integer(m, "id")}
+		if onlyRecording != 0 {
+			query += " AND recording=?"
+			args = append(args, onlyRecording)
+		}
+		tracks, e := s.all(query+" ORDER BY position,id", args...)
 		if e != nil {
 			return nil, e
 		}
@@ -531,7 +699,7 @@ func (s session) media(id int64, recordings, credits bool) ([]Object, error) {
 
 type edge struct{ table, left, right string }
 
-var edges = []edge{{"l_artist_recording", "artist", "recording"}, {"l_artist_url", "artist", "url"}, {"l_recording_url", "recording", "url"}, {"l_release_url", "release", "url"}, {"l_release_group_url", "release-group", "url"}, {"l_recording_work", "recording", "work"}, {"l_recording_recording", "recording", "recording"}, {"l_work_work", "work", "work"}}
+var edges = []edge{{"l_artist_recording", "artist", "recording"}, {"l_artist_work", "artist", "work"}, {"l_artist_url", "artist", "url"}, {"l_recording_url", "recording", "url"}, {"l_release_url", "release", "url"}, {"l_release_group_url", "release-group", "url"}, {"l_recording_work", "recording", "work"}, {"l_recording_recording", "recording", "recording"}, {"l_work_work", "work", "work"}}
 
 func (s session) relations(kind string, id int64, inc map[string]bool) ([]Object, error) {
 	out := []Object{}
@@ -544,7 +712,7 @@ func (s session) relations(kind string, id int64, inc map[string]bool) ([]Object
 			if own != kind || !inc[target+"-rels"] {
 				continue
 			}
-			rows, e := s.all(`SELECT r.`+other+` AS target,r.link,l.link_type,t.name FROM `+edge.table+` r JOIN link l ON l.id=r.link JOIN link_type t ON t.id=l.link_type WHERE r.`+column+`=? ORDER BY r.id`, id)
+			rows, e := s.all(`SELECT r.`+other+` AS target,r.link,r.entity0_credit,r.entity1_credit,l.begin_date_year,l.begin_date_month,l.begin_date_day,l.end_date_year,l.end_date_month,l.end_date_day,l.ended,t.gid AS type_gid,t.name FROM `+edge.table+` r JOIN link l ON l.id=r.link JOIN link_type t ON t.id=l.link_type WHERE r.`+column+`=? ORDER BY r.id`, id)
 			if e != nil {
 				return nil, e
 			}
@@ -556,9 +724,6 @@ func (s session) relations(kind string, id int64, inc map[string]bool) ([]Object
 					continue
 				}
 				if edge.table == "l_recording_work" && name != "performance" {
-					continue
-				}
-				if edge.table == "l_work_work" && name != "arrangement" && name != "orchestration" {
 					continue
 				}
 				targetRow, e := s.byID(entityTables[target], integer(r, "target"))
@@ -574,15 +739,48 @@ func (s session) relations(kind string, id int64, inc map[string]bool) ([]Object
 				if e != nil {
 					return nil, e
 				}
-				attrs, e := s.all("SELECT t.name FROM link_attribute a JOIN link_attribute_type t ON t.id=a.attribute_type WHERE a.link=? ORDER BY t.id", integer(r, "link"))
+				attrs, e := s.all(`SELECT t.gid,t.name,v.text_value,c.credited_as FROM link_attribute a JOIN link_attribute_type t ON t.id=a.attribute_type LEFT JOIN link_attribute_text_value v ON v.link=a.link AND v.attribute_type=a.attribute_type LEFT JOIN link_attribute_credit c ON c.link=a.link AND c.attribute_type=a.attribute_type WHERE a.link=? ORDER BY t.id`, integer(r, "link"))
 				if e != nil {
 					return nil, e
 				}
 				names := []string{}
+				attrIDs := map[string]string{}
+				attrValues := map[string]string{}
+				attrCredits := map[string]string{}
 				for _, a := range attrs {
-					names = append(names, text(a, "name"))
+					aname := text(a, "name")
+					names = append(names, aname)
+					attrIDs[aname] = catalog.MBID(a["gid"])
+					if tv := text(a, "text_value"); tv != "" {
+						attrValues[aname] = tv
+					}
+					if cr := text(a, "credited_as"); cr != "" {
+						attrCredits[aname] = cr
+					}
 				}
-				out = append(out, Object{"type": name, "target-type": target, "direction": direction, "attributes": names, target: v})
+				sourceCredit, targetCredit := text(r, "entity0_credit"), text(r, "entity1_credit")
+				if side == 1 {
+					sourceCredit, targetCredit = targetCredit, sourceCredit
+				}
+				relObj := Object{
+					"type":             name,
+					"type-id":          catalog.MBID(r["type_gid"]),
+					"target-type":      target,
+					"direction":        direction,
+					"begin":            dateOrNil(r["begin_date_year"], r["begin_date_month"], r["begin_date_day"]),
+					"end":              dateOrNil(r["end_date_year"], r["end_date_month"], r["end_date_day"]),
+					"ended":            integer(r, "ended") != 0,
+					"attributes":       names,
+					"attribute-ids":    attrIDs,
+					"attribute-values": attrValues,
+					"source-credit":    sourceCredit,
+					"target-credit":    targetCredit,
+					target:             v,
+				}
+				if len(attrCredits) > 0 {
+					relObj["attribute-credits"] = attrCredits
+				}
+				out = append(out, relObj)
 			}
 		}
 	}
@@ -599,6 +797,27 @@ func (s session) relations(kind string, id int64, inc map[string]bool) ([]Object
 		return text(ta, "id") < text(tb, "id")
 	})
 	return out, nil
+}
+
+func (s session) browseWorkRecordings(work int64, limit, offset int, inc map[string]bool) (Object, error) {
+	where := "id IN (SELECT entity0 FROM l_recording_work WHERE entity1=?)"
+	var count int
+	if e := s.q.QueryRowContext(s.ctx, "SELECT count(*) FROM recording WHERE "+where, work).Scan(&count); e != nil {
+		return nil, e
+	}
+	rows, e := s.all("SELECT * FROM recording WHERE "+where+" ORDER BY name COLLATE NOCASE,id LIMIT ? OFFSET ?", work, limit, offset)
+	if e != nil {
+		return nil, e
+	}
+	items := []Object{}
+	for _, r := range rows {
+		v, e := s.entity("recording", r, inc)
+		if e != nil {
+			return nil, e
+		}
+		items = append(items, v)
+	}
+	return Object{"recording-count": count, "recording-offset": offset, "recordings": items}, nil
 }
 
 func (s session) browse(kind string, artist int64, limit, offset int, inc map[string]bool) (Object, error) {

@@ -15,6 +15,7 @@ const SchemaSequence = 31
 const FormatVersion = 1
 
 type Table struct {
+	Schema     string
 	Name       string
 	Columns    []string
 	Definition string
@@ -22,12 +23,27 @@ type Table struct {
 	Indexes    []string
 }
 
-func table(name, definition, keys string, indexes ...string) Table {
+func (t Table) QualifiedName() string {
+	return t.Schema + "." + t.Name
+}
+
+func (t Table) DumpFileName() string {
+	if t.Schema == "musicbrainz" {
+		return t.Name
+	}
+	return t.QualifiedName()
+}
+
+func schemaTable(schema, name, definition, keys string, indexes ...string) Table {
 	cols := []string{}
 	for _, d := range strings.Split(definition, ",") {
 		cols = append(cols, strings.Fields(strings.TrimSpace(d))[0])
 	}
-	return Table{name, cols, definition, strings.Split(keys, ","), indexes}
+	return Table{schema, name, cols, definition, strings.Split(keys, ","), indexes}
+}
+
+func table(name, definition, keys string, indexes ...string) Table {
+	return schemaTable("musicbrainz", name, definition, keys, indexes...)
 }
 
 // This manifest is shared by bootstrap and replication. Columns absent here
@@ -37,8 +53,11 @@ var Tables = []Table{
 	table("artist_alias", "id INTEGER,artist INTEGER NOT NULL,name TEXT NOT NULL,primary_for_locale INTEGER NOT NULL", "id", "(artist)"),
 	table("recording", "id INTEGER,gid BLOB NOT NULL,name TEXT NOT NULL,artist_credit INTEGER NOT NULL,length INTEGER,comment TEXT NOT NULL,video INTEGER NOT NULL", "id", "UNIQUE(gid)", "(artist_credit)"),
 	table("release", "id INTEGER,gid BLOB NOT NULL,name TEXT NOT NULL,artist_credit INTEGER NOT NULL,release_group INTEGER NOT NULL,status INTEGER,comment TEXT NOT NULL", "id", "UNIQUE(gid)", "(artist_credit)", "(release_group)"),
+	table("release_meta", "id INTEGER,cover_art_presence TEXT NOT NULL", "id"),
 	table("release_group", "id INTEGER,gid BLOB NOT NULL,name TEXT NOT NULL,artist_credit INTEGER NOT NULL,type INTEGER,comment TEXT NOT NULL", "id", "UNIQUE(gid)", "(artist_credit)"),
 	table("work", "id INTEGER,gid BLOB NOT NULL,name TEXT NOT NULL", "id", "UNIQUE(gid)"),
+	table("language", "id INTEGER,iso_code_2t TEXT,iso_code_3 TEXT", "id"),
+	table("work_language", "work INTEGER NOT NULL,language INTEGER NOT NULL", "work,language"),
 	table("artist_credit_name", "artist_credit INTEGER NOT NULL,position INTEGER NOT NULL,artist INTEGER NOT NULL,name TEXT NOT NULL,join_phrase TEXT NOT NULL", "artist_credit,position", "(artist,artist_credit)"),
 	table("medium", "id INTEGER,release INTEGER NOT NULL,position INTEGER NOT NULL,track_count INTEGER NOT NULL", "id", "(release,position)"),
 	table("track", "id INTEGER,medium INTEGER NOT NULL,position INTEGER NOT NULL,name TEXT NOT NULL,artist_credit INTEGER NOT NULL,recording INTEGER NOT NULL,length INTEGER,is_data_track INTEGER NOT NULL", "id", "(medium,position)", "(recording)"),
@@ -51,15 +70,19 @@ var Tables = []Table{
 	table("release_group_primary_type", "id INTEGER,name TEXT NOT NULL,child_order INTEGER NOT NULL", "id"),
 	table("release_group_secondary_type", "id INTEGER,name TEXT NOT NULL,child_order INTEGER NOT NULL", "id"),
 	table("release_group_secondary_type_join", "release_group INTEGER NOT NULL,secondary_type INTEGER NOT NULL", "release_group,secondary_type"),
-	table("link", "id INTEGER,link_type INTEGER NOT NULL", "id"),
-	table("link_type", "id INTEGER,name TEXT NOT NULL", "id"),
-	table("link_attribute_type", "id INTEGER,name TEXT NOT NULL", "id"),
+	table("link", "id INTEGER,link_type INTEGER NOT NULL,begin_date_year INTEGER,begin_date_month INTEGER,begin_date_day INTEGER,end_date_year INTEGER,end_date_month INTEGER,end_date_day INTEGER,ended INTEGER NOT NULL", "id"),
+	table("link_type", "id INTEGER,gid BLOB NOT NULL,name TEXT NOT NULL", "id"),
+	table("link_attribute_type", "id INTEGER,gid BLOB NOT NULL,name TEXT NOT NULL", "id"),
 	table("link_attribute", "link INTEGER NOT NULL,attribute_type INTEGER NOT NULL", "link,attribute_type"),
+	table("link_attribute_text_value", "link INTEGER NOT NULL,attribute_type INTEGER NOT NULL,text_value TEXT NOT NULL", "link,attribute_type"),
+	table("link_attribute_credit", "link INTEGER NOT NULL,attribute_type INTEGER NOT NULL,credited_as TEXT NOT NULL", "link,attribute_type"),
+	schemaTable("cover_art_archive", "cover_art", "id INTEGER,release INTEGER NOT NULL", "id", "(release)"),
+	schemaTable("cover_art_archive", "cover_art_type", "id INTEGER NOT NULL,type_id INTEGER NOT NULL", "id,type_id"),
 }
 
 func init() {
-	for _, n := range []string{"l_artist_recording", "l_artist_url", "l_recording_url", "l_release_url", "l_release_group_url", "l_recording_work", "l_recording_recording", "l_work_work"} {
-		Tables = append(Tables, table(n, "id INTEGER,link INTEGER NOT NULL,entity0 INTEGER NOT NULL,entity1 INTEGER NOT NULL", "id", "(entity0)", "(entity1)"))
+	for _, n := range []string{"l_artist_recording", "l_artist_work", "l_artist_url", "l_recording_url", "l_release_url", "l_release_group_url", "l_recording_work", "l_recording_recording", "l_work_work"} {
+		Tables = append(Tables, table(n, "id INTEGER,link INTEGER NOT NULL,entity0 INTEGER NOT NULL,entity1 INTEGER NOT NULL,entity0_credit TEXT NOT NULL,entity1_credit TEXT NOT NULL", "id", "(entity0)", "(entity1)"))
 	}
 	for _, n := range []string{"artist", "recording", "release", "release_group", "work", "url"} {
 		Tables = append(Tables, table(n+"_gid_redirect", "gid BLOB NOT NULL,new_id INTEGER NOT NULL", "gid"))
@@ -67,12 +90,8 @@ func init() {
 }
 
 func LookupTable(name string) (Table, bool) {
-	if !strings.HasPrefix(name, "musicbrainz.") {
-		return Table{}, false
-	}
-	name = strings.TrimPrefix(name, "musicbrainz.")
 	for _, t := range Tables {
-		if t.Name == name {
+		if t.QualifiedName() == name {
 			return t, true
 		}
 	}
@@ -108,7 +127,18 @@ func MBID(v any) string {
 }
 
 func Open(path string, write bool, connections int) (*sql.DB, error) {
+	return OpenContext(context.Background(), path, write, connections)
+}
+
+func OpenContext(ctx context.Context, path string, write bool, connections int) (*sql.DB, error) {
+	if connections < 1 {
+		return nil, fmt.Errorf("connections must be positive")
+	}
 	abs, e := filepath.Abs(path)
+	if e != nil {
+		return nil, e
+	}
+	compressed, e := IsCompressed(abs)
 	if e != nil {
 		return nil, e
 	}
@@ -125,22 +155,37 @@ func Open(path string, write bool, connections int) (*sql.DB, error) {
 	}
 	q.Set("_busy_timeout", "10000")
 	u.RawQuery = q.Encode()
-	db, e := sql.Open("sqlite3", u.String())
+	dsn := u.String()
+	if compressed {
+		dsn, e = compressionURI(abs, false, write, 0)
+		if e != nil {
+			return nil, e
+		}
+		if write {
+			connections = 1
+		}
+	}
+	db, e := sql.Open(DriverName, dsn)
 	if e != nil {
 		return nil, e
 	}
 	db.SetMaxOpenConns(connections)
 	db.SetMaxIdleConns(connections)
-	if e = db.Ping(); e != nil {
+	if e = db.PingContext(ctx); e != nil {
 		db.Close()
 		return nil, e
 	}
-	if _, e = State(context.Background(), db); e != nil {
+	if _, e = State(ctx, db); e != nil {
 		db.Close()
 		return nil, e
 	}
-	if write {
-		if _, e = db.Exec("PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL"); e != nil {
+	if compressed {
+		if e = configureCompressedRuntime(ctx, db, write); e != nil {
+			db.Close()
+			return nil, e
+		}
+	} else if write {
+		if _, e = db.ExecContext(ctx, "PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL"); e != nil {
 			db.Close()
 			return nil, e
 		}
@@ -165,7 +210,7 @@ func State(ctx context.Context, q Queryer) (MirrorState, error) {
 	if e != nil {
 		return s, fmt.Errorf("read mirror state: %w", e)
 	}
-	if v != FormatVersion || ready != 1 || s.Schema != SchemaSequence {
+	if (v != FormatVersion && v != PackedFormatVersion) || ready != 1 || s.Schema != SchemaSequence {
 		return s, fmt.Errorf("unsupported or incomplete database: format=%d schema=%d ready=%d", v, s.Schema, ready)
 	}
 	return s, nil
@@ -176,22 +221,43 @@ func Create(ctx context.Context, db *sql.DB) error {
 		return e
 	}
 	for _, t := range Tables {
-		def := t.Definition
-		suffix := ""
-		if len(t.Keys) == 1 && strings.HasPrefix(def, t.Keys[0]+" INTEGER") {
-			def = strings.Replace(def, t.Keys[0]+" INTEGER", t.Keys[0]+" INTEGER PRIMARY KEY", 1)
-		} else {
-			def += ",PRIMARY KEY(" + quoted(t.Keys) + ")"
-			suffix = " WITHOUT ROWID"
-		}
-		if _, e := db.ExecContext(ctx, "CREATE TABLE "+Quote(t.Name)+"("+def+")"+suffix); e != nil {
-			return fmt.Errorf("create %s: %w", t.Name, e)
+		if e := createTable(ctx, db, t); e != nil {
+			return e
 		}
 	}
 	return nil
 }
+
+func createTable(ctx context.Context, db *sql.DB, t Table) error {
+	def := t.Definition
+	suffix := ""
+	if len(t.Keys) == 1 && strings.HasPrefix(def, t.Keys[0]+" INTEGER") {
+		def = strings.Replace(def, t.Keys[0]+" INTEGER", t.Keys[0]+" INTEGER PRIMARY KEY", 1)
+	} else {
+		def += ",PRIMARY KEY(" + quoted(t.Keys) + ")"
+		suffix = " WITHOUT ROWID"
+	}
+	_, e := db.ExecContext(ctx, "CREATE TABLE "+Quote(t.Name)+"("+def+")"+suffix)
+	return e
+}
+
 func CreateIndexes(ctx context.Context, db *sql.DB) error {
-	for _, t := range Tables {
+	var packed int
+	if e := db.QueryRowContext(ctx, "SELECT count(*) FROM sqlite_schema WHERE type='table' AND name='packed_blocks'").Scan(&packed); e != nil {
+		return e
+	}
+	format := FormatVersion
+	if packed != 0 {
+		format = PackedFormatVersion
+	}
+	for _, sourceTable := range Tables {
+		t := sourceTable
+		if l, ok := layout(t); ok && format == PackedFormatVersion {
+			t.Name = l.physical()
+			if sourceTable.Name == "url" {
+				t.Indexes = []string{"UNIQUE(gid)", "(url_hash)"}
+			}
+		}
 		for i, idx := range t.Indexes {
 			unique := ""
 			if strings.HasPrefix(idx, "UNIQUE") {
