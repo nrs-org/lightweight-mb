@@ -9,9 +9,11 @@ Bootstrap accepts either an existing PostgreSQL mirror (`export`) or an
 official core MusicBrainz dump (`import-dump`). Direct archive import does not
 require PostgreSQL or Docker.
 
-The global compressed catalogue, real replication packets, and the current
+The global catalogue, real replication packets, and the current
 application's retained fields have been validated against the schema-31 mirror.
-See [compressed storage](docs/compressed-storage.md) for measured sizes and
+The default plain layout needs about 20 GB. The compressed layout is
+experimental and no longer recommended (see below). See
+[compressed storage](docs/compressed-storage.md) for its measured sizes and
 [server benchmarks](docs/server-benchmark.md) for response time, CPU, and memory
 comparisons against the original Docker stack.
 
@@ -87,6 +89,11 @@ bin/lightweight-mb export-sql
 ```
 
 ## Experimental compressed storage
+
+> **Not recommended.** Compressed pages work poorly with incremental
+> replication updates, so the maintained setup uses the default plain layout
+> (about 20 GB for the global catalogue, plus the WAL file). The sizes in this
+> section describe the compressed layout and are kept for reference.
 
 `export --storage zstd` compresses table and index pages through an optional
 Zstandard SQLite extension. The server can query it directly and apply normal
